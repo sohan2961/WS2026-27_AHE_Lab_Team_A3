@@ -1,12 +1,22 @@
-\documentclass[conference]{IEEEtran}
-\usepackage{graphicx}
+\documentclass[conference,10pt]{IEEEtran}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
 \usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{capt-of}
 \usepackage{cite}
+\usepackage{microtype}
+\usepackage{balance}
+\usepackage{url}
+\renewcommand{\refname}{References}
 \begin{document}
-\title{FPGA Versus GPU for Transformer and LLM Inference: Comparative Evaluation}
-\author{\IEEEauthorblockN{Deepak Kapil}} 
-\maketitle
-\setcounter{section}{3} % Standalone excerpt starts at Section IV; omit in full paper.
+\twocolumn[{\begin{center}
+{\small \textbf{FPGA Versus GPU for Transformer and LLM Inference}}\\[2pt]
+{\normalsize Deepak Kapil}
+\end{center}\vspace{3pt}}]
+\setcounter{section}{3}
 \input{section_IV.tex}
+\balance
 \input{references_manual.tex}
 \end{document}
