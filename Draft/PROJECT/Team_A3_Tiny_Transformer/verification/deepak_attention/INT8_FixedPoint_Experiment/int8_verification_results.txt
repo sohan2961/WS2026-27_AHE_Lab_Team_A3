@@ -1,0 +1,7 @@
+INT8 / MIXED-PRECISION ATTENTION VERIFICATION
+Maximum absolute error: 0.0015886761
+Mean absolute error: 0.0004762661
+RMSE: 0.0005951214
+Softmax row-sum error: 0.0000000596
+Experimental tolerance: 0.01
+RESULT: PASS

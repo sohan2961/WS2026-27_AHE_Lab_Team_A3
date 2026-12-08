@@ -1,0 +1,11 @@
+FP32 ATTENTION VERIFICATION (8 tokens x 16 features)
+PASS | Q projection | max_abs_error=1.096833173e-07
+PASS | K projection | max_abs_error=1.149094875e-07
+PASS | V projection | max_abs_error=1.450218046e-07
+PASS | Scaled QK^T scores | max_abs_error=8.578079091e-08
+PASS | Stable Softmax | max_abs_error=1.966420038e-08
+PASS | Attention weighted sum | max_abs_error=4.371874629e-08
+PASS | Output projection | max_abs_error=2.264078464e-08
+PASS | Softmax sum-to-one and [0,1] | max_row_sum_error=6.705522537e-08
+PASS | Uploaded expected_attention.txt | max_abs_error=4.470348358e-08
+OVERALL: PASS
