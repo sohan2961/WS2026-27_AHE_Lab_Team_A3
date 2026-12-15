@@ -6,6 +6,8 @@
 
 A lightweight, hardware/software co-designed Transformer for embedded inference on the Artix-7 FPGA. The project implements a single Transformer encoder block and a trained arithmetic prediction head, with a choice between CPU-only inference and FPGA-accelerated attention on the same board.
 
+![Tiny Transformer Overview](tiny-transformer-overview.png)
+
 **Start here:** [Final integrated project](Final_Project/) · [Architecture](#system-architecture) · [Team contributions](#team-and-contributions) · [Results](#results-and-verification) · [Run the project](#run-the-project) · [Project tracker](Team_A3_Tracker_Dashboard.xlsx)
 
 > **Release status — 15 December 2026:** Integrated firmware, routed hardware, bitstream and deployment binaries are included. Baseline host tests and earlier attention board measurements are recorded. Final trained-model physical board accuracy and comparable repeated CPU/hybrid latency measurements remain to be verified.
