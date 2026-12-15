@@ -1,0 +1,464 @@
+
+
+================================================================
+== Synthesis Summary Report of 'attention_top'
+================================================================
++ General Information: 
+    * Date:           Thu Nov 26 11:30:03 2026
+    * Version:        2025.1 (Build 6135595 on May 21 2025)
+    * Project:        attention_top
+    * Solution:       hls (Vivado IP Flow Target)
+    * Product family: artix7
+    * Target device:  xc7a100t-csg324-1
+    
+
++ Performance & Resource Estimates: 
+    
+    PS: '+' for module; 'o' for loop; '*' for dataflow
+    +----------------------------------------------------------------------+------+------+---------+-----------+----------+---------+------+----------+----------+-----------+-------------+-------------+-----+
+    |                                Modules                               | Issue|      |       Latency       | Iteration|         | Trip |          |          |           |             |             |     |
+    |                                & Loops                               | Type | Slack| (cycles)|    (ns)   |  Latency | Interval| Count| Pipelined|   BRAM   |    DSP    |      FF     |     LUT     | URAM|
+    +----------------------------------------------------------------------+------+------+---------+-----------+----------+---------+------+----------+----------+-----------+-------------+-------------+-----+
+    |+ attention_top                                                       |     -|  0.00|     5262|  5.262e+04|         -|     5263|     -|        no|  35 (12%)|  118 (49%)|  29342 (23%)|  26289 (41%)|    -|
+    | + attention_top_Pipeline_VITIS_LOOP_22_1                             |     -|  0.00|      131|  1.310e+03|         -|      129|     -|    rewind|         -|          -|     60 (~0%)|     80 (~0%)|    -|
+    |  o VITIS_LOOP_22_1                                                   |     -|  7.30|      129|  1.290e+03|         3|        1|   128|       yes|         -|          -|            -|            -|    -|
+    | + attention_top_Pipeline_VITIS_LOOP_24_2                             |     -|  0.00|     1027|  1.027e+04|         -|     1025|     -|    rewind|         -|    1 (~0%)|     78 (~0%)|    152 (~0%)|    -|
+    |  o VITIS_LOOP_24_2                                                   |     -|  7.30|     1025|  1.025e+04|         3|        1|  1024|       yes|         -|          -|            -|            -|    -|
+    | + attention_block                                                    |     -|  0.15|     3944|  3.944e+04|         -|     3944|     -|        no|         -|  117 (48%)|  27411 (21%)|  23118 (36%)|    -|
+    |  + project_qkv_limited                                               |     -|  0.15|      518|  5.180e+03|         -|      385|     -|    rewind|         -|    16 (6%)|    5515 (4%)|    4777 (7%)|    -|
+    |   o VITIS_LOOP_21_1_VITIS_LOOP_29_2_VITIS_LOOP_30_3                  |     -|  7.30|      516|  5.160e+03|       134|        1|   384|       yes|         -|          -|            -|            -|    -|
+    |  + attention_block_Pipeline_VITIS_LOOP_104_6_VITIS_LOOP_105_7        |     -|  0.75|      192|  1.920e+03|         -|      129|     -|    rewind|         -|          -|    2445 (1%)|     744 (1%)|    -|
+    |   o VITIS_LOOP_104_6_VITIS_LOOP_105_7                                |     -|  7.30|      190|  1.900e+03|        64|        1|   128|       yes|         -|          -|            -|            -|    -|
+    |  + project_output_limited                                            |     -|  0.71|      253|  2.530e+03|         -|      253|     -|        no|         -|    14 (5%)|    5485 (4%)|    3956 (6%)|    -|
+    |   + project_output_limited_Pipeline_VITIS_LOOP_54_1_VITIS_LOOP_55_2  |     -|  0.71|      250|  2.500e+03|         -|      129|     -|    rewind|         -|    14 (5%)|    4456 (3%)|    3341 (5%)|    -|
+    |    o VITIS_LOOP_54_1_VITIS_LOOP_55_2                                 |     -|  7.30|      248|  2.480e+03|       122|        1|   128|       yes|         -|          -|            -|            -|    -|
+    |  o VITIS_LOOP_82_1                                                   |     -|  7.30|     2976|  2.976e+04|       372|        -|     8|        no|         -|          -|            -|            -|    -|
+    |   + attention_block_Pipeline_VITIS_LOOP_85_2                         |     -|  0.43|      141|  1.410e+03|         -|       18|     -|    rewind|         -|          -|    2890 (2%)|    1194 (1%)|    -|
+    |    o VITIS_LOOP_85_2                                                 |    II|  7.30|      139|  1.390e+03|       126|        2|     8|       yes|         -|          -|            -|            -|    -|
+    |   + attention_block_Pipeline_VITIS_LOOP_94_4                         |     -|  0.22|       84|    840.000|         -|       72|     -|    rewind|         -|     7 (2%)|    635 (~0%)|    1166 (1%)|    -|
+    |    o VITIS_LOOP_94_4                                                 |    II|  7.30|       82|    820.000|        27|        8|     8|       yes|         -|          -|            -|            -|    -|
+    |   + attention_block_Pipeline_VITIS_LOOP_99_5                         |     -|  1.00|      138|  1.380e+03|         -|      137|     -|    rewind|         -|          -|    352 (~0%)|    337 (~0%)|    -|
+    |    o VITIS_LOOP_99_5                                                 |    II|  7.30|      136|  1.360e+03|        18|       17|     8|       yes|         -|          -|            -|            -|    -|
+    | + attention_top_Pipeline_VITIS_LOOP_27_3                             |     -|  0.00|      131|  1.310e+03|         -|      129|     -|    rewind|         -|          -|     45 (~0%)|     80 (~0%)|    -|
+    |  o VITIS_LOOP_27_3                                                   |     -|  7.30|      129|  1.290e+03|         3|        1|   128|       yes|         -|          -|            -|            -|    -|
+    +----------------------------------------------------------------------+------+------+---------+-----------+----------+---------+------+----------+----------+-----------+-------------+-------------+-----+
+
+
+================================================================
+== HW Interfaces
+================================================================
+* M_AXI
++------------+------------+------------+---------------+---------+--------+----------+-----------+--------------+--------------+-------------+-------------+-------------------+
+| Interface  | Read/Write | Data Width | Address Width | Latency | Offset | Register | Max Widen | Max Read     | Max Write    | Num Read    | Num Write   | Resource Estimate |
+|            |            | (SW->HW)   |               |         |        |          | Bitwidth  | Burst Length | Burst Length | Outstanding | Outstanding |                   |
++------------+------------+------------+---------------+---------+--------+----------+-----------+--------------+--------------+-------------+-------------+-------------------+
+| m_axi_gmem | READ_WRITE | 32 -> 32   | 64            | 0       | slave  | 0        | 0         | 16           | 16           | 16          | 16          | BRAM=2            |
++------------+------------+------------+---------------+---------+--------+----------+-----------+--------------+--------------+-------------+-------------+-------------------+
+
+* S_AXILITE Interfaces
++---------------+------------+---------------+--------+----------+
+| Interface     | Data Width | Address Width | Offset | Register |
++---------------+------------+---------------+--------+----------+
+| s_axi_control | 32         | 6             | 16     | 0        |
++---------------+------------+---------------+--------+----------+
+
+* S_AXILITE Registers
++---------------+------------+--------+-------+--------+----------------------------------+----------------------------------------------------------------------+
+| Interface     | Register   | Offset | Width | Access | Description                      | Bit Fields                                                           |
++---------------+------------+--------+-------+--------+----------------------------------+----------------------------------------------------------------------+
+| s_axi_control | CTRL       | 0x00   | 32    | RW     | Control signals                  | 0=AP_START 1=AP_DONE 2=AP_IDLE 3=AP_READY 7=AUTO_RESTART 9=INTERRUPT |
+| s_axi_control | GIER       | 0x04   | 32    | RW     | Global Interrupt Enable Register | 0=Enable                                                             |
+| s_axi_control | IP_IER     | 0x08   | 32    | RW     | IP Interrupt Enable Register     | 0=CHAN0_INT_EN 1=CHAN1_INT_EN                                        |
+| s_axi_control | IP_ISR     | 0x0c   | 32    | RW     | IP Interrupt Status Register     | 0=CHAN0_INT_ST 1=CHAN1_INT_ST                                        |
+| s_axi_control | input_r_1  | 0x10   | 32    | W      | Data signal of input_r           |                                                                      |
+| s_axi_control | input_r_2  | 0x14   | 32    | W      | Data signal of input_r           |                                                                      |
+| s_axi_control | weights_1  | 0x1c   | 32    | W      | Data signal of weights           |                                                                      |
+| s_axi_control | weights_2  | 0x20   | 32    | W      | Data signal of weights           |                                                                      |
+| s_axi_control | output_r_1 | 0x28   | 32    | W      | Data signal of output_r          |                                                                      |
+| s_axi_control | output_r_2 | 0x2c   | 32    | W      | Data signal of output_r          |                                                                      |
++---------------+------------+--------+-------+--------+----------------------------------+----------------------------------------------------------------------+
+
+* TOP LEVEL CONTROL
++-----------+------------+-----------+
+| Interface | Type       | Ports     |
++-----------+------------+-----------+
+| ap_clk    | clock      | ap_clk    |
+| ap_rst_n  | reset      | ap_rst_n  |
+| interrupt | interrupt  | interrupt |
+| ap_ctrl   | ap_ctrl_hs |           |
++-----------+------------+-----------+
+
+
+================================================================
+== SW I/O Information
+================================================================
+* Top Function Arguments
++----------+-----------+---------------+
+| Argument | Direction | Datatype      |
++----------+-----------+---------------+
+| input    | inout     | float const * |
+| weights  | inout     | float const * |
+| output   | inout     | float*        |
++----------+-----------+---------------+
+
+* SW-to-HW Mapping
++----------+---------------+-----------+----------+--------------------------------------+
+| Argument | HW Interface  | HW Type   | HW Usage | HW Info                              |
++----------+---------------+-----------+----------+--------------------------------------+
+| input    | m_axi_gmem    | interface |          | channel=0                            |
+| input    | s_axi_control | register  | offset   | name=input_r_1 offset=0x10 range=32  |
+| input    | s_axi_control | register  | offset   | name=input_r_2 offset=0x14 range=32  |
+| weights  | m_axi_gmem    | interface |          | channel=0                            |
+| weights  | s_axi_control | register  | offset   | name=weights_1 offset=0x1c range=32  |
+| weights  | s_axi_control | register  | offset   | name=weights_2 offset=0x20 range=32  |
+| output   | m_axi_gmem    | interface |          | channel=0                            |
+| output   | s_axi_control | register  | offset   | name=output_r_1 offset=0x28 range=32 |
+| output   | s_axi_control | register  | offset   | name=output_r_2 offset=0x2c range=32 |
++----------+---------------+-----------+----------+--------------------------------------+
+
+
+================================================================
+== M_AXI Burst Information
+================================================================
+ Note: All burst requests might be further partitioned into multiple requests during RTL generation based on max_read_burst_length or max_write_burst_length settings.
+
+* Inferred Burst Summary
++--------------+-----------+--------+-------+-----------------+------------------------------------+
+| HW Interface | Direction | Length | Width | Loop            | Loop Location                      |
++--------------+-----------+--------+-------+-----------------+------------------------------------+
+| m_axi_gmem   | read      | 128    | 32    | VITIS_LOOP_22_1 | ../hls_src/attention_top.cpp:22:22 |
+| m_axi_gmem   | read      | 1024   | 32    | VITIS_LOOP_24_2 | ../hls_src/attention_top.cpp:24:22 |
+| m_axi_gmem   | write     | 128    | 32    | VITIS_LOOP_27_3 | ../hls_src/attention_top.cpp:27:22 |
++--------------+-----------+--------+-------+-----------------+------------------------------------+
+
+* All M_AXI Variable Accesses
++--------------+----------+------------------------------------+-----------+--------------+--------+-----------------+------------------------------------+------------+---------------------------------------------------------------------------------------------------------+
+| HW Interface | Variable | Access Location                    | Direction | Burst Status | Length | Loop            | Loop Location                      | Resolution | Problem                                                                                                 |
++--------------+----------+------------------------------------+-----------+--------------+--------+-----------------+------------------------------------+------------+---------------------------------------------------------------------------------------------------------+
+| m_axi_gmem   | input    | ../hls_src/attention_top.cpp:23:31 | read      | Widen Fail   |        | VITIS_LOOP_22_1 | ../hls_src/attention_top.cpp:22:22 | 214-353    | Could not widen since type float size is greater than or equal to the max_widen_bitwidth threshold of 0 |
+| m_axi_gmem   | input    | ../hls_src/attention_top.cpp:23:31 | read      | Inferred     | 128    | VITIS_LOOP_22_1 | ../hls_src/attention_top.cpp:22:22 |            |                                                                                                         |
+| m_axi_gmem   | weights  | ../hls_src/attention_top.cpp:25:16 | read      | Widen Fail   |        | VITIS_LOOP_24_2 | ../hls_src/attention_top.cpp:24:22 | 214-353    | Could not widen since type float size is greater than or equal to the max_widen_bitwidth threshold of 0 |
+| m_axi_gmem   | weights  | ../hls_src/attention_top.cpp:25:16 | read      | Inferred     | 1024   | VITIS_LOOP_24_2 | ../hls_src/attention_top.cpp:24:22 |            |                                                                                                         |
+| m_axi_gmem   | output   | ../hls_src/attention_top.cpp:28:19 | write     | Widen Fail   |        | VITIS_LOOP_27_3 | ../hls_src/attention_top.cpp:27:22 | 214-353    | Could not widen since type float size is greater than or equal to the max_widen_bitwidth threshold of 0 |
+| m_axi_gmem   | output   | ../hls_src/attention_top.cpp:28:19 | write     | Inferred     | 128    | VITIS_LOOP_27_3 | ../hls_src/attention_top.cpp:27:22 |            |                                                                                                         |
++--------------+----------+------------------------------------+-----------+--------------+--------+-----------------+------------------------------------+------------+---------------------------------------------------------------------------------------------------------+
+
+    * Resolution URL: docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=XXX-YYY.html (replace XXX-YYY with column value)
+
+================================================================
+== Bind Op Report
+================================================================
++----------------------------------------------------------------------+-----+--------+--------------------------------+-----------+--------------------------+---------+
+| Name                                                                 | DSP | Pragma | Variable                       | Op        | Impl                     | Latency |
++----------------------------------------------------------------------+-----+--------+--------------------------------+-----------+--------------------------+---------+
+| + attention_top                                                      | 118 |        |                                |           |                          |         |
+|  + attention_top_Pipeline_VITIS_LOOP_22_1                            | 0   |        |                                |           |                          |         |
+|    icmp_ln22_fu_351_p2                                               |     |        | icmp_ln22                      | seteq     | auto                     | 0       |
+|    add_ln22_fu_357_p2                                                |     |        | add_ln22                       | add       | fabric                   | 0       |
+|  + attention_top_Pipeline_VITIS_LOOP_24_2                            | 1   |        |                                |           |                          |         |
+|    icmp_ln24_fu_381_p2                                               |     |        | icmp_ln24                      | seteq     | auto                     | 0       |
+|    add_ln24_fu_387_p2                                                |     |        | add_ln24                       | add       | fabric                   | 0       |
+|    mul_10ns_12ns_21_1_1_U19                                          | 1   |        | mul_ln24                       | mul       | auto                     | 0       |
+|    add_ln24_1_fu_475_p2                                              |     |        | add_ln24_1                     | add       | fabric                   | 0       |
+|    icmp_ln24_1_fu_481_p2                                             |     |        | icmp_ln24_1                    | seteq     | auto                     | 0       |
+|    select_ln24_fu_487_p3                                             |     |        | select_ln24                    | select    | auto_sel                 | 0       |
+|  + attention_block                                                   | 117 |        |                                |           |                          |         |
+|    fadd_32ns_32ns_32_7_full_dsp_1_U547                               |     |        | icmp_ln82                      | seteq     | auto                     | 0       |
+|    add_ln82_fu_1058_p2                                               |     |        | add_ln82                       | add       | fabric                   | 0       |
+|    fmul_32ns_32ns_32_4_max_dsp_1_U564                                |     |        | q_load                         | ram       | auto                     | 1       |
+|    fadd_32ns_32ns_32_7_full_dsp_1_U548                               |     |        | q_1_load                       | ram       | auto                     | 1       |
+|    faddfsub_32ns_32ns_32_7_full_dsp_1_U541                           |     |        | probability_2_addr_write_ln100 | ram       | auto                     | 1       |
+|    add_ln82_1_fu_1122_p2                                             |     |        | add_ln82_1                     | add       | fabric                   | 0       |
+|   + project_qkv_limited                                              | 16  |        |                                |           |                          |         |
+|     icmp_ln21_fu_3519_p2                                             |     |        | icmp_ln21                      | seteq     | auto                     | 0       |
+|     add_ln21_fu_3525_p2                                              |     |        | add_ln21                       | add       | fabric                   | 0       |
+|     projection_2_fu_3537_p2                                          |     |        | projection_2                   | add       | fabric                   | 0       |
+|     icmp_ln29_fu_3543_p2                                             |     |        | icmp_ln29                      | seteq     | auto                     | 0       |
+|     select_ln24_fu_3603_p3                                           |     |        | select_ln24                    | select    | auto_sel                 | 0       |
+|     xor_ln24_fu_3610_p2                                              |     |        | xor_ln24                       | xor       | auto                     | 0       |
+|     icmp_ln30_fu_3615_p2                                             |     |        | icmp_ln30                      | seteq     | auto                     | 0       |
+|     and_ln24_fu_3621_p2                                              |     |        | and_ln24                       | and       | auto                     | 0       |
+|     select_ln21_fu_3549_p3                                           |     |        | select_ln21                    | select    | auto_sel                 | 0       |
+|     add_ln29_fu_3627_p2                                              |     |        | add_ln29                       | add       | fabric                   | 0       |
+|     empty_fu_3633_p2                                                 |     |        | empty                          | or        | auto                     | 0       |
+|     j_mid2_fu_3638_p3                                                |     |        | j_mid2                         | select    | auto_sel                 | 0       |
+|     select_ln29_fu_3646_p3                                           |     |        | select_ln29                    | select    | auto_sel                 | 0       |
+|     icmp_ln27_fu_3654_p2                                             |     |        | icmp_ln27                      | seteq     | auto                     | 0       |
+|     icmp_ln28_fu_3659_p2                                             |     |        | icmp_ln28                      | seteq     | auto                     | 0       |
+|     or_ln27_fu_3664_p2                                               |     |        | or_ln27                        | or        | auto                     | 0       |
+|     select_ln27_fu_3699_p3                                           |     |        | select_ln27                    | select    | auto_sel                 | 0       |
+|     select_ln27_1_fu_3707_p3                                         |     |        | select_ln27_1                  | select    | auto_sel                 | 0       |
+|     mul_10ns_12ns_21_1_1_U73                                         | 1   |        | mul_ln33                       | mul       | auto                     | 0       |
+|     urem_10ns_6ns_5_14_1_U72                                         |     |        | urem_ln33                      | urem      | auto                     | 13      |
+|     sparsemux_35_5_32_1_1_U89                                        |     |        | tmp                            | sparsemux | compactencoding_dontcare | 0       |
+|     add_ln33_fu_3819_p2                                              |     |        | add_ln33                       | add       | fabric                   | 0       |
+|     mul_10ns_12ns_21_1_1_U74                                         | 1   |        | mul_ln33_1                     | mul       | auto                     | 0       |
+|     sparsemux_35_5_32_1_1_U90                                        |     |        | tmp_1                          | sparsemux | compactencoding_dontcare | 0       |
+|     mul_10ns_12ns_21_1_1_U75                                         | 1   |        | mul_ln33_2                     | mul       | auto                     | 0       |
+|     sparsemux_35_5_32_1_1_U91                                        |     |        | tmp_2                          | sparsemux | compactencoding_dontcare | 0       |
+|     add_ln33_1_fu_3824_p2                                            |     |        | add_ln33_1                     | add       | fabric                   | 0       |
+|     mul_10ns_12ns_21_1_1_U76                                         | 1   |        | mul_ln33_3                     | mul       | auto                     | 0       |
+|     sparsemux_35_5_32_1_1_U92                                        |     |        | tmp_3                          | sparsemux | compactencoding_dontcare | 0       |
+|     mul_10ns_12ns_21_1_1_U77                                         | 1   |        | mul_ln33_4                     | mul       | auto                     | 0       |
+|     sparsemux_35_5_32_1_1_U93                                        |     |        | tmp_4                          | sparsemux | compactencoding_dontcare | 0       |
+|     add_ln33_2_fu_3829_p2                                            |     |        | add_ln33_2                     | add       | fabric                   | 0       |
+|     mul_10ns_12ns_21_1_1_U78                                         | 1   |        | mul_ln33_5                     | mul       | auto                     | 0       |
+|     sparsemux_35_5_32_1_1_U94                                        |     |        | tmp_5                          | sparsemux | compactencoding_dontcare | 0       |
+|     mul_10ns_12ns_21_1_1_U79                                         | 1   |        | mul_ln33_6                     | mul       | auto                     | 0       |
+|     sparsemux_35_5_32_1_1_U95                                        |     |        | tmp_6                          | sparsemux | compactencoding_dontcare | 0       |
+|     add_ln33_3_fu_3834_p2                                            |     |        | add_ln33_3                     | add       | fabric                   | 0       |
+|     mul_10ns_12ns_21_1_1_U80                                         | 1   |        | mul_ln33_7                     | mul       | auto                     | 0       |
+|     sparsemux_35_5_32_1_1_U96                                        |     |        | tmp_7                          | sparsemux | compactencoding_dontcare | 0       |
+|     mul_10ns_12ns_21_1_1_U81                                         | 1   |        | mul_ln33_8                     | mul       | auto                     | 0       |
+|     sparsemux_35_5_32_1_1_U97                                        |     |        | tmp_8                          | sparsemux | compactencoding_dontcare | 0       |
+|     add_ln33_4_fu_3839_p2                                            |     |        | add_ln33_4                     | add       | fabric                   | 0       |
+|     mul_10ns_12ns_21_1_1_U82                                         | 1   |        | mul_ln33_9                     | mul       | auto                     | 0       |
+|     sparsemux_35_5_32_1_1_U98                                        |     |        | tmp_9                          | sparsemux | compactencoding_dontcare | 0       |
+|     mul_10ns_12ns_21_1_1_U83                                         | 1   |        | mul_ln33_10                    | mul       | auto                     | 0       |
+|     sparsemux_35_5_32_1_1_U99                                        |     |        | tmp_s                          | sparsemux | compactencoding_dontcare | 0       |
+|     add_ln33_5_fu_3844_p2                                            |     |        | add_ln33_5                     | add       | fabric                   | 0       |
+|     mul_10ns_12ns_21_1_1_U84                                         | 1   |        | mul_ln33_11                    | mul       | auto                     | 0       |
+|     sparsemux_35_5_32_1_1_U100                                       |     |        | tmp_10                         | sparsemux | compactencoding_dontcare | 0       |
+|     mul_10ns_12ns_21_1_1_U85                                         | 1   |        | mul_ln33_12                    | mul       | auto                     | 0       |
+|     sparsemux_35_5_32_1_1_U101                                       |     |        | tmp_11                         | sparsemux | compactencoding_dontcare | 0       |
+|     add_ln33_6_fu_3849_p2                                            |     |        | add_ln33_6                     | add       | fabric                   | 0       |
+|     mul_10ns_12ns_21_1_1_U86                                         | 1   |        | mul_ln33_13                    | mul       | auto                     | 0       |
+|     sparsemux_35_5_32_1_1_U102                                       |     |        | tmp_12                         | sparsemux | compactencoding_dontcare | 0       |
+|     mul_10ns_12ns_21_1_1_U87                                         | 1   |        | mul_ln33_14                    | mul       | auto                     | 0       |
+|     sparsemux_35_5_32_1_1_U103                                       |     |        | tmp_13                         | sparsemux | compactencoding_dontcare | 0       |
+|     add_ln33_7_fu_3854_p2                                            |     |        | add_ln33_7                     | add       | fabric                   | 0       |
+|     mul_10ns_12ns_21_1_1_U88                                         | 1   |        | mul_ln33_15                    | mul       | auto                     | 0       |
+|     sparsemux_35_5_32_1_1_U104                                       |     |        | tmp_14                         | sparsemux | compactencoding_dontcare | 0       |
+|     add_ln30_fu_3790_p2                                              |     |        | add_ln30                       | add       | fabric                   | 0       |
+|     add_ln29_1_fu_3568_p2                                            |     |        | add_ln29_1                     | add       | fabric                   | 0       |
+|     select_ln29_1_fu_3574_p3                                         |     |        | select_ln29_1                  | select    | auto_sel                 | 0       |
+|   + attention_block_Pipeline_VITIS_LOOP_104_6_VITIS_LOOP_105_7       | 0   |        |                                |           |                          |         |
+|     icmp_ln104_fu_623_p2                                             |     |        | icmp_ln104                     | seteq     | auto                     | 0       |
+|     add_ln104_1_fu_629_p2                                            |     |        | add_ln104_1                    | add       | fabric                   | 0       |
+|     add_ln104_fu_646_p2                                              |     |        | add_ln104                      | add       | fabric                   | 0       |
+|     icmp_ln105_fu_652_p2                                             |     |        | icmp_ln105                     | seteq     | auto                     | 0       |
+|     select_ln104_fu_658_p3                                           |     |        | select_ln104                   | select    | auto_sel                 | 0       |
+|     select_ln104_1_fu_666_p3                                         |     |        | select_ln104_1                 | select    | auto_sel                 | 0       |
+|     add_ln105_fu_722_p2                                              |     |        | add_ln105                      | add       | fabric                   | 0       |
+|   + attention_block_Pipeline_VITIS_LOOP_85_2                         | 0   |        |                                |           |                          |         |
+|     icmp_ln85_fu_533_p2                                              |     |        | icmp_ln85                      | seteq     | auto                     | 0       |
+|     add_ln85_fu_539_p2                                               |     |        | add_ln85                       | add       | fabric                   | 0       |
+|     icmp_ln91_fu_621_p2                                              |     |        | icmp_ln91                      | setne     | auto                     | 0       |
+|     icmp_ln91_1_fu_627_p2                                            |     |        | icmp_ln91_1                    | seteq     | auto                     | 0       |
+|     or_ln91_fu_633_p2                                                |     |        | or_ln91                        | or        | auto                     | 0       |
+|     icmp_ln91_2_fu_592_p2                                            |     |        | icmp_ln91_2                    | setne     | auto                     | 0       |
+|     icmp_ln91_3_fu_598_p2                                            |     |        | icmp_ln91_3                    | seteq     | auto                     | 0       |
+|     or_ln91_1_fu_639_p2                                              |     |        | or_ln91_1                      | or        | auto                     | 0       |
+|     fcmp_32ns_32ns_1_2_no_dsp_1_U212                                 |     |        | tmp_18                         | fcmp      | auto                     | 1       |
+|     and_ln91_fu_643_p2                                               |     |        | and_ln91                       | and       | auto                     | 0       |
+|     and_ln91_1_fu_649_p2                                             |     |        | and_ln91_1                     | and       | auto                     | 0       |
+|     max_score_2_fu_655_p3                                            |     |        | max_score_2                    | select    | auto_sel                 | 0       |
+|   + attention_block_Pipeline_VITIS_LOOP_94_4                         | 7   |        |                                |           |                          |         |
+|     icmp_ln94_fu_244_p2                                              |     |        | icmp_ln94                      | seteq     | auto                     | 0       |
+|     add_ln94_fu_250_p2                                               |     |        | add_ln94                       | add       | fabric                   | 0       |
+|     fexp_32ns_32ns_32_10_full_dsp_1_U249                             | 7   |        | e                              | fexp      | fulldsp                  | 9       |
+|   + attention_block_Pipeline_VITIS_LOOP_99_5                         | 0   |        |                                |           |                          |         |
+|     icmp_ln99_fu_280_p2                                              |     |        | icmp_ln99                      | seteq     | auto                     | 0       |
+|     add_ln99_fu_286_p2                                               |     |        | add_ln99                       | add       | fabric                   | 0       |
+|     sparsemux_17_3_32_1_1_U264                                       |     |        | tmp                            | sparsemux | compactencoding_dontcare | 0       |
+|     fdiv_32ns_32ns_32_16_no_dsp_1_U263                               |     |        | div                            | fdiv      | fabric                   | 15      |
+|   + project_output_limited                                           | 14  |        |                                |           |                          |         |
+|    + project_output_limited_Pipeline_VITIS_LOOP_54_1_VITIS_LOOP_55_2 | 14  |        |                                |           |                          |         |
+|      icmp_ln54_fu_2699_p2                                            |     |        | icmp_ln54                      | seteq     | auto                     | 0       |
+|      add_ln54_1_fu_2705_p2                                           |     |        | add_ln54_1                     | add       | fabric                   | 0       |
+|      add_ln54_fu_2722_p2                                             |     |        | add_ln54                       | add       | fabric                   | 0       |
+|      icmp_ln55_fu_2728_p2                                            |     |        | icmp_ln55                      | seteq     | auto                     | 0       |
+|      select_ln54_fu_2734_p3                                          |     |        | select_ln54                    | select    | auto_sel                 | 0       |
+|      select_ln54_1_fu_2742_p3                                        |     |        | select_ln54_1                  | select    | auto_sel                 | 0       |
+|      add_ln60_fu_2857_p2                                             |     |        | add_ln60                       | add       | fabric                   | 0       |
+|      mul_10ns_12ns_21_1_1_U364                                       | 1   |        | mul_ln58                       | mul       | auto                     | 0       |
+|      sparsemux_33_4_32_1_1_U380                                      |     |        | tmp                            | sparsemux | compactencoding_dontcare | 0       |
+|      add_ln58_fu_2790_p2                                             |     |        | add_ln58                       | add       | fabric                   | 0       |
+|      mul_10ns_12ns_21_1_1_U365                                       | 1   |        | mul_ln58_1                     | mul       | auto                     | 0       |
+|      sparsemux_33_4_32_1_1_U381                                      |     |        | tmp_s                          | sparsemux | compactencoding_dontcare | 0       |
+|      sparsemux_33_4_32_1_1_U366                                      |     |        | tmp_15                         | sparsemux | compactencoding_dontcare | 0       |
+|      sparsemux_33_4_32_1_1_U367                                      |     |        | tmp_16                         | sparsemux | compactencoding_dontcare | 0       |
+|      mul_10ns_12ns_21_1_1_U368                                       | 1   |        | mul_ln58_2                     | mul       | auto                     | 0       |
+|      sparsemux_33_4_32_1_1_U382                                      |     |        | tmp_17                         | sparsemux | compactencoding_dontcare | 0       |
+|      add_ln58_1_fu_2796_p2                                           |     |        | add_ln58_1                     | add       | fabric                   | 0       |
+|      mul_10ns_12ns_21_1_1_U369                                       | 1   |        | mul_ln58_3                     | mul       | auto                     | 0       |
+|      sparsemux_33_4_32_1_1_U383                                      |     |        | tmp_18                         | sparsemux | compactencoding_dontcare | 0       |
+|      mul_10ns_12ns_21_1_1_U370                                       | 1   |        | mul_ln58_4                     | mul       | auto                     | 0       |
+|      sparsemux_33_4_32_1_1_U384                                      |     |        | tmp_19                         | sparsemux | compactencoding_dontcare | 0       |
+|      add_ln58_2_fu_2802_p2                                           |     |        | add_ln58_2                     | add       | fabric                   | 0       |
+|      mul_10ns_12ns_21_1_1_U371                                       | 1   |        | mul_ln58_5                     | mul       | auto                     | 0       |
+|      sparsemux_33_4_32_1_1_U385                                      |     |        | tmp_20                         | sparsemux | compactencoding_dontcare | 0       |
+|      mul_10ns_12ns_21_1_1_U372                                       | 1   |        | mul_ln58_6                     | mul       | auto                     | 0       |
+|      sparsemux_33_4_32_1_1_U386                                      |     |        | tmp_21                         | sparsemux | compactencoding_dontcare | 0       |
+|      add_ln58_3_fu_2808_p2                                           |     |        | add_ln58_3                     | add       | fabric                   | 0       |
+|      mul_10ns_12ns_21_1_1_U373                                       | 1   |        | mul_ln58_7                     | mul       | auto                     | 0       |
+|      sparsemux_33_4_32_1_1_U387                                      |     |        | tmp_22                         | sparsemux | compactencoding_dontcare | 0       |
+|      mul_10ns_12ns_21_1_1_U374                                       | 1   |        | mul_ln58_8                     | mul       | auto                     | 0       |
+|      sparsemux_33_4_32_1_1_U388                                      |     |        | tmp_23                         | sparsemux | compactencoding_dontcare | 0       |
+|      add_ln58_4_fu_2814_p2                                           |     |        | add_ln58_4                     | add       | fabric                   | 0       |
+|      mul_10ns_12ns_21_1_1_U375                                       | 1   |        | mul_ln58_9                     | mul       | auto                     | 0       |
+|      sparsemux_33_4_32_1_1_U389                                      |     |        | tmp_24                         | sparsemux | compactencoding_dontcare | 0       |
+|      mul_10ns_12ns_21_1_1_U376                                       | 1   |        | mul_ln58_10                    | mul       | auto                     | 0       |
+|      sparsemux_33_4_32_1_1_U390                                      |     |        | tmp_25                         | sparsemux | compactencoding_dontcare | 0       |
+|      add_ln58_5_fu_2820_p2                                           |     |        | add_ln58_5                     | add       | fabric                   | 0       |
+|      mul_10ns_12ns_21_1_1_U377                                       | 1   |        | mul_ln58_11                    | mul       | auto                     | 0       |
+|      sparsemux_33_4_32_1_1_U391                                      |     |        | tmp_26                         | sparsemux | compactencoding_dontcare | 0       |
+|      mul_10ns_12ns_21_1_1_U378                                       | 1   |        | mul_ln58_12                    | mul       | auto                     | 0       |
+|      sparsemux_33_4_32_1_1_U392                                      |     |        | tmp_27                         | sparsemux | compactencoding_dontcare | 0       |
+|      xor_ln58_fu_3332_p2                                             |     |        | xor_ln58                       | xor       | auto                     | 0       |
+|      mul_10ns_12ns_21_1_1_U379                                       | 1   |        | mul_ln58_13                    | mul       | auto                     | 0       |
+|      sparsemux_33_4_32_1_1_U393                                      |     |        | tmp_28                         | sparsemux | compactencoding_dontcare | 0       |
+|      add_ln55_fu_2834_p2                                             |     |        | add_ln55                       | add       | fabric                   | 0       |
+|  + attention_top_Pipeline_VITIS_LOOP_27_3                            | 0   |        |                                |           |                          |         |
+|    icmp_ln27_fu_95_p2                                                |     |        | icmp_ln27                      | seteq     | auto                     | 0       |
+|    add_ln27_fu_101_p2                                                |     |        | add_ln27                       | add       | fabric                   | 0       |
++----------------------------------------------------------------------+-----+--------+--------------------------------+-----------+--------------------------+---------+
+
+
+================================================================
+== Storage Report
+================================================================
++--------------------------------------------+--------------+-----------+------+------+--------+---------------+------+---------+------------------+
+| Name                                       | Usage        | Type      | BRAM | URAM | Pragma | Variable      | Impl | Latency | Bitwidth, Depth, |
+|                                            |              |           |      |      |        |               |      |         | Banks            |
++--------------------------------------------+--------------+-----------+------+------+--------+---------------+------+---------+------------------+
+| + attention_top                            |              |           | 35   | 0    |        |               |      |         |                  |
+|   control_s_axi_U                          | interface    | s_axilite |      |      |        |               |      |         |                  |
+|   gmem_m_axi_U                             | interface    | m_axi     | 2    |      |        |               |      |         |                  |
+|   x_U                                      | ram_1p array |           |      |      |        | x             | auto | 1       | 32, 8, 1         |
+|   x_1_U                                    | ram_1p array |           |      |      |        | x_1           | auto | 1       | 32, 8, 1         |
+|   x_2_U                                    | ram_1p array |           |      |      |        | x_2           | auto | 1       | 32, 8, 1         |
+|   x_3_U                                    | ram_1p array |           |      |      |        | x_3           | auto | 1       | 32, 8, 1         |
+|   x_4_U                                    | ram_1p array |           |      |      |        | x_4           | auto | 1       | 32, 8, 1         |
+|   x_5_U                                    | ram_1p array |           |      |      |        | x_5           | auto | 1       | 32, 8, 1         |
+|   x_6_U                                    | ram_1p array |           |      |      |        | x_6           | auto | 1       | 32, 8, 1         |
+|   x_7_U                                    | ram_1p array |           |      |      |        | x_7           | auto | 1       | 32, 8, 1         |
+|   x_8_U                                    | ram_1p array |           |      |      |        | x_8           | auto | 1       | 32, 8, 1         |
+|   x_9_U                                    | ram_1p array |           |      |      |        | x_9           | auto | 1       | 32, 8, 1         |
+|   x_10_U                                   | ram_1p array |           |      |      |        | x_10          | auto | 1       | 32, 8, 1         |
+|   x_11_U                                   | ram_1p array |           |      |      |        | x_11          | auto | 1       | 32, 8, 1         |
+|   x_12_U                                   | ram_1p array |           |      |      |        | x_12          | auto | 1       | 32, 8, 1         |
+|   x_13_U                                   | ram_1p array |           |      |      |        | x_13          | auto | 1       | 32, 8, 1         |
+|   x_14_U                                   | ram_1p array |           |      |      |        | x_14          | auto | 1       | 32, 8, 1         |
+|   x_15_U                                   | ram_1p array |           |      |      |        | x_15          | auto | 1       | 32, 8, 1         |
+|   w_U                                      | ram_1p array |           | 2    |      |        | w             | auto | 1       | 32, 61, 1        |
+|   w_1_U                                    | ram_2p array |           | 2    |      |        | w_1           | auto | 1       | 32, 61, 1        |
+|   w_2_U                                    | ram_2p array |           | 2    |      |        | w_2           | auto | 1       | 32, 61, 1        |
+|   w_3_U                                    | ram_2p array |           | 2    |      |        | w_3           | auto | 1       | 32, 61, 1        |
+|   w_4_U                                    | ram_2p array |           | 2    |      |        | w_4           | auto | 1       | 32, 61, 1        |
+|   w_5_U                                    | ram_2p array |           | 2    |      |        | w_5           | auto | 1       | 32, 61, 1        |
+|   w_6_U                                    | ram_2p array |           | 2    |      |        | w_6           | auto | 1       | 32, 61, 1        |
+|   w_7_U                                    | ram_2p array |           | 2    |      |        | w_7           | auto | 1       | 32, 61, 1        |
+|   w_8_U                                    | ram_2p array |           | 2    |      |        | w_8           | auto | 1       | 32, 61, 1        |
+|   w_9_U                                    | ram_2p array |           | 2    |      |        | w_9           | auto | 1       | 32, 61, 1        |
+|   w_10_U                                   | ram_2p array |           | 2    |      |        | w_10          | auto | 1       | 32, 61, 1        |
+|   w_11_U                                   | ram_2p array |           | 2    |      |        | w_11          | auto | 1       | 32, 61, 1        |
+|   w_12_U                                   | ram_2p array |           | 2    |      |        | w_12          | auto | 1       | 32, 61, 1        |
+|   w_13_U                                   | ram_2p array |           | 2    |      |        | w_13          | auto | 1       | 32, 61, 1        |
+|   w_14_U                                   | ram_2p array |           | 2    |      |        | w_14          | auto | 1       | 32, 61, 1        |
+|   w_15_U                                   | ram_2p array |           | 2    |      |        | w_15          | auto | 1       | 32, 61, 1        |
+|   w_16_U                                   | ram_1p array |           | 2    |      |        | w_16          | auto | 1       | 32, 61, 1        |
+|   y_U                                      | ram_1p array |           | 2    |      |        | y             | auto | 1       | 32, 128, 1       |
+|  + attention_block                         |              |           | 0    | 0    |        |               |      |         |                  |
+|    probability_0_U                         | ram_1p array |           |      |      |        | probability_0 | auto | 1       | 32, 8, 1         |
+|    probability_1_U                         | ram_1p array |           |      |      |        | probability_1 | auto | 1       | 32, 8, 1         |
+|    probability_2_U                         | ram_1p array |           |      |      |        | probability_2 | auto | 1       | 32, 8, 1         |
+|    probability_3_U                         | ram_1p array |           |      |      |        | probability_3 | auto | 1       | 32, 8, 1         |
+|    probability_4_U                         | ram_1p array |           |      |      |        | probability_4 | auto | 1       | 32, 8, 1         |
+|    probability_5_U                         | ram_1p array |           |      |      |        | probability_5 | auto | 1       | 32, 8, 1         |
+|    probability_6_U                         | ram_1p array |           |      |      |        | probability_6 | auto | 1       | 32, 8, 1         |
+|    probability_7_U                         | ram_1p array |           |      |      |        | probability_7 | auto | 1       | 32, 8, 1         |
+|    q_U                                     | ram_1p array |           |      |      |        | q             | auto | 1       | 32, 8, 1         |
+|    q_1_U                                   | ram_1p array |           |      |      |        | q_1           | auto | 1       | 32, 8, 1         |
+|    q_2_U                                   | ram_1p array |           |      |      |        | q_2           | auto | 1       | 32, 8, 1         |
+|    q_3_U                                   | ram_1p array |           |      |      |        | q_3           | auto | 1       | 32, 8, 1         |
+|    q_4_U                                   | ram_1p array |           |      |      |        | q_4           | auto | 1       | 32, 8, 1         |
+|    q_5_U                                   | ram_1p array |           |      |      |        | q_5           | auto | 1       | 32, 8, 1         |
+|    q_6_U                                   | ram_1p array |           |      |      |        | q_6           | auto | 1       | 32, 8, 1         |
+|    q_7_U                                   | ram_1p array |           |      |      |        | q_7           | auto | 1       | 32, 8, 1         |
+|    q_8_U                                   | ram_1p array |           |      |      |        | q_8           | auto | 1       | 32, 8, 1         |
+|    q_9_U                                   | ram_1p array |           |      |      |        | q_9           | auto | 1       | 32, 8, 1         |
+|    q_10_U                                  | ram_1p array |           |      |      |        | q_10          | auto | 1       | 32, 8, 1         |
+|    q_11_U                                  | ram_1p array |           |      |      |        | q_11          | auto | 1       | 32, 8, 1         |
+|    q_12_U                                  | ram_1p array |           |      |      |        | q_12          | auto | 1       | 32, 8, 1         |
+|    q_13_U                                  | ram_1p array |           |      |      |        | q_13          | auto | 1       | 32, 8, 1         |
+|    fmul_32ns_32ns_32_4_max_dsp_1_U557      | ram_1p array |           |      |      |        | q_14          | auto | 1       | 32, 8, 1         |
+|    faddfsub_32ns_32ns_32_7_full_dsp_1_U541 | ram_1p array |           |      |      |        | q_15          | auto | 1       | 32, 8, 1         |
+|    k_U                                     | ram_1p array |           |      |      |        | k             | auto | 1       | 32, 8, 1         |
+|    faddfsub_32ns_32ns_32_7_full_dsp_1_U541 | ram_1p array |           |      |      |        | k_1           | auto | 1       | 32, 8, 1         |
+|    fmul_32ns_32ns_32_4_max_dsp_1_U558      | ram_1p array |           |      |      |        | k_2           | auto | 1       | 32, 8, 1         |
+|    faddfsub_32ns_32ns_32_7_full_dsp_1_U541 | ram_1p array |           |      |      |        | k_3           | auto | 1       | 32, 8, 1         |
+|    k_4_U                                   | ram_1p array |           |      |      |        | k_4           | auto | 1       | 32, 8, 1         |
+|    k_5_U                                   | ram_1p array |           |      |      |        | k_5           | auto | 1       | 32, 8, 1         |
+|    fmul_32ns_32ns_32_4_max_dsp_1_U559      | ram_1p array |           |      |      |        | k_6           | auto | 1       | 32, 8, 1         |
+|    fadd_32ns_32ns_32_7_full_dsp_1_U542     | ram_1p array |           |      |      |        | k_7           | auto | 1       | 32, 8, 1         |
+|    k_8_U                                   | ram_1p array |           |      |      |        | k_8           | auto | 1       | 32, 8, 1         |
+|    k_9_U                                   | ram_1p array |           |      |      |        | k_9           | auto | 1       | 32, 8, 1         |
+|    fmul_32ns_32ns_32_4_max_dsp_1_U560      | ram_1p array |           |      |      |        | k_10          | auto | 1       | 32, 8, 1         |
+|    fadd_32ns_32ns_32_7_full_dsp_1_U542     | ram_1p array |           |      |      |        | k_11          | auto | 1       | 32, 8, 1         |
+|    k_12_U                                  | ram_1p array |           |      |      |        | k_12          | auto | 1       | 32, 8, 1         |
+|    k_13_U                                  | ram_1p array |           |      |      |        | k_13          | auto | 1       | 32, 8, 1         |
+|    fmul_32ns_32ns_32_4_max_dsp_1_U561      | ram_1p array |           |      |      |        | k_14          | auto | 1       | 32, 8, 1         |
+|    fadd_32ns_32ns_32_7_full_dsp_1_U543     | ram_1p array |           |      |      |        | k_15          | auto | 1       | 32, 8, 1         |
+|    v_U                                     | ram_1p array |           |      |      |        | v             | auto | 1       | 32, 16, 1        |
+|    v_1_U                                   | ram_1p array |           |      |      |        | v_1           | auto | 1       | 32, 16, 1        |
+|    fmul_32ns_32ns_32_4_max_dsp_1_U562      | ram_1p array |           |      |      |        | v_2           | auto | 1       | 32, 16, 1        |
+|    fadd_32ns_32ns_32_7_full_dsp_1_U543     | ram_1p array |           |      |      |        | v_3           | auto | 1       | 32, 16, 1        |
+|    v_4_U                                   | ram_1p array |           |      |      |        | v_4           | auto | 1       | 32, 16, 1        |
+|    v_5_U                                   | ram_1p array |           |      |      |        | v_5           | auto | 1       | 32, 16, 1        |
+|    fmul_32ns_32ns_32_4_max_dsp_1_U563      | ram_1p array |           |      |      |        | v_6           | auto | 1       | 32, 16, 1        |
+|    fadd_32ns_32ns_32_7_full_dsp_1_U544     | ram_1p array |           |      |      |        | v_7           | auto | 1       | 32, 16, 1        |
+|    context_U                               | ram_1p array |           |      |      |        | context       | auto | 1       | 32, 8, 1         |
+|    context_1_U                             | ram_1p array |           |      |      |        | context_1     | auto | 1       | 32, 8, 1         |
+|    fmul_32ns_32ns_32_4_max_dsp_1_U564      | ram_1p array |           |      |      |        | context_2     | auto | 1       | 32, 8, 1         |
+|    fadd_32ns_32ns_32_7_full_dsp_1_U544     | ram_1p array |           |      |      |        | context_3     | auto | 1       | 32, 8, 1         |
+|    context_4_U                             | ram_1p array |           |      |      |        | context_4     | auto | 1       | 32, 8, 1         |
+|    fmul_32ns_32ns_32_4_max_dsp_1_U557      | ram_1p array |           |      |      |        | context_5     | auto | 1       | 32, 8, 1         |
+|    fmul_32ns_32ns_32_4_max_dsp_1_U565      | ram_1p array |           |      |      |        | context_6     | auto | 1       | 32, 8, 1         |
+|    fadd_32ns_32ns_32_7_full_dsp_1_U545     | ram_1p array |           |      |      |        | context_7     | auto | 1       | 32, 8, 1         |
+|    context_8_U                             | ram_1p array |           |      |      |        | context_8     | auto | 1       | 32, 8, 1         |
+|    fmul_32ns_32ns_32_4_max_dsp_1_U558      | ram_1p array |           |      |      |        | context_9     | auto | 1       | 32, 8, 1         |
+|    fmul_32ns_32ns_32_4_max_dsp_1_U557      | ram_1p array |           |      |      |        | context_10    | auto | 1       | 32, 8, 1         |
+|    fadd_32ns_32ns_32_7_full_dsp_1_U545     | ram_1p array |           |      |      |        | context_11    | auto | 1       | 32, 8, 1         |
+|    context_12_U                            | ram_1p array |           |      |      |        | context_12    | auto | 1       | 32, 8, 1         |
+|    fmul_32ns_32ns_32_4_max_dsp_1_U559      | ram_1p array |           |      |      |        | context_13    | auto | 1       | 32, 8, 1         |
+|    fmul_32ns_32ns_32_4_max_dsp_1_U558      | ram_1p array |           |      |      |        | context_14    | auto | 1       | 32, 8, 1         |
+|    fadd_32ns_32ns_32_7_full_dsp_1_U546     | ram_1p array |           |      |      |        | context_15    | auto | 1       | 32, 8, 1         |
+|    score_U                                 | ram_1p array |           |      |      |        | score         | auto | 1       | 32, 8, 1         |
++--------------------------------------------+--------------+-----------+------+------+--------+---------------+------+---------+------------------+
+
+
+================================================================
+== Pragma Report
+================================================================
+* Ignored Pragmas
++------------+----------------+---------------------------------------------------------------------------+---------------------------------------------------------------+
+| Type       | Options        | Location                                                                  | Messages                                                      |
++------------+----------------+---------------------------------------------------------------------------+---------------------------------------------------------------+
+| ALLOCATION | instances=fmul | ../hls_src/attention_resource_limited_v2.cpp:18 in project_qkv_limited    | unexpected pragma argument 'fmul', expects function/operation |
+| ALLOCATION | instances=fadd | ../hls_src/attention_resource_limited_v2.cpp:19 in project_qkv_limited    | unexpected pragma argument 'fadd', expects function/operation |
+| ALLOCATION | instances=fmul | ../hls_src/attention_resource_limited_v2.cpp:51 in project_output_limited | unexpected pragma argument 'fmul', expects function/operation |
+| ALLOCATION | instances=fadd | ../hls_src/attention_resource_limited_v2.cpp:52 in project_output_limited | unexpected pragma argument 'fadd', expects function/operation |
+| ALLOCATION | instances=fmul | ../hls_src/attention_resource_limited_v2.cpp:69 in attention_block        | unexpected pragma argument 'fmul', expects function/operation |
+| ALLOCATION | instances=fadd | ../hls_src/attention_resource_limited_v2.cpp:70 in attention_block        | unexpected pragma argument 'fadd', expects function/operation |
++------------+----------------+---------------------------------------------------------------------------+---------------------------------------------------------------+
+
+* Valid Pragma Syntax
++-----------+--------------------------------------------------------+---------------------------------------------------------------------------+
+| Type      | Options                                                | Location                                                                  |
++-----------+--------------------------------------------------------+---------------------------------------------------------------------------+
+| INLINE    | off                                                    | ../hls_src/attention_resource_limited_v2.cpp:17 in project_qkv_limited    |
+| PIPELINE  | off                                                    | ../hls_src/attention_resource_limited_v2.cpp:24 in project_qkv_limited    |
+| UNROLL    | off                                                    | ../hls_src/attention_resource_limited_v2.cpp:25 in project_qkv_limited    |
+| INLINE    | off                                                    | ../hls_src/attention_resource_limited_v2.cpp:50 in project_output_limited |
+| INLINE    | off                                                    | ../hls_src/attention_resource_limited_v2.cpp:68 in attention_block        |
+| INTERFACE | m_axi port=input offset=slave bundle=gmem depth=128    | ../hls_src/attention_top.cpp:10 in attention_top, input                   |
+| INTERFACE | m_axi port=weights offset=slave bundle=gmem depth=1024 | ../hls_src/attention_top.cpp:11 in attention_top, weights                 |
+| INTERFACE | m_axi port=output offset=slave bundle=gmem depth=128   | ../hls_src/attention_top.cpp:12 in attention_top, output                  |
+| INTERFACE | s_axilite port=input bundle=control                    | ../hls_src/attention_top.cpp:13 in attention_top, input                   |
+| INTERFACE | s_axilite port=weights bundle=control                  | ../hls_src/attention_top.cpp:14 in attention_top, weights                 |
+| INTERFACE | s_axilite port=output bundle=control                   | ../hls_src/attention_top.cpp:15 in attention_top, output                  |
+| INTERFACE | s_axilite port=return bundle=control                   | ../hls_src/attention_top.cpp:16 in attention_top, return                  |
++-----------+--------------------------------------------------------+---------------------------------------------------------------------------+
+
+

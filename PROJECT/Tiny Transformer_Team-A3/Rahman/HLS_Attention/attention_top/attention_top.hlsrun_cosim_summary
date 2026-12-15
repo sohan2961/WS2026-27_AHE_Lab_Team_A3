@@ -1,0 +1,227 @@
+<ENTRY>
+{
+ "thisFile": "C:/Vitis\\Project_Team_A3\\hls_attention\\attention_top\\attention_top.hlsrun_cosim_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "11/26/26 11:34:53",
+ "timestampMillis": "1795689293568",
+ "buildStep": {
+  "cmdId": "7bd91167-d877-4a4d-a46c-0f6c8a1216b6",
+  "name": "vitis-run",
+  "logFile": "C:/Vitis\\Project_Team_A3\\hls_attention\\attention_top\\logs\\attention_top.steps.log",
+  "commandLine": "C:/Xilinx/2025.1/Vitis/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --cosim --config C:\\Vitis\\Project_Team_A3\\hls_attention\\hls_config.cfg --work_dir attention_top ",
+  "args": [
+   "--mode",
+   "hls",
+   "--cosim",
+   "--config",
+   "C:\\Vitis\\Project_Team_A3\\hls_attention\\hls_config.cfg",
+   "--work_dir",
+   "attention_top"
+  ],
+  "iniFiles": [],
+  "cwd": "C:\\Vitis\\Project_Team_A3\\hls_attention"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/26/26 11:34:53",
+ "timestampMillis": "1795689293568",
+ "status": {
+  "cmdId": "7bd91167-d877-4a4d-a46c-0f6c8a1216b6",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "11/26/26 11:34:58",
+ "timestampMillis": "1795689298239",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_RTL_COSIM",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "attention_top",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/Vitis\\Project_Team_A3\\hls_src\\attention_resource_limited_v2.cpp",
+     "C:/Vitis\\Project_Team_A3\\hls_src\\attention_top.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2025.1"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "11/26/26 11:34:58",
+ "timestampMillis": "1795689298242",
+ "buildStep": {
+  "cmdId": "f5b32a98-9067-4729-996c-b3f23775b020",
+  "name": "",
+  "logFile": "C:/Vitis\\Project_Team_A3\\hls_attention\\attention_top\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\Vitis\\Project_Team_A3\\hls_attention"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/26/26 11:34:58",
+ "timestampMillis": "1795689298243",
+ "status": {
+  "cmdId": "f5b32a98-9067-4729-996c-b3f23775b020",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/26/26 11:34:58",
+ "timestampMillis": "1795689298243",
+ "report": {
+  "path": "C:/Vitis\\Project_Team_A3\\hls_attention\\attention_top\\hls\\sim\\report\\attention_top_cosim.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "HLS_COSIMULATION",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/26/26 11:34:58",
+ "timestampMillis": "1795689298244",
+ "report": {
+  "path": "C:/Vitis\\Project_Team_A3\\hls_attention\\attention_top\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_DATAFLOW",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/26/26 11:34:58",
+ "timestampMillis": "1795689298245",
+ "report": {
+  "path": "C:/Vitis\\Project_Team_A3\\hls_attention\\attention_top\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_FUNCTION_CALL_GRAPH_COSIM",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/26/26 11:34:58",
+ "timestampMillis": "1795689298246",
+ "report": {
+  "path": "C:/Vitis\\Project_Team_A3\\hls_attention\\attention_top\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_TIMELINE_TRACE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/26/26 11:34:58",
+ "timestampMillis": "1795689298247",
+ "report": {
+  "path": "C:/Vitis\\Project_Team_A3\\hls_attention\\attention_top\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_WAVE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/26/26 11:37:25",
+ "timestampMillis": "1795689445633",
+ "status": {
+  "cmdId": "f5b32a98-9067-4729-996c-b3f23775b020",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/26/26 11:37:25",
+ "timestampMillis": "1795689445714",
+ "status": {
+  "cmdId": "7bd91167-d877-4a4d-a46c-0f6c8a1216b6",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/26/26 11:37:25",
+ "timestampMillis": "1795689445715",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/26/26 11:37:25",
+ "timestampMillis": "1795689445715",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

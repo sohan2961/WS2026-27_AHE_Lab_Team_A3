@@ -1,0 +1,20 @@
+build/
+__pycache__/
+*.py[cod]
+.venv/
+.Xil/
+*.cache/
+*.runs/
+*.hw/
+*.jou
+*.wdb
+*.dcp
+*.exe
+*.o
+~$*
+.DS_Store
+Thumbs.db
+# Deployment and evidence are intentionally tracked.
+team_a3_nexys_attention_hls/
+team_a3_nexys_attention_v2_hls/
+team_a3_nexys_full_hls/

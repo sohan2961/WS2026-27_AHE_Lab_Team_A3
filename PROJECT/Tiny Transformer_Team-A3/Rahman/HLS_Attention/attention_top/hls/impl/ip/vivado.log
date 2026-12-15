@@ -1,0 +1,87 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Thu Nov 26 11:41:28 2026
+# Process ID         : 46588
+# Current directory  : C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/impl/ip
+# Command line       : vivado.exe -notrace -mode batch -source run_ippack.tcl
+# Log file           : C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/impl/ip/vivado.log
+# Journal file       : C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/impl/ip\vivado.jou
+# Running On         : DESKTOP-4GS9OU6
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : AMD Ryzen 7 7435HS                             
+# CPU Frequency      : 3094 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 16849 MB
+# Swap memory        : 22548 MB
+# Total Virtual      : 39397 MB
+# Available Virtual  : 15908 MB
+#-----------------------------------------------------------
+source run_ippack.tcl -notrace
+INFO: calling package_hls_ip ip_types=vitis sysgen json_file=C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/hls_data.json outdir=C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/impl/ip srcdir=C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls ippack_options_dict= ippack_options_dict=
+INFO: Copied 1 ipmisc file(s) to C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/impl/ip/misc
+INFO: Copied 31 verilog file(s) to C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/impl/ip/hdl/verilog
+INFO: Copied 31 vhdl file(s) to C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/impl/ip/hdl/vhdl
+INFO: Copied 10 swdriver file(s) to C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/impl/ip/drivers
+Generating 6 subcores in C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/impl/ip/subcore_prj:
+impl/misc/attention_top_fadd_32ns_32ns_32_7_full_dsp_1_ip.tcl
+impl/misc/attention_top_faddfsub_32ns_32ns_32_7_full_dsp_1_ip.tcl
+impl/misc/attention_top_fcmp_32ns_32ns_1_2_no_dsp_1_ip.tcl
+impl/misc/attention_top_fdiv_32ns_32ns_32_16_no_dsp_1_ip.tcl
+impl/misc/attention_top_fexp_32ns_32ns_32_10_full_dsp_1_ip.tcl
+impl/misc/attention_top_fmul_32ns_32ns_32_4_max_dsp_1_ip.tcl
+INFO: Using COE_DIR=C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/impl/ip/hdl/verilog
+INFO: Generating attention_top_fadd_32ns_32ns_32_7_full_dsp_1_ip via file impl/misc/attention_top_fadd_32ns_32ns_32_7_full_dsp_1_ip.tcl
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/2025.1/Vivado/data/ip'.
+WARNING: [IP_Flow 19-4832] The IP name 'attention_top_fadd_32ns_32ns_32_7_full_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'attention_top_fadd_32ns_32ns_32_7_full_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'attention_top_fadd_32ns_32ns_32_7_full_dsp_1_ip'...
+INFO: Done generating attention_top_fadd_32ns_32ns_32_7_full_dsp_1_ip via file impl/misc/attention_top_fadd_32ns_32ns_32_7_full_dsp_1_ip.tcl
+INFO: Generating attention_top_faddfsub_32ns_32ns_32_7_full_dsp_1_ip via file impl/misc/attention_top_faddfsub_32ns_32ns_32_7_full_dsp_1_ip.tcl
+WARNING: [IP_Flow 19-4832] The IP name 'attention_top_faddfsub_32ns_32ns_32_7_full_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'attention_top_faddfsub_32ns_32ns_32_7_full_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'attention_top_faddfsub_32ns_32ns_32_7_full_dsp_1_ip'...
+INFO: Done generating attention_top_faddfsub_32ns_32ns_32_7_full_dsp_1_ip via file impl/misc/attention_top_faddfsub_32ns_32ns_32_7_full_dsp_1_ip.tcl
+INFO: Generating attention_top_fcmp_32ns_32ns_1_2_no_dsp_1_ip via file impl/misc/attention_top_fcmp_32ns_32ns_1_2_no_dsp_1_ip.tcl
+WARNING: [IP_Flow 19-4832] The IP name 'attention_top_fcmp_32ns_32ns_1_2_no_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'attention_top_fcmp_32ns_32ns_1_2_no_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'attention_top_fcmp_32ns_32ns_1_2_no_dsp_1_ip'...
+INFO: Done generating attention_top_fcmp_32ns_32ns_1_2_no_dsp_1_ip via file impl/misc/attention_top_fcmp_32ns_32ns_1_2_no_dsp_1_ip.tcl
+INFO: Generating attention_top_fdiv_32ns_32ns_32_16_no_dsp_1_ip via file impl/misc/attention_top_fdiv_32ns_32ns_32_16_no_dsp_1_ip.tcl
+WARNING: [IP_Flow 19-4832] The IP name 'attention_top_fdiv_32ns_32ns_32_16_no_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'attention_top_fdiv_32ns_32ns_32_16_no_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'attention_top_fdiv_32ns_32ns_32_16_no_dsp_1_ip'...
+INFO: Done generating attention_top_fdiv_32ns_32ns_32_16_no_dsp_1_ip via file impl/misc/attention_top_fdiv_32ns_32ns_32_16_no_dsp_1_ip.tcl
+INFO: Generating attention_top_fexp_32ns_32ns_32_10_full_dsp_1_ip via file impl/misc/attention_top_fexp_32ns_32ns_32_10_full_dsp_1_ip.tcl
+WARNING: [IP_Flow 19-4832] The IP name 'attention_top_fexp_32ns_32ns_32_10_full_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'attention_top_fexp_32ns_32ns_32_10_full_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'attention_top_fexp_32ns_32ns_32_10_full_dsp_1_ip'...
+INFO: Done generating attention_top_fexp_32ns_32ns_32_10_full_dsp_1_ip via file impl/misc/attention_top_fexp_32ns_32ns_32_10_full_dsp_1_ip.tcl
+INFO: Generating attention_top_fmul_32ns_32ns_32_4_max_dsp_1_ip via file impl/misc/attention_top_fmul_32ns_32ns_32_4_max_dsp_1_ip.tcl
+WARNING: [IP_Flow 19-4832] The IP name 'attention_top_fmul_32ns_32ns_32_4_max_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'attention_top_fmul_32ns_32ns_32_4_max_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'attention_top_fmul_32ns_32ns_32_4_max_dsp_1_ip'...
+INFO: Done generating attention_top_fmul_32ns_32ns_32_4_max_dsp_1_ip via file impl/misc/attention_top_fmul_32ns_32ns_32_4_max_dsp_1_ip.tcl
+INFO: Found 1 unique subcore IP: xilinx.com:ip:floating_point:7.1
+INFO: Copied 6 subcore files: C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/impl/ip/hdl/ip/attention_top_faddfsub_32ns_32ns_32_7_full_dsp_1_ip/attention_top_faddfsub_32ns_32ns_32_7_full_dsp_1_ip.xci C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/impl/ip/hdl/ip/attention_top_fadd_32ns_32ns_32_7_full_dsp_1_ip/attention_top_fadd_32ns_32ns_32_7_full_dsp_1_ip.xci C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/impl/ip/hdl/ip/attention_top_fcmp_32ns_32ns_1_2_no_dsp_1_ip/attention_top_fcmp_32ns_32ns_1_2_no_dsp_1_ip.xci C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/impl/ip/hdl/ip/attention_top_fdiv_32ns_32ns_32_16_no_dsp_1_ip/attention_top_fdiv_32ns_32ns_32_16_no_dsp_1_ip.xci C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/impl/ip/hdl/ip/attention_top_fexp_32ns_32ns_32_10_full_dsp_1_ip/attention_top_fexp_32ns_32ns_32_10_full_dsp_1_ip.xci C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/impl/ip/hdl/ip/attention_top_fmul_32ns_32ns_32_4_max_dsp_1_ip/attention_top_fmul_32ns_32ns_32_4_max_dsp_1_ip.xci
+INFO: Import ports from HDL: C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/impl/ip/hdl/vhdl/attention_top.vhd (attention_top)
+INFO: Add axi4lite interface s_axi_control
+INFO: Add clock interface ap_clk
+INFO: Add reset interface ap_rst_n
+INFO: Add interrupt interface interrupt
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/2025.1/Vivado/data/ip'.
+INFO: Add axi4full interface m_axi_gmem
+INFO: Calling post_process_vitis to specialize IP
+INFO: Calling post_process_sysgen to specialize IP
+Generating sysgen info xml from json file
+INFO: Created IP C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/impl/ip/component.xml
+INFO: Created IP archive C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/impl/ip/xilinx_com_hls_attention_top_1_0.zip
+INFO: [Common 17-206] Exiting Vivado at Thu Nov 26 11:41:46 2026...

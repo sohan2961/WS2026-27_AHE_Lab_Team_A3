@@ -1,0 +1,953 @@
+  **** HLS Build v2025.1 6135595
+INFO: [HLS 200-2005] Using work_dir C:/Vitis/Project_Team_A3/hls_attention/attention_top 
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Vitis/Project_Team_A3/hls_attention/attention_top/vitis-comp.json
+INFO: [HLS 200-10] Creating and opening component 'C:/Vitis/Project_Team_A3/hls_attention/attention_top'.
+INFO: [HLS 200-1611] Setting target device to 'xc7a100t-csg324-1'
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-2174] Applying component config ini file C:/Vitis/Project_Team_A3/hls_attention/hls_config.cfg
+INFO: [HLS 200-1465] Applying config ini 'syn.file=C:/Vitis/Project_Team_A3/hls_src/attention_resource_limited_v2.cpp' from C:/Vitis/Project_Team_A3/hls_attention/hls_config.cfg(8)
+INFO: [HLS 200-10] Adding design file 'C:/Vitis/Project_Team_A3/hls_src/attention_resource_limited_v2.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=C:/Vitis/Project_Team_A3/hls_src/attention_top.cpp' from C:/Vitis/Project_Team_A3/hls_attention/hls_config.cfg(9)
+INFO: [HLS 200-10] Adding design file 'C:/Vitis/Project_Team_A3/hls_src/attention_top.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=C:/Vitis/Project_Team_A3/hls_src/attention_testbench.cpp' from C:/Vitis/Project_Team_A3/hls_attention/hls_config.cfg(10)
+INFO: [HLS 200-10] Adding test bench file 'C:/Vitis/Project_Team_A3/hls_src/attention_testbench.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=C:/Vitis/Project_Team_A3/hls_src/data' from C:/Vitis/Project_Team_A3/hls_attention/hls_config.cfg(11)
+INFO: [HLS 200-10] Adding test bench file 'C:/Vitis/Project_Team_A3/hls_src/data' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.top=attention_top' from C:/Vitis/Project_Team_A3/hls_attention/hls_config.cfg(7)
+INFO: [HLS 200-1465] Applying config ini 'flow_target=vivado' from C:/Vitis/Project_Team_A3/hls_attention/hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying config ini 'part=xc7a100tcsg324-1' from C:/Vitis/Project_Team_A3/hls_attention/hls_config.cfg(1)
+INFO: [HLS 200-1465] Applying config ini 'clock=10ns' from C:/Vitis/Project_Team_A3/hls_attention/hls_config.cfg(12)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1465] Applying config ini 'cosim.rtl=vhdl' from C:/Vitis/Project_Team_A3/hls_attention/hls_config.cfg(13)
+INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from C:/Vitis/Project_Team_A3/hls_attention/hls_config.cfg(5)
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Vitis/Project_Team_A3/hls_attention/attention_top/vitis-comp.json
+INFO: [COSIM 212-47] Using XSIM for RTL simulation.
+INFO: [COSIM 212-14] Instrumenting C test bench ...
+   Build using "C:/Xilinx/2025.1/Vitis/win64/tools/vcxx/libexec/clang++"
+   Compiling apatb_attention_top.cpp
+   Compiling attention_testbench.cpp_pre.cpp.tb.cpp
+   Compiling attention_top.cpp_pre.cpp.tb.cpp
+   Compiling attention_resource_limited_v2.cpp_pre.cpp.tb.cpp
+   Compiling apatb_attention_top_ir.ll
+   Generating cosim.tv.exe
+INFO: [COSIM 212-302] Starting C TB testing ... 
+PASS Nexys attention_top (8x16); failed=0; max_abs_error=4.47035e-08
+INFO: [COSIM 212-333] Generating C post check test bench ...
+INFO: [COSIM 212-12] Generating RTL test bench ...
+
+****** Vivado v2025.1 (64-bit)
+  **** SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+  **** IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+  **** SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+  **** Start of session at: Thu Nov 26 11:35:11 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source run_vivado_gen_ip.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/2025.1/Vivado/data/ip'.
+WARNING: [IP_Flow 19-4832] The IP name 'attention_top_faddfsub_32ns_32ns_32_7_full_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'attention_top_faddfsub_32ns_32ns_32_7_full_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'attention_top_faddfsub_32ns_32ns_32_7_full_dsp_1_ip'...
+WARNING: [IP_Flow 19-4832] The IP name 'attention_top_fadd_32ns_32ns_32_7_full_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'attention_top_fadd_32ns_32ns_32_7_full_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'attention_top_fadd_32ns_32ns_32_7_full_dsp_1_ip'...
+WARNING: [IP_Flow 19-4832] The IP name 'attention_top_fcmp_32ns_32ns_1_2_no_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'attention_top_fcmp_32ns_32ns_1_2_no_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'attention_top_fcmp_32ns_32ns_1_2_no_dsp_1_ip'...
+WARNING: [IP_Flow 19-4832] The IP name 'attention_top_fdiv_32ns_32ns_32_16_no_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'attention_top_fdiv_32ns_32ns_32_16_no_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'attention_top_fdiv_32ns_32ns_32_16_no_dsp_1_ip'...
+WARNING: [IP_Flow 19-4832] The IP name 'attention_top_fexp_32ns_32ns_32_10_full_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'attention_top_fexp_32ns_32ns_32_10_full_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'attention_top_fexp_32ns_32ns_32_10_full_dsp_1_ip'...
+WARNING: [IP_Flow 19-4832] The IP name 'attention_top_fmul_32ns_32ns_32_4_max_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'attention_top_fmul_32ns_32ns_32_4_max_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'attention_top_fmul_32ns_32ns_32_4_max_dsp_1_ip'...
+INFO: [Common 17-206] Exiting Vivado at Thu Nov 26 11:35:37 2026...
+INFO: [COSIM 212-1] *** C/RTL co-simulation file generation completed. ***
+INFO: [COSIM 212-322] Starting VHDL simulation. 
+INFO: [COSIM 212-15] Starting XSIM ...
+
+C:\Vitis\Project_Team_A3\hls_attention\attention_top\hls\sim\vhdl>set PATH= 
+
+C:\Vitis\Project_Team_A3\hls_attention\attention_top\hls\sim\vhdl>call C:/Xilinx/2025.1/Vivado/bin/xelab xil_defaultlib.apatb_attention_top_top glbl -Oenable_linking_all_libraries -prj attention_top.prj -L smartconnect_v1_0 -L axi_protocol_checker_v1_1_12 -L axi_protocol_checker_v1_1_13 -L axis_protocol_checker_v1_1_11 -L axis_protocol_checker_v1_1_12 -L xil_defaultlib -L unisims -L unisims_ver -L xpm  -L floating_point_v7_1_20 -L floating_point_v7_0_25 --lib "ieee_proposed=./ieee_proposed" -L uvm -relax -i ./svr -i ./axivip -i ./svtb -i ./file_agent -i ./attention_top_subsystem -s attention_top  
+Vivado Simulator v2025.1.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Xilinx/2025.1/Vivado/bin/unwrapped/win64.o/xelab.exe xil_defaultlib.apatb_attention_top_top glbl -Oenable_linking_all_libraries -prj attention_top.prj -L smartconnect_v1_0 -L axi_protocol_checker_v1_1_12 -L axi_protocol_checker_v1_1_13 -L axis_protocol_checker_v1_1_11 -L axis_protocol_checker_v1_1_12 -L xil_defaultlib -L unisims -L unisims_ver -L xpm -L floating_point_v7_1_20 -L floating_point_v7_0_25 --lib ieee_proposed=./ieee_proposed -L uvm -relax -i ./svr -i ./axivip -i ./svtb -i ./file_agent -i ./attention_top_subsystem -s attention_top 
+Multi-threading is on. Using 14 slave threads.
+Determining compilation order of HDL files.
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/glbl.v" into library work
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/attention_top.autotb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module apatb_attention_top_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/file_agent/file_agent_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/axivip/axi_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/axivip/axi_if.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/attention_top_subsystem/attention_top_subsystem_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/svtb/misc_interface.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/svtb/sv_module_top.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sv_module_top
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/AESL_sim_pkg.vhd" into library xil_defaultlib
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/ip/xil_defaultlib/attention_top_faddfsub_32ns_32ns_32_7_full_dsp_1_ip.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_faddfsub_32ns_32ns_32_7_full_dsp_1_ip'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/ip/xil_defaultlib/attention_top_fadd_32ns_32ns_32_7_full_dsp_1_ip.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_fadd_32ns_32ns_32_7_full_dsp_1_ip'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/ip/xil_defaultlib/attention_top_fcmp_32ns_32ns_1_2_no_dsp_1_ip.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_fcmp_32ns_32ns_1_2_no_dsp_1_ip'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/ip/xil_defaultlib/attention_top_fdiv_32ns_32ns_32_16_no_dsp_1_ip.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_fdiv_32ns_32ns_32_16_no_dsp_1_ip'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/ip/xil_defaultlib/attention_top_fexp_32ns_32ns_32_10_full_dsp_1_ip.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_fexp_32ns_32ns_32_10_full_dsp_1_ip'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/ip/xil_defaultlib/attention_top_fmul_32ns_32ns_32_4_max_dsp_1_ip.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_fmul_32ns_32ns_32_4_max_dsp_1_ip'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/attention_top.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'attention_top'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/attention_top_attention_block.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_attention_block'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/attention_top_attention_block_Pipeline_VITIS_LOOP_104_6_VITIS_LOOP_105_7.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_attention_block_Pipeline_VITIS_LOOP_104_6_VITIS_LOOP_105_7'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/attention_top_attention_block_Pipeline_VITIS_LOOP_85_2.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_attention_block_Pipeline_VITIS_LOOP_85_2'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/attention_top_attention_block_Pipeline_VITIS_LOOP_94_4.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_attention_block_Pipeline_VITIS_LOOP_94_4'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/attention_top_attention_block_Pipeline_VITIS_LOOP_99_5.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_attention_block_Pipeline_VITIS_LOOP_99_5'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/attention_top_attention_block_probability_0_RAM_AUTO_1R1W.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_attention_block_probability_0_RAM_AUTO_1R1W'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/attention_top_attention_block_v_RAM_AUTO_1R1W.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_attention_block_v_RAM_AUTO_1R1W'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/attention_top_attention_top_Pipeline_VITIS_LOOP_22_1.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_attention_top_Pipeline_VITIS_LOOP_22_1'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/attention_top_attention_top_Pipeline_VITIS_LOOP_24_2.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_attention_top_Pipeline_VITIS_LOOP_24_2'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/attention_top_attention_top_Pipeline_VITIS_LOOP_27_3.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_attention_top_Pipeline_VITIS_LOOP_27_3'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/attention_top_control_s_axi.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_control_s_axi'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/attention_top_faddfsub_32ns_32ns_32_7_full_dsp_1.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_faddfsub_32ns_32ns_32_7_full_dsp_1'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/attention_top_fadd_32ns_32ns_32_7_full_dsp_1.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_fadd_32ns_32ns_32_7_full_dsp_1'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/attention_top_fcmp_32ns_32ns_1_2_no_dsp_1.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_fcmp_32ns_32ns_1_2_no_dsp_1'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/attention_top_fdiv_32ns_32ns_32_16_no_dsp_1.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_fdiv_32ns_32ns_32_16_no_dsp_1'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/attention_top_fexp_32ns_32ns_32_10_full_dsp_1.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_fexp_32ns_32ns_32_10_full_dsp_1'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/attention_top_flow_control_loop_pipe_sequential_init.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_flow_control_loop_pipe_sequential_init'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/attention_top_fmul_32ns_32ns_32_4_max_dsp_1.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_fmul_32ns_32ns_32_4_max_dsp_1'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/attention_top_gmem_m_axi.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_gmem_m_axi'
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_gmem_m_axi_load'
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_gmem_m_axi_store'
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_gmem_m_axi_read'
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_gmem_m_axi_write'
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_gmem_m_axi_burst_converter'
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_gmem_m_axi_burst_interleave'
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_gmem_m_axi_burst_sequential'
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_gmem_m_axi_throttle'
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_gmem_m_axi_reg_slice'
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_gmem_m_axi_fifo'
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_gmem_m_axi_srl'
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_gmem_m_axi_mem'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/attention_top_mul_10ns_12ns_21_1_1.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_mul_10ns_12ns_21_1_1'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/attention_top_project_output_limited.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_project_output_limited'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/attention_top_project_output_limited_Pipeline_VITIS_LOOP_54_1_VITIS_LOOP_55_2.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_project_output_limited_Pipeline_VITIS_LOOP_54_1_VITIS_LOOP_55_2'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/attention_top_project_qkv_limited.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_project_qkv_limited'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/attention_top_sparsemux_17_3_32_1_1.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_sparsemux_17_3_32_1_1'
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_17_3_32_1_1.vhd:88]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_17_3_32_1_1.vhd:91]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_17_3_32_1_1.vhd:94]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_17_3_32_1_1.vhd:97]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_17_3_32_1_1.vhd:100]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_17_3_32_1_1.vhd:103]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_17_3_32_1_1.vhd:106]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_17_3_32_1_1.vhd:109]
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/attention_top_sparsemux_33_4_32_1_1.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_sparsemux_33_4_32_1_1'
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_33_4_32_1_1.vhd:136]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_33_4_32_1_1.vhd:139]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_33_4_32_1_1.vhd:142]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_33_4_32_1_1.vhd:145]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_33_4_32_1_1.vhd:148]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_33_4_32_1_1.vhd:151]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_33_4_32_1_1.vhd:154]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_33_4_32_1_1.vhd:157]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_33_4_32_1_1.vhd:160]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_33_4_32_1_1.vhd:163]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_33_4_32_1_1.vhd:166]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_33_4_32_1_1.vhd:169]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_33_4_32_1_1.vhd:172]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_33_4_32_1_1.vhd:175]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_33_4_32_1_1.vhd:178]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_33_4_32_1_1.vhd:181]
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/attention_top_sparsemux_35_5_32_1_1.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_sparsemux_35_5_32_1_1'
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_35_5_32_1_1.vhd:142]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_35_5_32_1_1.vhd:145]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_35_5_32_1_1.vhd:148]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_35_5_32_1_1.vhd:151]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_35_5_32_1_1.vhd:154]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_35_5_32_1_1.vhd:157]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_35_5_32_1_1.vhd:160]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_35_5_32_1_1.vhd:163]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_35_5_32_1_1.vhd:166]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_35_5_32_1_1.vhd:169]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_35_5_32_1_1.vhd:172]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_35_5_32_1_1.vhd:175]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_35_5_32_1_1.vhd:178]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_35_5_32_1_1.vhd:181]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_35_5_32_1_1.vhd:184]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_35_5_32_1_1.vhd:187]
+WARNING: [VRFC 10-471] case choice must be a locally static expression [attention_top_sparsemux_35_5_32_1_1.vhd:190]
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/attention_top_urem_10ns_6ns_5_14_1.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_urem_10ns_6ns_5_14_1_divider'
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_urem_10ns_6ns_5_14_1'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/attention_top_w_1_RAM_AUTO_1R1W.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_w_1_RAM_AUTO_1R1W'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/attention_top_w_RAM_AUTO_1R1W.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_w_RAM_AUTO_1R1W'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Vitis/Project_Team_A3/hls_attention/attention_top/hls/sim/vhdl/attention_top_y_RAM_AUTO_1R1W.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'attention_top_y_RAM_AUTO_1R1W'
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "/proj/primebuilds/9999.0_PRIME_0428_0031/installs/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv" Line 4356. Module uvm_pkg doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/proj/primebuilds/9999.0_PRIME_0428_0031/installs/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv" Line 4356. Module uvm_pkg doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4468] File : /proj/primebuilds/9999.0_PRIME_0428_0031/installs/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv, Line : 25994, RANDC variable size more than 8 bits. This will be treated as a RAND variable instead.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_unsigned
+Compiling package floating_point_v7_1_20.floating_point_v7_1_20_viv_comp
+Compiling package xbip_utils_v3_0_14.xbip_utils_v3_0_14_pkg
+Compiling package axi_utils_v2_0_10.axi_utils_v2_0_10_pkg
+Compiling package floating_point_v7_1_20.floating_point_v7_1_20_consts
+Compiling package ieee.math_real
+Compiling package floating_point_v7_1_20.floating_point_v7_1_20_exp_table...
+Compiling package mult_gen_v12_0_23.mult_gen_v12_0_23_pkg
+Compiling package ieee.std_logic_signed
+Compiling package floating_point_v7_1_20.floating_point_v7_1_20_pkg
+Compiling package floating_point_v7_1_20.flt_utils
+Compiling package unisim.vcomponents
+Compiling package xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv_comp
+Compiling package ieee.vital_timing
+Compiling package ieee.vital_primitives
+Compiling package unisim.vpkg
+Compiling package xil_defaultlib.$unit_sv_module_top_sv
+Compiling package uvm.uvm_pkg
+Compiling package std.std
+Compiling package xil_defaultlib.axi_pkg
+Compiling package xil_defaultlib.attention_top_subsystem_pkg
+Compiling package xil_defaultlib.file_agent_pkg
+Compiling architecture rtl of entity xil_defaultlib.attention_top_attention_block_probability_0_RAM_AUTO_1R1W [\attention_top_attention_block_p...]
+Compiling architecture rtl of entity xil_defaultlib.attention_top_w_RAM_AUTO_1R1W [\attention_top_w_RAM_AUTO_1R1W(1...]
+Compiling architecture rtl of entity xil_defaultlib.attention_top_w_1_RAM_AUTO_1R1W [\attention_top_w_1_RAM_AUTO_1R1W...]
+Compiling architecture rtl of entity xil_defaultlib.attention_top_y_RAM_AUTO_1R1W [\attention_top_y_RAM_AUTO_1R1W(1...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_flow_control_loop_pipe_sequential_init [attention_top_flow_control_loop_...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_attention_top_Pipeline_VITIS_LOOP_22_1 [attention_top_attention_top_pipe...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_mul_10ns_12ns_21_1_1 [\attention_top_mul_10ns_12ns_21_...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_attention_top_Pipeline_VITIS_LOOP_24_2 [attention_top_attention_top_pipe...]
+Compiling architecture rtl of entity xil_defaultlib.attention_top_attention_block_v_RAM_AUTO_1R1W [\attention_top_attention_block_v...]
+Compiling architecture rtl of entity xil_defaultlib.attention_top_urem_10ns_6ns_5_14_1_divider [\attention_top_urem_10ns_6ns_5_1...]
+Compiling architecture rtl of entity xil_defaultlib.attention_top_urem_10ns_6ns_5_14_1 [\attention_top_urem_10ns_6ns_5_1...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_sparsemux_35_5_32_1_1 [\attention_top_sparsemux_35_5_32...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_sparsemux_35_5_32_1_1 [\attention_top_sparsemux_35_5_32...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_sparsemux_35_5_32_1_1 [\attention_top_sparsemux_35_5_32...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_sparsemux_35_5_32_1_1 [\attention_top_sparsemux_35_5_32...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_sparsemux_35_5_32_1_1 [\attention_top_sparsemux_35_5_32...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_sparsemux_35_5_32_1_1 [\attention_top_sparsemux_35_5_32...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_sparsemux_35_5_32_1_1 [\attention_top_sparsemux_35_5_32...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_sparsemux_35_5_32_1_1 [\attention_top_sparsemux_35_5_32...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_sparsemux_35_5_32_1_1 [\attention_top_sparsemux_35_5_32...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_sparsemux_35_5_32_1_1 [\attention_top_sparsemux_35_5_32...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_sparsemux_35_5_32_1_1 [\attention_top_sparsemux_35_5_32...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_sparsemux_35_5_32_1_1 [\attention_top_sparsemux_35_5_32...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_sparsemux_35_5_32_1_1 [\attention_top_sparsemux_35_5_32...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_sparsemux_35_5_32_1_1 [\attention_top_sparsemux_35_5_32...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_sparsemux_35_5_32_1_1 [\attention_top_sparsemux_35_5_32...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_sparsemux_35_5_32_1_1 [\attention_top_sparsemux_35_5_32...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_project_qkv_limited [attention_top_project_qkv_limite...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_attention_block_Pipeline_VITIS_LOOP_104_6_VITIS_LOOP_105_7 [attention_top_attention_block_pi...]
+Compiling architecture muxcy_v of entity unisim.MUXCY [muxcy_default]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=3,length=0)\]
+Compiling architecture struct of entity floating_point_v7_1_20.carry_chain [\carry_chain(c_xdevicefamily="ar...]
+Compiling architecture synth of entity floating_point_v7_1_20.compare_eq_im [\compare_eq_im(c_xdevicefamily="...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=4,length=0)\]
+Compiling architecture struct of entity floating_point_v7_1_20.carry_chain [\carry_chain(c_xdevicefamily="ar...]
+Compiling architecture synth of entity floating_point_v7_1_20.compare_ne_im [\compare_ne_im(c_xdevicefamily="...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=2,length=0)\]
+Compiling architecture struct of entity floating_point_v7_1_20.carry_chain [\carry_chain(c_xdevicefamily="ar...]
+Compiling architecture synth of entity floating_point_v7_1_20.compare_eq_im [\compare_eq_im(c_xdevicefamily="...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=11,length=0)\]
+Compiling architecture struct of entity floating_point_v7_1_20.carry_chain [\carry_chain(c_xdevicefamily="ar...]
+Compiling architecture synth of entity floating_point_v7_1_20.compare_eq [\compare_eq(c_xdevicefamily="art...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=16,length=0)\]
+Compiling architecture struct of entity floating_point_v7_1_20.carry_chain [\carry_chain(c_xdevicefamily="ar...]
+Compiling architecture synth of entity floating_point_v7_1_20.compare_gt [\compare_gt(c_xdevicefamily="art...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(length=0)\]
+Compiling architecture rtl of entity floating_point_v7_1_20.fp_cmp [\fp_cmp(c_xdevicefamily="artix7"...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture xilinx of entity floating_point_v7_1_20.floating_point_v7_1_20_viv [\floating_point_v7_1_20_viv(c_xd...]
+Compiling architecture xilinx of entity floating_point_v7_1_20.floating_point_v7_1_20 [\floating_point_v7_1_20(c_xdevic...]
+Compiling architecture attention_top_fcmp_32ns_32ns_1_2_no_dsp_1_ip_arch of entity xil_defaultlib.attention_top_fcmp_32ns_32ns_1_2_no_dsp_1_ip [attention_top_fcmp_32ns_32ns_1_2...]
+Compiling architecture arch of entity xil_defaultlib.attention_top_fcmp_32ns_32ns_1_2_no_dsp_1 [attention_top_fcmp_32ns_32ns_1_2...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_attention_block_Pipeline_VITIS_LOOP_85_2 [attention_top_attention_block_pi...]
+Compiling architecture dsp48e1_v of entity unisim.DSP48E1 [\DSP48E1(acascreg=0,alumodereg=0...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=43,length=0)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=17,length=0)\]
+Compiling architecture rtl of entity floating_point_v7_1_20.dsp48e1_wrapper [\dsp48e1_wrapper(a_width=17,b_wi...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(fast_input=true)\]
+Compiling architecture rtl of entity floating_point_v7_1_20.special_detect [\special_detect(c_xdevicefamily=...]
+Compiling architecture fdre_v of entity unisim.FDRE [fdre_default]
+Compiling architecture fde_v of entity unisim.FDE [fde_default]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(length=6)\]
+Compiling architecture struct of entity floating_point_v7_1_20.carry_chain [\carry_chain(c_xdevicefamily="ar...]
+Compiling architecture synth of entity floating_point_v7_1_20.compare_gt [\compare_gt(c_xdevicefamily="art...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=2,length=6,fast_inp...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(length=7)\]
+Compiling architecture synth of entity floating_point_v7_1_20.flt_exp_specialcase [\flt_exp_specialcase(c_xdevicefa...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=23,length=0)\]
+Compiling architecture struct of entity floating_point_v7_1_20.carry_chain [\carry_chain(c_xdevicefamily="ki...]
+Compiling architecture synth of entity floating_point_v7_1_20.compare_eq_im [\compare_eq_im(c_xdevicefamily="...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(length=0,fast_input=true)...]
+Compiling architecture rtl of entity floating_point_v7_1_20.special_detect [\special_detect(a_fw=24,op_delay...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=10,length=0)\]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay_s [\delay_s(width=10,length=0)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=9,length=0)\]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay_s [\delay_s(width=9,length=0)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=2,fast_input=true)\]
+Compiling architecture muxf7_v of entity unisim.MUXF7 [muxf7_default]
+Compiling architecture muxf8_v of entity unisim.MUXF8 [muxf8_default]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=16)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=6,length=0)\]
+Compiling architecture struct of entity floating_point_v7_1_20.carry_chain [\carry_chain(c_xdevicefamily="ar...]
+Compiling architecture synth of entity floating_point_v7_1_20.compare_eq_im [\compare_eq_im(c_xdevicefamily="...]
+Compiling architecture rtl of entity floating_point_v7_1_20.zero_det_sel [\zero_det_sel(c_xdevicefamily="a...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=34,length=0)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=34)\]
+Compiling architecture rtl of entity floating_point_v7_1_20.shift_msb_first [\shift_msb_first(a_width=24,resu...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [delay_default]
+Compiling architecture xorcy_v of entity unisim.XORCY [xorcy_default]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=36,length=0)\]
+Compiling architecture struct of entity floating_point_v7_1_20.carry_chain [\carry_chain(c_xdevicefamily="ar...]
+Compiling architecture synth of entity floating_point_v7_1_20.flt_to_fix_conv [\flt_to_fix_conv(c_xdevicefamily...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=5,length=0)\]
+Compiling architecture dsp48e1_v of entity unisim.DSP48E1 [\DSP48E1(acascreg=0,adreg=0,alum...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=7,length=0)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=48,length=0)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=30,length=0)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=18,length=0)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=25,length=0)\]
+Compiling architecture rtl of entity floating_point_v7_1_20.dsp48e1_wrapper [\dsp48e1_wrapper(a_width=30,b_wi...]
+Compiling architecture synth of entity floating_point_v7_1_20.flt_log_addsub [\flt_log_addsub(c_xdevicefamily=...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=5)\]
+Compiling architecture rtl of entity floating_point_v7_1_20.flt_exp_ccm [\flt_exp_ccm(c_xdevicefamily="ar...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(length=2)\]
+Compiling architecture dsp48e1_v of entity unisim.DSP48E1 [\DSP48E1(acascreg=0,adreg=0,alum...]
+Compiling architecture rtl of entity floating_point_v7_1_20.dsp48e1_wrapper [\dsp48e1_wrapper(c_part="xc7a100...]
+Compiling architecture synth of entity floating_point_v7_1_20.flt_log_addsub [\flt_log_addsub(c_xdevicefamily=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.dsp48e1_wrapper [\dsp48e1_wrapper(c_part="xc7a100...]
+Compiling architecture synth of entity floating_point_v7_1_20.flt_log_addsub [\flt_log_addsub(c_xdevicefamily=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.flt_exp_ccm [\flt_exp_ccm(c_xdevicefamily="ar...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=33,length=3)\]
+Compiling architecture synth of entity floating_point_v7_1_20.flt_log_addsub [\flt_log_addsub(c_xdevicefamily=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.flt_exp_e2A [\flt_exp_e2A(c_xdevicefamily="ar...]
+Compiling architecture rtl of entity floating_point_v7_1_20.flt_exp_e2zmzm1 [\flt_exp_e2zmzm1(c_xdevicefamily...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=8,length=4)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(length=3)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=8)\]
+Compiling architecture rtl of entity floating_point_v7_1_20.dsp48e1_wrapper [\dsp48e1_wrapper(b_width=18,c_wi...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=14)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=25,fast_input=true)...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=2,length=0,fast_inp...]
+Compiling architecture rtl of entity floating_point_v7_1_20.flt_round_bit [\flt_round_bit(c_xdevicefamily="...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=2)\]
+Compiling architecture rtl of entity floating_point_v7_1_20.renorm_and_round_logic [\renorm_and_round_logic(c_xdevic...]
+Compiling architecture lut4_v of entity unisim.LUT4 [\LUT4(init="1100110010010110")(0...]
+Compiling architecture lut4_v of entity unisim.LUT4 [\LUT4(init="1100110000111100")(0...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=9,length=0,fast_inp...]
+Compiling architecture synth of entity floating_point_v7_1_20.flt_log_addsub [\flt_log_addsub(c_xdevicefamily=...]
+Compiling architecture synth of entity floating_point_v7_1_20.compare_eq_im [\compare_eq_im(c_xdevicefamily="...]
+Compiling architecture synth of entity floating_point_v7_1_20.compare_ne_im [\compare_ne_im(c_xdevicefamily="...]
+Compiling architecture struct of entity floating_point_v7_1_20.carry_chain [\carry_chain(c_xdevicefamily="ar...]
+Compiling architecture synth of entity floating_point_v7_1_20.compare_gt [\compare_gt(c_xdevicefamily="art...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=32)\]
+Compiling architecture synth of entity floating_point_v7_1_20.flt_exp_recomb [\flt_exp_recomb(c_xdevicefamily=...]
+Compiling architecture synth of entity floating_point_v7_1_20.flt_exp [\flt_exp(c_xdevicefamily="artix7...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=32,length=0)\]
+Compiling architecture xilinx of entity floating_point_v7_1_20.floating_point_v7_1_20_viv [\floating_point_v7_1_20_viv(c_xd...]
+Compiling architecture xilinx of entity floating_point_v7_1_20.floating_point_v7_1_20 [\floating_point_v7_1_20(c_xdevic...]
+Compiling architecture attention_top_fexp_32ns_32ns_32_10_full_dsp_1_ip_arch of entity xil_defaultlib.attention_top_fexp_32ns_32ns_32_10_full_dsp_1_ip [attention_top_fexp_32ns_32ns_32_...]
+Compiling architecture arch of entity xil_defaultlib.attention_top_fexp_32ns_32ns_32_10_full_dsp_1 [\attention_top_fexp_32ns_32ns_32...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_attention_block_Pipeline_VITIS_LOOP_94_4 [attention_top_attention_block_pi...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=25,length=0,fast_in...]
+Compiling architecture struct of entity floating_point_v7_1_20.carry_chain [\carry_chain(c_xdevicefamily="ar...]
+Compiling architecture synth of entity floating_point_v7_1_20.flt_div_mant_addsub [\flt_div_mant_addsub(c_xdevicefa...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=26,length=0)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=23)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=24,length=0)\]
+Compiling architecture struct of entity floating_point_v7_1_20.carry_chain [\carry_chain(c_xdevicefamily="ar...]
+Compiling architecture synth of entity floating_point_v7_1_20.flt_div_mant_addsub [\flt_div_mant_addsub(c_xdevicefa...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=26)\]
+Compiling architecture virtex of entity floating_point_v7_1_20.flt_div_mant [\flt_div_mant(c_xdevicefamily="a...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=10,fast_input=true)...]
+Compiling architecture rtl of entity floating_point_v7_1_20.special_detect [\special_detect(c_xdevicefamily=...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(length=13,fast_input=true...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=4,length=0,fast_inp...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=8,length=12)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(length=12,fast_input=true...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=3,length=12,fast_in...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=4,length=12,fast_in...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=14,length=0)\]
+Compiling architecture rtl of entity floating_point_v7_1_20.flt_div_exp [\flt_div_exp(c_xdevicefamily="no...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=8,length=0)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=12,length=0,fast_in...]
+Compiling architecture struct of entity floating_point_v7_1_20.carry_chain [\carry_chain(c_xdevicefamily="ar...]
+Compiling architecture struct of entity floating_point_v7_1_20.carry_chain [\carry_chain(c_xdevicefamily="ar...]
+Compiling architecture rtl of entity floating_point_v7_1_20.flt_round_bit [\flt_round_bit(c_xdevicefamily="...]
+Compiling architecture rtl of entity floating_point_v7_1_20.renorm_and_round_logic [\renorm_and_round_logic(c_xdevic...]
+Compiling architecture synth of entity floating_point_v7_1_20.flt_dec_op_lat [\flt_dec_op_lat(c_xdevicefamily=...]
+Compiling architecture virtex of entity floating_point_v7_1_20.flt_div [\flt_div(c_xdevicefamily="artix7...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture xilinx of entity floating_point_v7_1_20.floating_point_v7_1_20_viv [\floating_point_v7_1_20_viv(c_xd...]
+Compiling architecture xilinx of entity floating_point_v7_1_20.floating_point_v7_1_20 [\floating_point_v7_1_20(c_xdevic...]
+Compiling architecture attention_top_fdiv_32ns_32ns_32_16_no_dsp_1_ip_arch of entity xil_defaultlib.attention_top_fdiv_32ns_32ns_32_16_no_dsp_1_ip [attention_top_fdiv_32ns_32ns_32_...]
+Compiling architecture arch of entity xil_defaultlib.attention_top_fdiv_32ns_32ns_32_16_no_dsp_1 [\attention_top_fdiv_32ns_32ns_32...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_sparsemux_17_3_32_1_1 [\attention_top_sparsemux_17_3_32...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_attention_block_Pipeline_VITIS_LOOP_99_5 [attention_top_attention_block_pi...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_sparsemux_33_4_32_1_1 [\attention_top_sparsemux_33_4_32...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_sparsemux_33_4_32_1_1 [\attention_top_sparsemux_33_4_32...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_sparsemux_33_4_32_1_1 [\attention_top_sparsemux_33_4_32...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_sparsemux_33_4_32_1_1 [\attention_top_sparsemux_33_4_32...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_sparsemux_33_4_32_1_1 [\attention_top_sparsemux_33_4_32...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_sparsemux_33_4_32_1_1 [\attention_top_sparsemux_33_4_32...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_sparsemux_33_4_32_1_1 [\attention_top_sparsemux_33_4_32...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_sparsemux_33_4_32_1_1 [\attention_top_sparsemux_33_4_32...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_sparsemux_33_4_32_1_1 [\attention_top_sparsemux_33_4_32...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_sparsemux_33_4_32_1_1 [\attention_top_sparsemux_33_4_32...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_sparsemux_33_4_32_1_1 [\attention_top_sparsemux_33_4_32...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_sparsemux_33_4_32_1_1 [\attention_top_sparsemux_33_4_32...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_sparsemux_33_4_32_1_1 [\attention_top_sparsemux_33_4_32...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_sparsemux_33_4_32_1_1 [\attention_top_sparsemux_33_4_32...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_sparsemux_33_4_32_1_1 [\attention_top_sparsemux_33_4_32...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_project_output_limited_Pipeline_VITIS_LOOP_54_1_VITIS_LOOP_55_2 [attention_top_project_output_lim...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_project_output_limited [attention_top_project_output_lim...]
+Compiling architecture struct of entity floating_point_v7_1_20.carry_chain [\carry_chain(c_xdevicefamily="ar...]
+Compiling architecture synth of entity floating_point_v7_1_20.compare_eq_im [\compare_eq_im(c_xdevicefamily="...]
+Compiling architecture struct of entity floating_point_v7_1_20.carry_chain [\carry_chain(c_xdevicefamily="ar...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=24,fast_input=true)...]
+Compiling architecture dsp48e1_v of entity unisim.DSP48E1 [\DSP48E1(acascreg=0,alumodereg=0...]
+Compiling architecture rtl of entity floating_point_v7_1_20.dsp48e1_wrapper [\dsp48e1_wrapper(c_part="xc7a100...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=13)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=27)\]
+Compiling architecture synth of entity floating_point_v7_1_20.align_add_dsp48e1_sgl [\align_add_dsp48e1_sgl(c_xdevice...]
+Compiling architecture lut5_v of entity unisim.LUT5 [\LUT5(init="00000000000000001111...]
+Compiling architecture lut5_v of entity unisim.LUT5 [\LUT5(init="00000000000000000000...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=27,length=0)\]
+Compiling architecture rtl of entity floating_point_v7_1_20.lead_zero_encode_shift [\lead_zero_encode_shift(ab_fw=24...]
+Compiling architecture lut6_v of entity unisim.LUT6 [\LUT6(init="11111110010101001011...]
+Compiling architecture lut5_v of entity unisim.LUT5 [\LUT5(init="00010001010111110000...]
+Compiling architecture lut5_v of entity unisim.LUT5 [\LUT5(init="11101110101000001111...]
+Compiling architecture dsp48e1_v of entity unisim.DSP48E1 [\DSP48E1(adreg=0,alumodereg=0,ca...]
+Compiling architecture rtl of entity floating_point_v7_1_20.dsp48e1_wrapper [\dsp48e1_wrapper(a_width=24,c_wi...]
+Compiling architecture rtl of entity floating_point_v7_1_20.norm_and_round_dsp48e1_sgl [\norm_and_round_dsp48e1_sgl(c_mu...]
+Compiling architecture lut5_v of entity unisim.LUT5 [\LUT5(init="10011001100110011001...]
+Compiling architecture lut5_v of entity unisim.LUT5 [\LUT5(init="11111111000000001111...]
+Compiling architecture struct of entity floating_point_v7_1_20.carry_chain [\carry_chain(c_xdevicefamily="ar...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=9,length=2)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=10)\]
+Compiling architecture struct of entity floating_point_v7_1_20.carry_chain [\carry_chain(c_xdevicefamily="ar...]
+Compiling architecture synth of entity floating_point_v7_1_20.compare_eq_im [\compare_eq_im(c_xdevicefamily="...]
+Compiling architecture rtl of entity floating_point_v7_1_20.special_detect [\special_detect(c_xdevicefamily=...]
+Compiling architecture struct of entity floating_point_v7_1_20.carry_chain [\carry_chain(c_xdevicefamily="ar...]
+Compiling architecture synth of entity floating_point_v7_1_20.compare_gt [\compare_gt(c_xdevicefamily="art...]
+Compiling architecture synth of entity floating_point_v7_1_20.compare [\compare(c_xdevicefamily="artix7...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=9)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=2,length=3,fast_inp...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(length=3,fast_input=true)...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=12,length=0)\]
+Compiling architecture rtl of entity floating_point_v7_1_20.flt_add_exp_sp [\flt_add_exp_sp(c_xdevicefamily=...]
+Compiling architecture synth of entity floating_point_v7_1_20.flt_dec_op [\flt_dec_op(c_xdevicefamily="art...]
+Compiling architecture rtl of entity floating_point_v7_1_20.flt_add_dsp [\flt_add_dsp(c_xdevicefamily="ar...]
+Compiling architecture rtl of entity floating_point_v7_1_20.flt_add [\flt_add(c_xdevicefamily="artix7...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture xilinx of entity floating_point_v7_1_20.floating_point_v7_1_20_viv [\floating_point_v7_1_20_viv(c_xd...]
+Compiling architecture xilinx of entity floating_point_v7_1_20.floating_point_v7_1_20 [\floating_point_v7_1_20(c_xdevic...]
+Compiling architecture attention_top_faddfsub_32ns_32ns_32_7_full_dsp_1_ip_arch of entity xil_defaultlib.attention_top_faddfsub_32ns_32ns_32_7_full_dsp_1_ip [attention_top_faddfsub_32ns_32ns...]
+Compiling architecture arch of entity xil_defaultlib.attention_top_faddfsub_32ns_32ns_32_7_full_dsp_1 [\attention_top_faddfsub_32ns_32n...]
+Compiling architecture rtl of entity floating_point_v7_1_20.flt_add [\flt_add(c_xdevicefamily="artix7...]
+Compiling architecture xilinx of entity floating_point_v7_1_20.floating_point_v7_1_20_viv [\floating_point_v7_1_20_viv(c_xd...]
+Compiling architecture xilinx of entity floating_point_v7_1_20.floating_point_v7_1_20 [\floating_point_v7_1_20(c_xdevic...]
+Compiling architecture attention_top_fadd_32ns_32ns_32_7_full_dsp_1_ip_arch of entity xil_defaultlib.attention_top_fadd_32ns_32ns_32_7_full_dsp_1_ip [attention_top_fadd_32ns_32ns_32_...]
+Compiling architecture arch of entity xil_defaultlib.attention_top_fadd_32ns_32ns_32_7_full_dsp_1 [\attention_top_fadd_32ns_32ns_32...]
+Compiling architecture dsp48e1_v of entity unisim.DSP48E1 [\DSP48E1(acascreg=0,adreg=0,alum...]
+Compiling architecture rtl of entity floating_point_v7_1_20.dsp48e1_wrapper [\dsp48e1_wrapper(a_width=24,b_wi...]
+Compiling architecture dsp48e1_v of entity unisim.DSP48E1 [\DSP48E1(acascreg=0,adreg=0,alum...]
+Compiling architecture rtl of entity floating_point_v7_1_20.dsp48e1_wrapper [\dsp48e1_wrapper(a_width=24,b_wi...]
+Compiling architecture struct of entity floating_point_v7_1_20.fix_mult_dsp48e1_sgl [\fix_mult_dsp48e1_sgl(registers=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.fix_mult [\fix_mult(c_xdevicefamily="artix...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=8,length=0,fast_inp...]
+Compiling architecture struct of entity floating_point_v7_1_20.carry_chain [\carry_chain(c_xdevicefamily="ar...]
+Compiling architecture synth of entity floating_point_v7_1_20.compare_eq_im [\compare_eq_im(c_xdevicefamily="...]
+Compiling architecture rtl of entity floating_point_v7_1_20.special_detect [\special_detect(c_xdevicefamily=...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=4,fast_input=true)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.delay [\delay(width=3,length=0,fast_inp...]
+Compiling architecture rtl of entity floating_point_v7_1_20.flt_mult_exp [\flt_mult_exp(c_xdevicefamily="a...]
+Compiling architecture rtl of entity floating_point_v7_1_20.dsp48e1_wrapper [\dsp48e1_wrapper(a_width=30,b_wi...]
+Compiling architecture struct of entity floating_point_v7_1_20.flt_round_dsp_opt_full [\flt_round_dsp_opt_full(c_xdevic...]
+Compiling architecture rtl of entity floating_point_v7_1_20.flt_mult_round [\flt_mult_round(c_xdevicefamily=...]
+Compiling architecture synth of entity floating_point_v7_1_20.flt_dec_op_lat [\flt_dec_op_lat(c_xdevicefamily=...]
+Compiling architecture rtl of entity floating_point_v7_1_20.flt_mult [\flt_mult(c_xdevicefamily="artix...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_latency...]
+Compiling architecture xilinx of entity floating_point_v7_1_20.floating_point_v7_1_20_viv [\floating_point_v7_1_20_viv(c_xd...]
+Compiling architecture xilinx of entity floating_point_v7_1_20.floating_point_v7_1_20 [\floating_point_v7_1_20(c_xdevic...]
+Compiling architecture attention_top_fmul_32ns_32ns_32_4_max_dsp_1_ip_arch of entity xil_defaultlib.attention_top_fmul_32ns_32ns_32_4_max_dsp_1_ip [attention_top_fmul_32ns_32ns_32_...]
+Compiling architecture arch of entity xil_defaultlib.attention_top_fmul_32ns_32ns_32_4_max_dsp_1 [\attention_top_fmul_32ns_32ns_32...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_attention_block [attention_top_attention_block_de...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_attention_top_Pipeline_VITIS_LOOP_27_3 [attention_top_attention_top_pipe...]
+Compiling architecture behave of entity xil_defaultlib.attention_top_control_s_axi [attention_top_control_s_axi_defa...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_gmem_m_axi_srl [\attention_top_gmem_m_axi_srl(da...]
+Compiling architecture behave of entity xil_defaultlib.attention_top_gmem_m_axi_fifo [\attention_top_gmem_m_axi_fifo(1...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_gmem_m_axi_srl [\attention_top_gmem_m_axi_srl(da...]
+Compiling architecture behave of entity xil_defaultlib.attention_top_gmem_m_axi_fifo [\attention_top_gmem_m_axi_fifo(d...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_gmem_m_axi_srl [\attention_top_gmem_m_axi_srl(da...]
+Compiling architecture behave of entity xil_defaultlib.attention_top_gmem_m_axi_fifo [\attention_top_gmem_m_axi_fifo(d...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_gmem_m_axi_srl [\attention_top_gmem_m_axi_srl(da...]
+Compiling architecture behave of entity xil_defaultlib.attention_top_gmem_m_axi_fifo [\attention_top_gmem_m_axi_fifo(d...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_gmem_m_axi_srl [\attention_top_gmem_m_axi_srl(da...]
+Compiling architecture behave of entity xil_defaultlib.attention_top_gmem_m_axi_fifo [\attention_top_gmem_m_axi_fifo(d...]
+Compiling architecture behave of entity xil_defaultlib.attention_top_gmem_m_axi_store [\attention_top_gmem_m_axi_store(...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_gmem_m_axi_mem [\attention_top_gmem_m_axi_mem(me...]
+Compiling architecture behave of entity xil_defaultlib.attention_top_gmem_m_axi_fifo [\attention_top_gmem_m_axi_fifo(m...]
+Compiling architecture behave of entity xil_defaultlib.attention_top_gmem_m_axi_load [\attention_top_gmem_m_axi_load(n...]
+Compiling architecture behave of entity xil_defaultlib.attention_top_gmem_m_axi_reg_slice [\attention_top_gmem_m_axi_reg_sl...]
+Compiling architecture behave of entity xil_defaultlib.attention_top_gmem_m_axi_burst_sequential [\attention_top_gmem_m_axi_burst_...]
+Compiling architecture behave of entity xil_defaultlib.attention_top_gmem_m_axi_burst_converter [\attention_top_gmem_m_axi_burst_...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_gmem_m_axi_srl [\attention_top_gmem_m_axi_srl(da...]
+Compiling architecture behave of entity xil_defaultlib.attention_top_gmem_m_axi_fifo [\attention_top_gmem_m_axi_fifo(d...]
+Compiling architecture behave of entity xil_defaultlib.attention_top_gmem_m_axi_reg_slice [\attention_top_gmem_m_axi_reg_sl...]
+Compiling architecture behave of entity xil_defaultlib.attention_top_gmem_m_axi_reg_slice [\attention_top_gmem_m_axi_reg_sl...]
+Compiling architecture behav of entity xil_defaultlib.attention_top_gmem_m_axi_throttle [\attention_top_gmem_m_axi_thrott...]
+Compiling architecture behave of entity xil_defaultlib.attention_top_gmem_m_axi_reg_slice [\attention_top_gmem_m_axi_reg_sl...]
+Compiling architecture behave of entity xil_defaultlib.attention_top_gmem_m_axi_write [\attention_top_gmem_m_axi_write(...]
+Compiling architecture behave of entity xil_defaultlib.attention_top_gmem_m_axi_reg_slice [\attention_top_gmem_m_axi_reg_sl...]
+Compiling architecture behave of entity xil_defaultlib.attention_top_gmem_m_axi_read [\attention_top_gmem_m_axi_read(b...]
+Compiling architecture behave of entity xil_defaultlib.attention_top_gmem_m_axi [\attention_top_gmem_m_axi(c_m_ax...]
+Compiling architecture behav of entity xil_defaultlib.attention_top [attention_top_default]
+Compiling module xil_defaultlib.misc_interface_default
+Compiling module xil_defaultlib.axi_if(ADDR_WIDTH=64,STRB_WIDTH=...
+Compiling module xil_defaultlib.axi_if(ADDR_WIDTH=6,STRB_WIDTH=4...
+Compiling module xil_defaultlib.sv_module_top
+Compiling module xil_defaultlib.apatb_attention_top_top
+Compiling module work.glbl
+Built simulation snapshot attention_top
+
+****** xsim v2025.1 (64-bit)
+  **** SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+  **** IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+  **** SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+  **** Start of session at: Thu Nov 26 11:37:14 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/attention_top/xsim_script.tcl
+# xsim {attention_top} -testplusarg UVM_VERBOSITY=UVM_NONE -testplusarg UVM_TESTNAME=attention_top_test_lib -testplusarg UVM_TIMEOUT=20000000000000 -autoloadwcfg -tclbatch {attention_top.tcl}
+Time resolution is 1 ps
+source attention_top.tcl
+## run all
+UVM_INFO C:/Xilinx/2025.1/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18601) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO C:/Xilinx/2025.1/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18648) @ 0: reporter [NO_DPI_TSTNAME] UVM_NO_DPI defined--getting UVM_TESTNAME directly, without DPI
+UVM_INFO C:/Xilinx/2025.1/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18752) @ 0: reporter [UVMTOP] UVM testbench topology:
+----------------------------------------------------------------------------------------
+Name                           Type                              Size  Value            
+----------------------------------------------------------------------------------------
+uvm_test_top                   attention_top_test_lib            -     @368             
+  top_env                      attention_top_env                 -     @379             
+    attention_top_virtual_sqr  attention_top_virtual_sequencer   -     @523             
+      rsp_export               uvm_analysis_export               -     @532             
+      seq_item_export          uvm_seq_item_pull_imp             -     @650             
+      arbitration_queue        array                             0     -                
+      lock_queue               array                             0     -                
+      num_last_reqs            integral                          32    'd1              
+      num_last_rsps            integral                          32    'd1              
+    axi_lite_control           uvm_env                           -     @432             
+      item_rtr_port            uvm_analysis_port                 -     @451             
+      item_wtr_port            uvm_analysis_port                 -     @441             
+      master                   uvm_agent                         -     @849             
+        ardrv                  uvm_driver #(REQ,RSP)             -     @1524            
+          item_read_imp        uvm_analysis_port                 -     @1553            
+          rsp_port             uvm_analysis_port                 -     @1543            
+          seq_item_port        uvm_seq_item_pull_port            -     @1533            
+          m_num_sent           integral                          32    'h0              
+        arsqr                  axi_sequencer                     -     @1563            
+          rsp_export           uvm_analysis_export               -     @1572            
+          seq_item_export      uvm_seq_item_pull_imp             -     @1690            
+          arbitration_queue    array                             0     -                
+          lock_queue           array                             0     -                
+          num_last_reqs        integral                          32    'd1              
+          num_last_rsps        integral                          32    'd1              
+        awdrv                  uvm_driver #(REQ,RSP)             -     @996             
+          item_read_imp        uvm_analysis_port                 -     @1025            
+          rsp_port             uvm_analysis_port                 -     @1015            
+          seq_item_port        uvm_seq_item_pull_port            -     @1005            
+          m_num_sent           integral                          32    'h0              
+        awsqr                  axi_sequencer                     -     @1035            
+          rsp_export           uvm_analysis_export               -     @1044            
+          seq_item_export      uvm_seq_item_pull_imp             -     @1162            
+          arbitration_queue    array                             0     -                
+          lock_queue           array                             0     -                
+          num_last_reqs        integral                          32    'd1              
+          num_last_rsps        integral                          32    'd1              
+        bdrv                   uvm_driver #(REQ,RSP)             -     @1348            
+          item_read_imp        uvm_analysis_port                 -     @1377            
+          rsp_port             uvm_analysis_port                 -     @1367            
+          seq_item_port        uvm_seq_item_pull_port            -     @1357            
+          m_num_sent           integral                          32    'h0              
+        bsqr                   axi_sequencer                     -     @1387            
+          rsp_export           uvm_analysis_export               -     @1396            
+          seq_item_export      uvm_seq_item_pull_imp             -     @1514            
+          arbitration_queue    array                             0     -                
+          lock_queue           array                             0     -                
+          num_last_reqs        integral                          32    'd1              
+          num_last_rsps        integral                          32    'd1              
+        rdrv                   uvm_driver #(REQ,RSP)             -     @1700            
+          item_read_imp        uvm_analysis_port                 -     @1729            
+          rsp_port             uvm_analysis_port                 -     @1719            
+          seq_item_port        uvm_seq_item_pull_port            -     @1709            
+          m_num_sent           integral                          32    'h0              
+        rsqr                   axi_sequencer                     -     @1739            
+          rsp_export           uvm_analysis_export               -     @1748            
+          seq_item_export      uvm_seq_item_pull_imp             -     @1866            
+          arbitration_queue    array                             0     -                
+          lock_queue           array                             0     -                
+          num_last_reqs        integral                          32    'd1              
+          num_last_rsps        integral                          32    'd1              
+        wdrv                   uvm_driver #(REQ,RSP)             -     @1172            
+          item_read_imp        uvm_analysis_port                 -     @1201            
+          rsp_port             uvm_analysis_port                 -     @1191            
+          seq_item_port        uvm_seq_item_pull_port            -     @1181            
+          m_num_sent           integral                          32    'h0              
+        wsqr                   axi_sequencer                     -     @1211            
+          rsp_export           uvm_analysis_export               -     @1220            
+          seq_item_export      uvm_seq_item_pull_imp             -     @1338            
+          arbitration_queue    array                             0     -                
+          lock_queue           array                             0     -                
+          num_last_reqs        integral                          32    'd1              
+          num_last_rsps        integral                          32    'd1              
+      monitor                  uvm_monitor                       -     @671             
+        item_ar2r_port         uvm_analysis_port                 -     @740             
+        item_ar_port           uvm_analysis_port                 -     @710             
+        item_aw2b_port         uvm_analysis_port                 -     @730             
+        item_aw_port           uvm_analysis_port                 -     @680             
+        item_b_port            uvm_analysis_port                 -     @700             
+        item_r_port            uvm_analysis_port                 -     @720             
+        item_w_port            uvm_analysis_port                 -     @690             
+        checks_enable          integral                          1     'h1              
+        coverage_enable        integral                          1     'h1              
+      state                    axi_state                         -     @750             
+        ar2r_imp               uvm_analysis_imp_ar2r             -     @819             
+        ar_imp                 uvm_analysis_imp_ar               -     @789             
+        aw2b_imp               uvm_analysis_imp_aw2b             -     @809             
+        aw_imp                 uvm_analysis_imp_aw               -     @759             
+        b_imp                  uvm_analysis_imp_b                -     @779             
+        item_rtr_port          uvm_analysis_port                 -     @839             
+        item_wtr_port          uvm_analysis_port                 -     @829             
+        r_imp                  uvm_analysis_imp_r                -     @799             
+        w_imp                  uvm_analysis_imp_w                -     @769             
+        avg_rate               integral                          32    'h0              
+        exp_rate               integral                          32    'h0              
+        win_size               integral                          32    'h0              
+        bqnum_for_slaseq       integral                          32    'h0              
+        rq_from_model_num      integral                          32    'h0              
+      vsqr                     axi_virtual_sequencer             -     @858             
+        rsp_export             uvm_analysis_export               -     @867             
+        seq_item_export        uvm_seq_item_pull_imp             -     @985             
+        arbitration_queue      array                             0     -                
+        lock_queue             array                             0     -                
+        num_last_reqs          integral                          32    'd1              
+        num_last_rsps          integral                          32    'd1              
+      cfg                      axi_cfg                           -     @395             
+        has_checker            integral                          1     'h1              
+        has_coverage           integral                          1     'h1              
+        id_num                 integral                          32    'h1              
+        reset_level            reset_level_enum                  32    RESET_LEVEL_LOW  
+        drv_type               drv_type_enum                     32    MASTER           
+        write_latency_mode     latency_mode_enum                 32    CHANNEL_FIRST    
+        read_latency_mode      latency_mode_enum                 32    CHANNEL_FIRST    
+        clatency               axi_latency                       -     @430             
+          wr_latency           integral                          32    'h0              
+          rd_latency           integral                          32    'h0              
+    axi_master_gmem            uvm_env                           -     @401             
+      item_rtr_port            uvm_analysis_port                 -     @420             
+      item_wtr_port            uvm_analysis_port                 -     @410             
+      monitor                  uvm_monitor                       -     @1949            
+        item_ar2r_port         uvm_analysis_port                 -     @2018            
+        item_ar_port           uvm_analysis_port                 -     @1988            
+        item_aw2b_port         uvm_analysis_port                 -     @2008            
+        item_aw_port           uvm_analysis_port                 -     @1958            
+        item_b_port            uvm_analysis_port                 -     @1978            
+        item_r_port            uvm_analysis_port                 -     @1998            
+        item_w_port            uvm_analysis_port                 -     @1968            
+        checks_enable          integral                          1     'h1              
+        coverage_enable        integral                          1     'h1              
+      slave                    uvm_agent                         -     @2127            
+        ardrv                  uvm_driver #(REQ,RSP)             -     @2804            
+          item_read_imp        uvm_analysis_port                 -     @2833            
+          rsp_port             uvm_analysis_port                 -     @2823            
+          seq_item_port        uvm_seq_item_pull_port            -     @2813            
+          m_num_sent           integral                          32    'h0              
+        arsqr                  axi_sequencer                     -     @2843            
+          rsp_export           uvm_analysis_export               -     @2852            
+          seq_item_export      uvm_seq_item_pull_imp             -     @2970            
+          arbitration_queue    array                             0     -                
+          lock_queue           array                             0     -                
+          num_last_reqs        integral                          32    'd1              
+          num_last_rsps        integral                          32    'd1              
+        awdrv                  uvm_driver #(REQ,RSP)             -     @2276            
+          item_read_imp        uvm_analysis_port                 -     @2305            
+          rsp_port             uvm_analysis_port                 -     @2295            
+          seq_item_port        uvm_seq_item_pull_port            -     @2285            
+          m_num_sent           integral                          32    'h0              
+        awsqr                  axi_sequencer                     -     @2315            
+          rsp_export           uvm_analysis_export               -     @2324            
+          seq_item_export      uvm_seq_item_pull_imp             -     @2442            
+          arbitration_queue    array                             0     -                
+          lock_queue           array                             0     -                
+          num_last_reqs        integral                          32    'd1              
+          num_last_rsps        integral                          32    'd1              
+        bdrv                   uvm_driver #(REQ,RSP)             -     @2628            
+          item_read_imp        uvm_analysis_port                 -     @2657            
+          rsp_port             uvm_analysis_port                 -     @2647            
+          seq_item_port        uvm_seq_item_pull_port            -     @2637            
+          m_num_sent           integral                          32    'h0              
+        bsqr                   axi_sequencer                     -     @2667            
+          rsp_export           uvm_analysis_export               -     @2676            
+          seq_item_export      uvm_seq_item_pull_imp             -     @2794            
+          arbitration_queue    array                             0     -                
+          lock_queue           array                             0     -                
+          num_last_reqs        integral                          32    'd1              
+          num_last_rsps        integral                          32    'd1              
+        rdrv                   uvm_driver #(REQ,RSP)             -     @2980            
+          item_read_imp        uvm_analysis_port                 -     @3009            
+          rsp_port             uvm_analysis_port                 -     @2999            
+          seq_item_port        uvm_seq_item_pull_port            -     @2989            
+          m_num_sent           integral                          32    'h0              
+        rsqr                   axi_sequencer                     -     @3019            
+          rsp_export           uvm_analysis_export               -     @3028            
+          seq_item_export      uvm_seq_item_pull_imp             -     @3146            
+          arbitration_queue    array                             0     -                
+          lock_queue           array                             0     -                
+          num_last_reqs        integral                          32    'd1              
+          num_last_rsps        integral                          32    'd1              
+        wdrv                   uvm_driver #(REQ,RSP)             -     @2452            
+          item_read_imp        uvm_analysis_port                 -     @2481            
+          rsp_port             uvm_analysis_port                 -     @2471            
+          seq_item_port        uvm_seq_item_pull_port            -     @2461            
+          m_num_sent           integral                          32    'h0              
+        wsqr                   axi_sequencer                     -     @2491            
+          rsp_export           uvm_analysis_export               -     @2500            
+          seq_item_export      uvm_seq_item_pull_imp             -     @2618            
+          arbitration_queue    array                             0     -                
+          lock_queue           array                             0     -                
+          num_last_reqs        integral                          32    'd1              
+          num_last_rsps        integral                          32    'd1              
+      state                    axi_state                         -     @2028            
+        ar2r_imp               uvm_analysis_imp_ar2r             -     @2097            
+        ar_imp                 uvm_analysis_imp_ar               -     @2067            
+        aw2b_imp               uvm_analysis_imp_aw2b             -     @2087            
+        aw_imp                 uvm_analysis_imp_aw               -     @2037            
+        b_imp                  uvm_analysis_imp_b                -     @2057            
+        item_rtr_port          uvm_analysis_port                 -     @2117            
+        item_wtr_port          uvm_analysis_port                 -     @2107            
+        r_imp                  uvm_analysis_imp_r                -     @2077            
+        w_imp                  uvm_analysis_imp_w                -     @2047            
+        avg_rate               integral                          32    'h0              
+        exp_rate               integral                          32    'h0              
+        win_size               integral                          32    'h0              
+        bqnum_for_slaseq       integral                          32    'h0              
+        rq_from_model_num      integral                          32    'h0              
+      vsqr                     axi_virtual_sequencer             -     @2136            
+        rsp_export             uvm_analysis_export               -     @2145            
+        seq_item_export        uvm_seq_item_pull_imp             -     @2263            
+        arbitration_queue      array                             0     -                
+        lock_queue             array                             0     -                
+        num_last_reqs          integral                          32    'd1              
+        num_last_rsps          integral                          32    'd1              
+      cfg                      axi_cfg                           -     @394             
+        has_checker            integral                          1     'h1              
+        has_coverage           integral                          1     'h1              
+        id_num                 integral                          32    'h1              
+        reset_level            reset_level_enum                  32    RESET_LEVEL_LOW  
+        drv_type               drv_type_enum                     32    SLAVE            
+        write_latency_mode     latency_mode_enum                 32    TRANSACTION_FIRST
+        read_latency_mode      latency_mode_enum                 32    TRANSACTION_FIRST
+        clatency               axi_latency                       -     @396             
+          wr_latency           integral                          32    'h0              
+          rd_latency           integral                          32    'h0              
+    refm                       attention_top_reference_model     -     @461             
+      trans_num_idx            integral                          32    'h0              
+    subsys_mon                 attention_top_subsystem_monitor   -     @474             
+      control_rtr_imp          uvm_analysis_imp_axi_rtr_control  -     @513             
+      control_wtr_imp          uvm_analysis_imp_axi_wtr_control  -     @503             
+      gmem_rtr_imp             uvm_analysis_imp_axi_rtr_gmem     -     @493             
+      gmem_wtr_imp             uvm_analysis_imp_axi_wtr_gmem     -     @483             
+      scbd                     attention_top_scoreboard          -     @3227            
+        refm                   attention_top_reference_model     -     @461             
+          trans_num_idx        integral                          32    'h0              
+    refm                       attention_top_reference_model     -     @461             
+    attention_top_virtual_sqr  attention_top_virtual_sequencer   -     @523             
+    attention_top_cfg          attention_top_config              -     @393             
+      gmem_cfg                 axi_cfg                           -     @394             
+        has_checker            integral                          1     'h1              
+        has_coverage           integral                          1     'h1              
+        id_num                 integral                          32    'h1              
+        reset_level            reset_level_enum                  32    RESET_LEVEL_LOW  
+        drv_type               drv_type_enum                     32    SLAVE            
+        write_latency_mode     latency_mode_enum                 32    TRANSACTION_FIRST
+        read_latency_mode      latency_mode_enum                 32    TRANSACTION_FIRST
+        clatency               axi_latency                       -     @396             
+          wr_latency           integral                          32    'h0              
+          rd_latency           integral                          32    'h0              
+      control_cfg              axi_cfg                           -     @395             
+        has_checker            integral                          1     'h1              
+        has_coverage           integral                          1     'h1              
+        id_num                 integral                          32    'h1              
+        reset_level            reset_level_enum                  32    RESET_LEVEL_LOW  
+        drv_type               drv_type_enum                     32    MASTER           
+        write_latency_mode     latency_mode_enum                 32    CHANNEL_FIRST    
+        read_latency_mode      latency_mode_enum                 32    CHANNEL_FIRST    
+        clatency               axi_latency                       -     @430             
+          wr_latency           integral                          32    'h0              
+          rd_latency           integral                          32    'h0              
+      check_ena                integral                          32    'h0              
+      cover_ena                integral                          32    'h0              
+----------------------------------------------------------------------------------------
+
+UVM_INFO C:/Xilinx/2025.1/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(20867) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+////////////////////////////////////////////////////////////////////////////////////
+// Inter-Transaction Progress: Completed Transaction / Total Transaction
+// Intra-Transaction Progress: Measured Latency / Latency Estimation * 100%
+//
+// RTL Simulation : "Inter-Transaction Progress" ["Intra-Transaction Progress"] @ "Simulation Time"
+////////////////////////////////////////////////////////////////////////////////////
+// RTL Simulation : 0 / 1 [0.00%] @ "125000"
+// RTL Simulation : 1 / 1 [100.00%] @ "52705000"
+////////////////////////////////////////////////////////////////////////////////////
+$finish called at time : 52775 ns : File "C:/Xilinx/2025.1/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv" Line 18699
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:00:09 . Memory (MB): peak = 202.293 ; gain = 0.000
+## quit
+INFO: [Common 17-206] Exiting xsim at Thu Nov 26 11:37:25 2026...
+INFO: [COSIM 212-316] Starting C post checking ...
+PASS Nexys attention_top (8x16); failed=0; max_abs_error=4.47035e-08
+INFO: [COSIM 212-1000] *** C/RTL co-simulation finished: PASS ***
+INFO: [COSIM 212-211] II is measurable only when transaction number is greater than 1 in RTL simulation. Otherwise, they will be marked as all NA. If user wants to calculate them, please make sure there are at least 2 transactions in RTL simulation.
+INFO: [HLS 200-112] Total CPU user time: 3 seconds. Total CPU system time: 3 seconds. Total elapsed time: 150.194 seconds; peak allocated memory: 213.023 MB.
+INFO: [vitis-run 60-791] Total elapsed time: 0h 2m 34s

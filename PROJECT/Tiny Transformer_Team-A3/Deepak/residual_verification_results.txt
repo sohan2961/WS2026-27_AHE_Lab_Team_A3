@@ -1,0 +1,9 @@
+FP32 RESIDUAL VERIFICATION
+Tolerance: 1e-4
+
+PASS | Residual 1 | max_abs_error=1.19209e-07 | failed_elements=0/128
+PASS | Residual 2 | max_abs_error=2.38419e-07 | failed_elements=0/128
+PASS | Python final reference | max_abs_error=2.38419e-07 | failed_elements=0/128
+PASS | Transformer integration | max_abs_error=2.38419e-07 | failed_elements=0/128
+
+OVERALL: PASS

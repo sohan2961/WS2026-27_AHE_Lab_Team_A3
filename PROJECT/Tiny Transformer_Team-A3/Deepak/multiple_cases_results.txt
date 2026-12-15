@@ -1,0 +1,96 @@
+
+TEST CASE: case_01_random
+FP32 RESIDUAL VERIFICATION
+Tolerance: 1e-4
+
+PASS | Residual 1 | max_abs_error=5.96046e-08 | failed_elements=0/128
+PASS | Residual 2 | max_abs_error=1.19209e-07 | failed_elements=0/128
+PASS | Python final reference | max_abs_error=1.19209e-07 | failed_elements=0/128
+PASS | Transformer integration | max_abs_error=1.19209e-07 | failed_elements=0/128
+
+OVERALL: PASS
+Exit code: 0
+
+TEST CASE: case_02_random
+FP32 RESIDUAL VERIFICATION
+Tolerance: 1e-4
+
+PASS | Residual 1 | max_abs_error=5.96046e-08 | failed_elements=0/128
+PASS | Residual 2 | max_abs_error=1.19209e-07 | failed_elements=0/128
+PASS | Python final reference | max_abs_error=1.19209e-07 | failed_elements=0/128
+PASS | Transformer integration | max_abs_error=1.19209e-07 | failed_elements=0/128
+
+OVERALL: PASS
+Exit code: 0
+
+TEST CASE: case_03_random
+FP32 RESIDUAL VERIFICATION
+Tolerance: 1e-4
+
+PASS | Residual 1 | max_abs_error=5.96046e-08 | failed_elements=0/128
+PASS | Residual 2 | max_abs_error=1.19209e-07 | failed_elements=0/128
+PASS | Python final reference | max_abs_error=1.19209e-07 | failed_elements=0/128
+PASS | Transformer integration | max_abs_error=1.19209e-07 | failed_elements=0/128
+
+OVERALL: PASS
+Exit code: 0
+
+TEST CASE: case_04_zero_input
+FP32 RESIDUAL VERIFICATION
+Tolerance: 1e-4
+
+PASS | Residual 1 | max_abs_error=0 | failed_elements=0/128
+PASS | Residual 2 | max_abs_error=0 | failed_elements=0/128
+PASS | Python final reference | max_abs_error=0 | failed_elements=0/128
+PASS | Transformer integration | max_abs_error=0 | failed_elements=0/128
+
+OVERALL: PASS
+Exit code: 0
+
+TEST CASE: case_05_constant_input
+FP32 RESIDUAL VERIFICATION
+Tolerance: 1e-4
+
+PASS | Residual 1 | max_abs_error=0 | failed_elements=0/128
+PASS | Residual 2 | max_abs_error=0 | failed_elements=0/128
+PASS | Python final reference | max_abs_error=0 | failed_elements=0/128
+PASS | Transformer integration | max_abs_error=0 | failed_elements=0/128
+
+OVERALL: PASS
+Exit code: 0
+
+TEST CASE: case_06_small_input
+FP32 RESIDUAL VERIFICATION
+Tolerance: 1e-4
+
+PASS | Residual 1 | max_abs_error=3.25963e-09 | failed_elements=0/128
+PASS | Residual 2 | max_abs_error=1.04308e-07 | failed_elements=0/128
+PASS | Python final reference | max_abs_error=1.04308e-07 | failed_elements=0/128
+PASS | Transformer integration | max_abs_error=1.04308e-07 | failed_elements=0/128
+
+OVERALL: PASS
+Exit code: 0
+
+TEST CASE: case_07_large_input
+FP32 RESIDUAL VERIFICATION
+Tolerance: 1e-4
+
+PASS | Residual 1 | max_abs_error=1.49012e-08 | failed_elements=0/128
+PASS | Residual 2 | max_abs_error=1.49012e-08 | failed_elements=0/128
+PASS | Python final reference | max_abs_error=1.49012e-08 | failed_elements=0/128
+PASS | Transformer integration | max_abs_error=1.49012e-08 | failed_elements=0/128
+
+OVERALL: PASS
+Exit code: 0
+
+TEST CASE: case_08_zero_weights
+FP32 RESIDUAL VERIFICATION
+Tolerance: 1e-4
+
+PASS | Residual 1 | max_abs_error=0 | failed_elements=0/128
+PASS | Residual 2 | max_abs_error=0 | failed_elements=0/128
+PASS | Python final reference | max_abs_error=0 | failed_elements=0/128
+PASS | Transformer integration | max_abs_error=0 | failed_elements=0/128
+
+OVERALL: PASS
+Exit code: 0
