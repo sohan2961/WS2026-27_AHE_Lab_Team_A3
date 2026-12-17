@@ -45,17 +45,33 @@ The trained prediction head flattens `Y` to 128 features, calculates eight logit
 
 ## Team and contributions
 
-| Team member | Main responsibility | Delivered work and evidence |
-|---|---|---|
-| **Md Mostafizur Rahman** | FPGA system design & embedded integration | HLS attention IP packaging and resource optimization, Vivado hardware integration, MicroBlaze firmware, shared BRAM and AXI interfaces, GPIO, UART, timer, display, CPU/hybrid integration and earlier board bring-up. [Hardware and integration folder](Rahman/) |
-| **Deepak Kapil** | Self-attention & numerical verification | Q/K/V, scaled scores, Softmax, weighted sum and output projection verification; independent residual/full-block tests, eight regression cases, and INT8/FP32 mixed-precision software experiments. Assigned final repeated benchmarking and validation. [Verification progress](Deepak/PROGRESS.md) · [Work folder](Deepak/) |
-| **Turja** | Transformer layers & trained model | LayerNorm, residuals, FFN and full model; arithmetic input encoding, trained core and prediction head, FP32 exported parameters and software inference verification. [Model contract](Turja/embedded/arithmetic/README.md) · [Work folder](Turja/) |
+The team recorded **48 checkmarks across 36 tasks** in the [Team A3 checklist](Team_A3_Task_Tracker_Final%281%29.xlsx) on 17 December 2026. Each checkmark means a member finished their part of a task. The chart shows each member’s share of those checkmarks. It does not measure hours worked or task difficulty.
 
-### Recorded contribution graph
+```mermaid
+pie showData
+    title Share of completed contributions
+    "Mostafizur" : 28
+    "Deepak" : 7
+    "Turja" : 13
+```
 
-![Team contribution chart based on weekly tracker: Rahman 14 done, 2 in progress, 2 not recorded; Deepak 6 done, 2 in progress, 10 not recorded; Turja 4 done, 2 in progress, 12 not recorded](docs/architecture/team_contributions.svg)
+| Team member | Checkmarks | Share | Contributions |
+|---|---:|---:|---|
+| **Md Mostafizur Rahman** | 28 | 58.33% | Optimized and packaged the HLS attention IP, integrated it with MicroBlaze in Vivado through AXI and shared BRAM, and wrote firmware for GPIO, UART, the timer and display. Deployed the trained model and timed 100 runs in each mode. [Hardware and firmware](Rahman/) |
+| **Deepak Kapil** | 7 | 14.58% | Verified Q/K/V projections, scaled scores, Softmax, weighted sums and output projection. Ran eight regression cases, tested mixed INT8/FP32 attention in software, compared CPU and FPGA speeds and measured laptop inference time. [Verification report](Deepak/PROGRESS.md) · [Code and tests](Deepak/) |
+| **Turja** | 13 | 27.08% | Implemented and tested LayerNorm, residual connections and the FFN. Checked 8-bit accuracy in software, designed the input encoding, trained the addition model and prediction head, exported FP32 weights and verified C++ predictions. [Model contract](Turja/embedded/arithmetic/README.md) · [Code and tests](Turja/) |
 
-Source: [Team_A3_Tracker_Dashboard.xlsx](Team_A3_Tracker_Dashboard.xlsx), **Weekly Checkpoints**, member columns, 18 rows. Each status is counted once per member per checkpoint. Shared checkpoints may credit more than one person; the chart does not estimate effort, hours or ownership percentages. “Not recorded” means no member status was entered for that checkpoint, not that no contribution occurred. The separate parallel-task plan overlaps with these checkpoints and is not added to the graph.
+### Shared work
+
+Eight tasks involved more than one team member. Each participant received one checkmark per shared task.
+
+| Team members | Shared tasks | Work completed together |
+|---|---:|---|
+| All three | 4 | Agreed on the model size and test data, checked the Python reference, and verified attention scores and weighted sums. |
+| Mostafizur and Turja | 3 | Integrated and tested the C++ model, compared board attention results with Python, and prepared the guide, report, slides and demo. |
+| Mostafizur and Deepak | 1 | Plotted the board timing results. |
+
+The checklist combines weekly checkpoints and parallel tasks. The [release status](#current-project-status-and-next-steps) below describes the earlier 15 December build.
 
 ## Repository structure
 
@@ -145,6 +161,8 @@ Use Vivado/Vitis 2025.1 and the Nexys A7-100T. Start with the [deployment folder
 For example, set A = 6 and B = 7; the reference sum is 13. Compare the predicted result across both modes. The firmware's benchmark CSV schema is `run,mode,a,b,prediction,expected,cycles,correct`. The older UART collector uses a different schema and must be adapted before processing final firmware logs.
 
 ## Current project status and next steps
+
+**Build snapshot from 15 December 2026.** The [team checklist](#team-and-contributions) records later work on benchmarking and documentation.
 
 | Tracked plan | Done | Build complete | In progress | Not started |
 |---|---:|---:|---:|---:|
