@@ -1,0 +1,7 @@
+verilog xil_defaultlib -i "../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef" --include "C:/Xilinx/2025.1/Vivado/data/xilinx_vip/include" --include "../../../../tt.gen/sources_1/bd/transformer_system/ip/transformer_system_attention_top_0_0/drivers/attention_top_v1_0/src" --include "../../../../tt.gen/sources_1/bd/transformer_system/ipshared/a9be" --include "../../../../tt.gen/sources_1/bd/transformer_system/ipshared/f0b6/hdl/verilog" --include "../../../../tt.gen/sources_1/bd/transformer_system/ipshared/a8e4/hdl/verilog" --include "../../../../tt.gen/sources_1/bd/transformer_system/ipshared/ec67/hdl" \
+"../../../bd/transformer_system/ip/transformer_system_xlconstant_0_0/sim/transformer_system_xlconstant_0_0.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

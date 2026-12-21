@@ -1,0 +1,7 @@
+Time resolution is 1 ps
+Note: PASS: All 256 display values verified
+Time: 179296 ns  Iteration: 0  Process: /tb_seven_seg_controller/stimulus_process  File: C:/A3/tt_uart/project_1/project_1.srcs/sim_1/new/tb_seven_seg_controller.vhd
+Note: PASS: Anode multiplexing verified
+Time: 179296 ns  Iteration: 0  Process: /tb_seven_seg_controller/stimulus_process  File: C:/A3/tt_uart/project_1/project_1.srcs/sim_1/new/tb_seven_seg_controller.vhd
+Note: PASS: Seven-segment decoding verified
+Time: 179296 ns  Iteration: 0  Process: /tb_seven_seg_controller/stimulus_process  File: C:/A3/tt_uart/project_1/project_1.srcs/sim_1/new/tb_seven_seg_controller.vhd
