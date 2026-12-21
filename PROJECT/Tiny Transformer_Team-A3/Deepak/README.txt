@@ -25,4 +25,4 @@ accuracy for other random inputs, or INT8/fixed-point correctness.
 
 Do not compile original and instrumented source together: both define
 attention_block() and will produce a duplicate-symbol error.
-This folder is NOT part of the shared GitHub repository; review before sharing.
+Physical FPGA benchmarking has been completed. See FPGA_Benchmark/README.md and PROGRESS.md for experimental results.

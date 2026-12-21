@@ -1,8 +1,10 @@
 # Deepak Kapil – Self-Attention and Transformer Progress
 
-**Project:** Team A3 – Tiny Transformer on FPGA  
-**Target FPGA:** Nexys A7-100T (Artix-7)  
-**Last updated:** 13 December 2026
+**Project:** Team A3 – Tiny Transformer on FPGA
+
+**Target FPGA:** Nexys A7-100T (Artix-7)
+
+**Last updated:** 21 December 2026
 
 ## 1. Completed Work
 
@@ -18,11 +20,12 @@
 - [x] Complete Transformer software testing
 - [x] Testing with different inputs and weights
 - [x] INT8/mixed-precision Python and C++ testing
+- [x] V2 testing, interface review and laptop benchmarking
+- [x] Physical board deployment, timer correction and repeated UART measurements
 
 ## 2. Transformer Configuration
 
 The following configuration is used for the current implementation:
-
 | Parameter | Value |
 |---|---:|
 | Number of tokens | 8 |
@@ -40,8 +43,9 @@ The following configuration is used for the current implementation:
 
 ## 3. FP32 Attention Verification
 
-The individual attention stages were tested using the instrumented V2 implementation. The C++ results were compared with an independent double-precision reference and the existing Python-generated attention output.
+For a head dimension of 16, I scaled the query-key products by 1/sqrt(16) = 0.25 before applying row-wise softmax. I checked the row sums and compared the weighted values and final projection with the reference.
 
+The individual attention stages were tested using the instrumented V2 implementation. The C++ results were compared with an independent double-precision reference and the existing Python-generated attention output.
 | Stage | Maximum absolute error | Result |
 |---|---:|---|
 | Q projection | 1.09683e-07 | PASS |
@@ -53,19 +57,14 @@ The individual attention stages were tested using the instrumented V2 implementa
 | Output projection | 2.26408e-08 | PASS |
 | Softmax normalization | 6.70552e-08 | PASS |
 | Python reference comparison | 4.47035e-08 | PASS |
-
 Tolerance: 2e-5
-
 Overall result: PASS
-
 I also reviewed the current resource-limited V2 code and compared it with the instrumented version. The reviewed changes are used to store intermediate values for testing.
-
-These are previous verification results. A new execution of the V2 test was blocked by Windows security.
+Windows initially blocked the executables. Subsequent V2 runs completed successfully.
 
 ## 4. Complete Transformer Verification
 
 On 8 December, I compiled and tested the complete Transformer implementation using the Zig C++ compiler on my laptop.
-
 | Component | Maximum absolute error | Result |
 |---|---:|---|
 | LayerNorm 1 | 2.38419e-07 | PASS |
@@ -73,7 +72,6 @@ On 8 December, I compiled and tested the complete Transformer implementation usi
 | LayerNorm 2 | 2.38419e-07 | PASS |
 | FFN | 8.94070e-08 | PASS |
 | Complete Transformer | 2.38419e-07 | PASS |
-
 All tested components passed with zero failed elements out of 128.
 
 ## 5. Residual Connection Verification
@@ -149,60 +147,79 @@ I previously tested an experimental INT8/mixed-precision attention implementatio
 
 The Python and C++ results were close to each other. However, this experiment was performed only for the attention block and not for a complete trained INT8 Transformer model.
 
-## 8. New Files Added
+## 8. Resource-limited V2 verification
 
-The following files were created for the additional verification work:
+| Software check | Passed |
+|---|---:|
+| [Instrumented attention](v2_attention_verification_results.txt) | 9/9 |
+| [Residual and integration checks](v2_residual_verification_results.txt) | 4/4 |
+| [Baseline cases](multiple_cases_results.txt) | 8/8 |
+| [V2 cases](v2_multiple_cases_results.txt) | 8/8 |
 
-- `verify_residual.cpp` – Residual connection verification.
-- `residual_verification_results.txt` – Residual test results.
-- `generate_multiple_cases.py` – Python script for generating different test cases.
-- `multiple_cases_results.txt` – Results of all eight test cases.
-- `multiple_cases/` – Generated input, weight and reference files.
+The instrumentation exposed intermediate results for comparison. These tests establish numerical agreement for the cases evaluated. They do not measure FPGA resource usage.
 
-The existing implementation and reference data of the team were not modified.
+## 9. Laptop CPU benchmark
 
-## 9. Hardware Progress
+I ran 100 trials per workload on an AMD Ryzen 7 8840HS using FP32 functional reference weights.
 
-According to the previous updates from the hardware side of the team:
+| Metric | Attention only | Transformer core |
+|---|---:|---:|
+| Mean latency (µs) | 1.772 | 4.809 |
+| Minimum (µs) | 1.7 | 4.3 |
+| Maximum (µs) | 2.5 | 45.5 |
+| Maximum absolute error | 3.35276e-08 | 2.38419e-07 |
+| Passed | 100/100 | 100/100 |
 
-- Attention C simulation completed.
-- HLS synthesis completed.
-- DSP usage reportedly reduced from 262 to 118.
-- C/RTL co-simulation completed.
-- Attention interface verification completed.
+The [laptop report](CPU_Benchmark_Report.md) and [measurements](cpu_benchmark_results.csv) cover a different workload from the trained board application. The board speedup uses the embedded MicroBlaze baseline.
 
-These results still need to be checked with the corresponding hardware reports.
+## 10. Physical FPGA deployment
 
-## 10. Problems Faced
+I rebuilt the team's trained inference application in Vitis 2025.1, programmed transformer_system_wrapper.bit over JTAG and downloaded transformer_inference.elf to MicroBlaze through XSDB. I monitored UART at 115200 baud on COM3.
 
-While testing the resource-limited V2 implementation, both verification programs compiled successfully, but Windows Smart App Control blocked the executable files.
+For 7 + 6, I set SW13–SW7 to 0000111 and SW6–SW0 to 0000110. SW15 selects single (0) or benchmark (1). SW14 selects CPU (0) or hybrid (1). Pressing BTNC starts the selected test.
 
-The baseline residual verification program worked without any issues. Therefore, I continued testing different inputs and weights using the baseline implementation.
+The team reported C simulation, HLS synthesis, C/RTL co-simulation and interface verification. The reported DSP reduction from 262 to 118 still needs confirmation against the final synthesis reports.
 
-Fresh numerical testing of the V2 implementation is still pending. No Windows security settings were changed.
+## 11. AXI timer correction
 
-## 11. Pending Work
+When the board stopped responding, XSDB showed delay_ms() and two zero counter readings. I enabled automatic reload at timer base 0x41C00000 by changing the enable value from 0x80 to 0x90 (TIMER_ENABLE | TIMER_AUTO_RELOAD). The counter advanced after reconfiguration. I rebuilt and deployed the application with this change.
 
-- [ ] Review the latest interface contract.
-- [ ] Complete fresh V2 numerical verification.
-- [ ] Confirm the final attention source used for FPGA synthesis.
-- [ ] Review the trained arithmetic model and exported weights.
-- [ ] Implement trained model inference in C++.
-- [ ] Implement and verify the arithmetic prediction head.
-- [ ] Compare Python and C++ predictions.
-- [ ] Evaluate accuracy using unseen arithmetic examples.
-- [ ] Compare trained FP32 and INT8 accuracy.
-- [ ] Perform laptop CPU benchmarking.
-- [ ] Collect FPGA UART measurements (currently on hold).
-- [ ] Compare CPU and FPGA performance.
-- [ ] Upload the new verification files to GitHub.
+A 32-bit counter at 100 MHz reaches its limit in about 42.95 seconds. Automatic reload allows counting to continue across that boundary.
 
-## 12. Current Status
+## 12. On-board benchmark
 
-The baseline FP32 Transformer has been successfully verified using the original reference data and eight additional test cases.
+I timed arithmetic_inference() with the AXI timer. The application printed each CSV row after the timing interval. I saved the [UART output](FPGA_Benchmark/Benchmark_v2/UART.txt) and processed it offline. Each mode used the same trained application and fixed input pair.
 
-Both residual connections passed the numerical tests. The maximum errors were within the selected tolerance.
+| Metric | [CPU only](FPGA_Benchmark/Benchmark_v2/CPU_Benchmark.csv) | [FPGA hybrid](FPGA_Benchmark/Benchmark_v2/FPGA_Benchmark.csv) |
+|---|---:|---:|
+| Predictions equal to 13 for 7 + 6 | 100/100 | 100/100 |
+| Mean cycles | 29,466,269.37 | 13,391,111.44 |
+| Mean latency (ms) | 294.6626937 | 133.9111144 |
+| Minimum (ms) | 294.66268 | 133.91110 |
+| Maximum (ms) | 294.66270 | 133.91113 |
 
-The previous instrumented V2 attention tests passed, but fresh V2 execution is currently blocked by Windows security.
+## 13. Performance analysis
 
-The current tests are software-level tests using functional test weights. Testing with trained arithmetic weights and physical FPGA verification is still pending.
+Using 100,000 timer ticks per millisecond, I calculated the means from the CSV records in PowerShell. Dividing CPU time by hybrid time gives **2.20× speedup**. The difference of 160.7516 ms per inference represents **54.55% lower latency** relative to CPU-only execution. These figures apply to the complete inference call for 7 + 6. Isolating attention would require separate timing.
+
+![Board latency comparison](FPGA_Benchmark/Benchmark_v2/Comparison.png)
+
+## 14. Prediction checks
+
+Both modes predicted 62 for 15 + 15. The expected sum was 30. The shared error warrants investigation of the common model and prediction code. The cause remains unresolved. Repeating 7 + 6 measures consistency on that pair and cannot establish general arithmetic accuracy.
+
+[Prediction records](FPGA_Benchmark/Benchmark_v2/Predictions.csv) · [CPU evidence](FPGA_Benchmark/Screenshots/CPU_Incorrect_Prediction.png) · [Hybrid evidence](FPGA_Benchmark/Screenshots/FPGA_Incorrect_Prediction.png)
+
+## 15. Stability check
+
+After waiting at least five minutes without resetting the board, I repeated 7 + 6. Both modes returned 13. CPU latency was 294.66270 ms and hybrid latency was 133.91109 ms. The wait was timed manually. These two follow-up runs demonstrate short-term responsiveness.
+
+[Stability measurements](FPGA_Benchmark/Benchmark_v2/Stability.csv) · [Screenshot](FPGA_Benchmark/Screenshots/Stability_Test.png)
+
+## 16. Status and remaining work
+
+The software checks passed within the selected tolerances. The [board experiments](FPGA_Benchmark/README.md) showed lower hybrid latency while exposing a shared prediction error.
+
+- Complete GitHub publication, team handover and the final report.
+- Confirm the final synthesis figures and whether the team requires a separate live Python UART capture.
+- For further evaluation, compare Python and C++ outputs on a broader held-out dataset and trace the 15 + 15 error. A trained FP32 versus INT8 comparison remains separate from the attention-only experiment.

@@ -1,0 +1,3 @@
+mode,a,b,prediction,expected,cycles,latency_ms,status
+CPU ONLY,7,6,13,13,29466270,294.6627,CORRECT
+FPGA HYBRID,7,6,13,13,13391109,133.91109,CORRECT
