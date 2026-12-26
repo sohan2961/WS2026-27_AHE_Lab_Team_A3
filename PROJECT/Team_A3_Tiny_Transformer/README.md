@@ -8,7 +8,7 @@ A lightweight, hardware/software co-designed Transformer for embedded inference 
 
 ![Tiny Transformer Overview](docs/tiny-transformer-overview.png)
 
-**Start here:** [Final integrated project](Final_Project/) · [Architecture](#system-architecture) · [Team contributions](#team-and-contributions) · [Results](#results-and-verification) · [Run the project](#run-the-project) · [Contribution checklist](Team_A3_Team_Contributions_Final.xlsx)
+**Start here:** [Final integrated project](Final_Project/) · [Architecture](#system-architecture) · [Team contributions](#team-and-contributions) · [Results](#results-and-verification) · [Run the project](#run-the-project) · [Contribution checklist](Team_A3_Team_Contributions_Final.pdf)
 
 **Measured result** — On 100 different additions, hybrid inference averaged 132.319 ms versus 292.772 ms on MicroBlaze alone. Both modes predicted all 100 correctly. The exported C++ model made 18 errors across all 16,384 ordered pairs.
 
