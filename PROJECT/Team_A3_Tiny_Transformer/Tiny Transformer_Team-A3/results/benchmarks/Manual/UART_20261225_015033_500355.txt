@@ -1,0 +1,2221 @@
+
+============================
+TEAM A3 - TINY TRANSFORMER
+TRAINED CPU-FPGA INFERENCE
+============================
+SW0-SW6: Input B
+SW7-SW13: Input A
+SW14: CPU / FPGA
+SW15: Single / Benchmark
+Press BTNC to start
+
+SINGLE INFERENCE
+Input A = 66
+Input B = 53
+Mode = CPU ONLY
+Prediction = 119
+Expected = 119
+Clock cycles = 29197192
+Inference latency = 291971.92 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 66
+Input B = 53
+Mode = FPGA HYBRID
+Prediction = 119
+Expected = 119
+Clock cycles = 13172683
+Inference latency = 131726.83 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 9
+Input B = 115
+Mode = CPU ONLY
+Prediction = 124
+Expected = 124
+Clock cycles = 29362143
+Inference latency = 293621.43 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 9
+Input B = 115
+Mode = FPGA HYBRID
+Prediction = 124
+Expected = 124
+Clock cycles = 13340528
+Inference latency = 133405.28 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 114
+Input B = 21
+Mode = CPU ONLY
+Prediction = 135
+Expected = 135
+Clock cycles = 28921594
+Inference latency = 289215.94 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 114
+Input B = 21
+Mode = FPGA HYBRID
+Prediction = 135
+Expected = 135
+Clock cycles = 12898102
+Inference latency = 128981.02 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 72
+Input B = 116
+Mode = CPU ONLY
+Prediction = 188
+Expected = 188
+Clock cycles = 29239824
+Inference latency = 292398.24 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 72
+Input B = 116
+Mode = FPGA HYBRID
+Prediction = 188
+Expected = 188
+Clock cycles = 13173421
+Inference latency = 131734.21 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 38
+Input B = 120
+Mode = CPU ONLY
+Prediction = 158
+Expected = 158
+Clock cycles = 29139147
+Inference latency = 291391.47 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 38
+Input B = 120
+Mode = FPGA HYBRID
+Prediction = 158
+Expected = 158
+Clock cycles = 13105527
+Inference latency = 131055.27 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 75
+Input B = 124
+Mode = CPU ONLY
+Prediction = 199
+Expected = 199
+Clock cycles = 28960860
+Inference latency = 289608.60 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 75
+Input B = 124
+Mode = FPGA HYBRID
+Prediction = 199
+Expected = 199
+Clock cycles = 12946388
+Inference latency = 129463.88 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 10
+Input B = 28
+Mode = CPU ONLY
+Prediction = 38
+Expected = 38
+Clock cycles = 29469582
+Inference latency = 294695.82 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 10
+Input B = 28
+Mode = FPGA HYBRID
+Prediction = 38
+Expected = 38
+Clock cycles = 13432325
+Inference latency = 134323.25 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 55
+Input B = 45
+Mode = CPU ONLY
+Prediction = 100
+Expected = 100
+Clock cycles = 29185899
+Inference latency = 291858.99 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 55
+Input B = 45
+Mode = FPGA HYBRID
+Prediction = 100
+Expected = 100
+Clock cycles = 13159977
+Inference latency = 131599.77 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 23
+Input B = 87
+Mode = CPU ONLY
+Prediction = 110
+Expected = 110
+Clock cycles = 29074258
+Inference latency = 290742.58 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 23
+Input B = 87
+Mode = FPGA HYBRID
+Prediction = 110
+Expected = 110
+Clock cycles = 13032600
+Inference latency = 130326.00 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 0
+Input B = 106
+Mode = CPU ONLY
+Prediction = 106
+Expected = 106
+Clock cycles = 29639647
+Inference latency = 296396.47 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 0
+Input B = 106
+Mode = FPGA HYBRID
+Prediction = 106
+Expected = 106
+Clock cycles = 13571496
+Inference latency = 135714.96 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 121
+Input B = 124
+Mode = CPU ONLY
+Prediction = 245
+Expected = 245
+Clock cycles = 29181134
+Inference latency = 291811.34 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 121
+Input B = 124
+Mode = FPGA HYBRID
+Prediction = 245
+Expected = 245
+Clock cycles = 13132691
+Inference latency = 131326.91 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 17
+Input B = 45
+Mode = CPU ONLY
+Prediction = 62
+Expected = 62
+Clock cycles = 29341947
+Inference latency = 293419.47 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 17
+Input B = 45
+Mode = FPGA HYBRID
+Prediction = 62
+Expected = 62
+Clock cycles = 13293609
+Inference latency = 132936.09 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 73
+Input B = 91
+Mode = CPU ONLY
+Prediction = 164
+Expected = 164
+Clock cycles = 29505043
+Inference latency = 295050.43 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 73
+Input B = 91
+Mode = FPGA HYBRID
+Prediction = 164
+Expected = 164
+Clock cycles = 13463262
+Inference latency = 134632.62 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 124
+Input B = 77
+Mode = CPU ONLY
+Prediction = 201
+Expected = 201
+Clock cycles = 29122117
+Inference latency = 291221.17 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 124
+Input B = 77
+Mode = FPGA HYBRID
+Prediction = 201
+Expected = 201
+Clock cycles = 13059816
+Inference latency = 130598.16 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 49
+Input B = 34
+Mode = CPU ONLY
+Prediction = 83
+Expected = 83
+Clock cycles = 29497226
+Inference latency = 294972.26 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 49
+Input B = 34
+Mode = FPGA HYBRID
+Prediction = 83
+Expected = 83
+Clock cycles = 13439574
+Inference latency = 134395.74 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 107
+Input B = 36
+Mode = CPU ONLY
+Prediction = 143
+Expected = 143
+Clock cycles = 29188792
+Inference latency = 291887.92 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 107
+Input B = 36
+Mode = FPGA HYBRID
+Prediction = 143
+Expected = 143
+Clock cycles = 13159073
+Inference latency = 131590.73 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 7
+Input B = 48
+Mode = CPU ONLY
+Prediction = 55
+Expected = 55
+Clock cycles = 29180797
+Inference latency = 291807.97 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 7
+Input B = 48
+Mode = FPGA HYBRID
+Prediction = 55
+Expected = 55
+Clock cycles = 13155075
+Inference latency = 131550.75 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 55
+Input B = 123
+Mode = CPU ONLY
+Prediction = 178
+Expected = 178
+Clock cycles = 29002455
+Inference latency = 290024.55 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 55
+Input B = 123
+Mode = FPGA HYBRID
+Prediction = 178
+Expected = 178
+Clock cycles = 12987194
+Inference latency = 129871.94 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 2
+Input B = 9
+Mode = CPU ONLY
+Prediction = 11
+Expected = 11
+Clock cycles = 29503325
+Inference latency = 295033.25 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 2
+Input B = 9
+Mode = FPGA HYBRID
+Prediction = 11
+Expected = 11
+Clock cycles = 13441836
+Inference latency = 134418.36 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 59
+Input B = 63
+Mode = CPU ONLY
+Prediction = 122
+Expected = 122
+Clock cycles = 29192401
+Inference latency = 291924.01 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 59
+Input B = 63
+Mode = FPGA HYBRID
+Prediction = 122
+Expected = 122
+Clock cycles = 13164838
+Inference latency = 131648.38 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 45
+Input B = 55
+Mode = CPU ONLY
+Prediction = 100
+Expected = 100
+Clock cycles = 29164215
+Inference latency = 291642.15 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 45
+Input B = 55
+Mode = FPGA HYBRID
+Prediction = 100
+Expected = 100
+Clock cycles = 13148318
+Inference latency = 131483.18 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 12
+Input B = 97
+Mode = CPU ONLY
+Prediction = 109
+Expected = 109
+Clock cycles = 29477796
+Inference latency = 294777.96 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 12
+Input B = 97
+Mode = FPGA HYBRID
+Prediction = 109
+Expected = 109
+Clock cycles = 13411428
+Inference latency = 134114.28 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 7
+Input B = 126
+Mode = CPU ONLY
+Prediction = 133
+Expected = 133
+Clock cycles = 29148778
+Inference latency = 291487.78 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 7
+Input B = 126
+Mode = FPGA HYBRID
+Prediction = 133
+Expected = 133
+Clock cycles = 13136066
+Inference latency = 131360.66 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 70
+Input B = 83
+Mode = CPU ONLY
+Prediction = 153
+Expected = 153
+Clock cycles = 29222687
+Inference latency = 292226.87 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 70
+Input B = 83
+Mode = FPGA HYBRID
+Prediction = 153
+Expected = 153
+Clock cycles = 13170307
+Inference latency = 131703.07 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 74
+Input B = 55
+Mode = CPU ONLY
+Prediction = 129
+Expected = 129
+Clock cycles = 29107010
+Inference latency = 291070.10 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 74
+Input B = 55
+Mode = FPGA HYBRID
+Prediction = 129
+Expected = 129
+Clock cycles = 13090300
+Inference latency = 130903.00 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 25
+Input B = 108
+Mode = CPU ONLY
+Prediction = 133
+Expected = 133
+Clock cycles = 29185472
+Inference latency = 291854.72 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 25
+Input B = 108
+Mode = FPGA HYBRID
+Prediction = 133
+Expected = 133
+Clock cycles = 13146451
+Inference latency = 131464.51 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 10
+Input B = 61
+Mode = CPU ONLY
+Prediction = 71
+Expected = 71
+Clock cycles = 29229630
+Inference latency = 292296.30 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 10
+Input B = 61
+Mode = FPGA HYBRID
+Prediction = 71
+Expected = 71
+Clock cycles = 13229990
+Inference latency = 132299.90 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 5
+Input B = 62
+Mode = CPU ONLY
+Prediction = 67
+Expected = 67
+Clock cycles = 29164431
+Inference latency = 291644.31 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 5
+Input B = 62
+Mode = FPGA HYBRID
+Prediction = 67
+Expected = 67
+Clock cycles = 13149683
+Inference latency = 131496.83 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 119
+Input B = 67
+Mode = CPU ONLY
+Prediction = 186
+Expected = 186
+Clock cycles = 28991401
+Inference latency = 289914.01 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 119
+Input B = 67
+Mode = FPGA HYBRID
+Prediction = 186
+Expected = 186
+Clock cycles = 12930767
+Inference latency = 129307.67 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 48
+Input B = 31
+Mode = CPU ONLY
+Prediction = 79
+Expected = 79
+Clock cycles = 29167443
+Inference latency = 291674.43 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 48
+Input B = 31
+Mode = FPGA HYBRID
+Prediction = 79
+Expected = 79
+Clock cycles = 13159241
+Inference latency = 131592.41 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 61
+Input B = 31
+Mode = CPU ONLY
+Prediction = 92
+Expected = 92
+Clock cycles = 29093381
+Inference latency = 290933.81 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 61
+Input B = 31
+Mode = FPGA HYBRID
+Prediction = 92
+Expected = 92
+Clock cycles = 13085745
+Inference latency = 130857.45 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 126
+Input B = 102
+Mode = CPU ONLY
+Prediction = 228
+Expected = 228
+Clock cycles = 29116054
+Inference latency = 291160.54 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 126
+Input B = 102
+Mode = FPGA HYBRID
+Prediction = 228
+Expected = 228
+Clock cycles = 13056473
+Inference latency = 130564.73 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 120
+Input B = 84
+Mode = CPU ONLY
+Prediction = 204
+Expected = 204
+Clock cycles = 29243706
+Inference latency = 292437.06 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 120
+Input B = 84
+Mode = FPGA HYBRID
+Prediction = 204
+Expected = 204
+Clock cycles = 13172094
+Inference latency = 131720.94 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 69
+Input B = 104
+Mode = CPU ONLY
+Prediction = 173
+Expected = 173
+Clock cycles = 29206299
+Inference latency = 292062.99 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 69
+Input B = 104
+Mode = FPGA HYBRID
+Prediction = 173
+Expected = 173
+Clock cycles = 13126376
+Inference latency = 131263.76 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 95
+Input B = 31
+Mode = CPU ONLY
+Prediction = 126
+Expected = 126
+Clock cycles = 29171264
+Inference latency = 291712.64 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 95
+Input B = 31
+Mode = FPGA HYBRID
+Prediction = 126
+Expected = 126
+Clock cycles = 13138541
+Inference latency = 131385.41 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 108
+Input B = 74
+Mode = CPU ONLY
+Prediction = 182
+Expected = 182
+Clock cycles = 29235058
+Inference latency = 292350.58 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 108
+Input B = 74
+Mode = FPGA HYBRID
+Prediction = 182
+Expected = 182
+Clock cycles = 13172271
+Inference latency = 131722.71 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 82
+Input B = 109
+Mode = CPU ONLY
+Prediction = 191
+Expected = 191
+Clock cycles = 29010952
+Inference latency = 290109.52 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 82
+Input B = 109
+Mode = FPGA HYBRID
+Prediction = 191
+Expected = 191
+Clock cycles = 12988163
+Inference latency = 129881.63 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 51
+Input B = 34
+Mode = CPU ONLY
+Prediction = 85
+Expected = 85
+Clock cycles = 29597846
+Inference latency = 295978.46 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 51
+Input B = 34
+Mode = FPGA HYBRID
+Prediction = 85
+Expected = 85
+Clock cycles = 13521661
+Inference latency = 135216.61 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 123
+Input B = 108
+Mode = CPU ONLY
+Prediction = 231
+Expected = 231
+Clock cycles = 29081741
+Inference latency = 290817.41 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 123
+Input B = 108
+Mode = FPGA HYBRID
+Prediction = 231
+Expected = 231
+Clock cycles = 13058070
+Inference latency = 130580.70 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 9
+Input B = 114
+Mode = CPU ONLY
+Prediction = 123
+Expected = 123
+Clock cycles = 29451906
+Inference latency = 294519.06 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 9
+Input B = 114
+Mode = FPGA HYBRID
+Prediction = 123
+Expected = 123
+Clock cycles = 13421956
+Inference latency = 134219.56 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 80
+Input B = 63
+Mode = CPU ONLY
+Prediction = 143
+Expected = 143
+Clock cycles = 28927853
+Inference latency = 289278.53 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 80
+Input B = 63
+Mode = FPGA HYBRID
+Prediction = 143
+Expected = 143
+Clock cycles = 12924876
+Inference latency = 129248.76 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 87
+Input B = 58
+Mode = CPU ONLY
+Prediction = 145
+Expected = 145
+Clock cycles = 29005039
+Inference latency = 290050.39 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 87
+Input B = 58
+Mode = FPGA HYBRID
+Prediction = 145
+Expected = 145
+Clock cycles = 12987225
+Inference latency = 129872.25 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 29
+Input B = 57
+Mode = CPU ONLY
+Prediction = 86
+Expected = 86
+Clock cycles = 29237843
+Inference latency = 292378.43 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 29
+Input B = 57
+Mode = FPGA HYBRID
+Prediction = 86
+Expected = 86
+Clock cycles = 13189757
+Inference latency = 131897.57 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 46
+Input B = 78
+Mode = CPU ONLY
+Prediction = 124
+Expected = 124
+Clock cycles = 29312020
+Inference latency = 293120.20 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 46
+Input B = 78
+Mode = FPGA HYBRID
+Prediction = 124
+Expected = 124
+Clock cycles = 13248863
+Inference latency = 132488.63 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 86
+Input B = 123
+Mode = CPU ONLY
+Prediction = 209
+Expected = 209
+Clock cycles = 29036142
+Inference latency = 290361.42 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 86
+Input B = 123
+Mode = FPGA HYBRID
+Prediction = 209
+Expected = 209
+Clock cycles = 12999101
+Inference latency = 129991.01 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 19
+Input B = 92
+Mode = CPU ONLY
+Prediction = 111
+Expected = 111
+Clock cycles = 29064584
+Inference latency = 290645.84 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 19
+Input B = 92
+Mode = FPGA HYBRID
+Prediction = 111
+Expected = 111
+Clock cycles = 13054173
+Inference latency = 130541.73 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 0
+Input B = 83
+Mode = CPU ONLY
+Prediction = 83
+Expected = 83
+Clock cycles = 29616417
+Inference latency = 296164.17 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 0
+Input B = 83
+Mode = FPGA HYBRID
+Prediction = 83
+Expected = 83
+Clock cycles = 13572189
+Inference latency = 135721.89 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 64
+Input B = 51
+Mode = CPU ONLY
+Prediction = 115
+Expected = 115
+Clock cycles = 29511615
+Inference latency = 295116.15 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 64
+Input B = 51
+Mode = FPGA HYBRID
+Prediction = 115
+Expected = 115
+Clock cycles = 13466829
+Inference latency = 134668.29 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 20
+Input B = 7
+Mode = CPU ONLY
+Prediction = 27
+Expected = 27
+Clock cycles = 29329804
+Inference latency = 293298.04 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 20
+Input B = 7
+Mode = FPGA HYBRID
+Prediction = 27
+Expected = 27
+Clock cycles = 13286686
+Inference latency = 132866.86 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 13
+Input B = 94
+Mode = CPU ONLY
+Prediction = 107
+Expected = 107
+Clock cycles = 29239728
+Inference latency = 292397.28 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 13
+Input B = 94
+Mode = FPGA HYBRID
+Prediction = 107
+Expected = 107
+Clock cycles = 13227582
+Inference latency = 132275.82 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 10
+Input B = 82
+Mode = CPU ONLY
+Prediction = 92
+Expected = 92
+Clock cycles = 29674497
+Inference latency = 296744.97 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 10
+Input B = 82
+Mode = FPGA HYBRID
+Prediction = 92
+Expected = 92
+Clock cycles = 13587493
+Inference latency = 135874.93 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 10
+Input B = 26
+Mode = CPU ONLY
+Prediction = 36
+Expected = 36
+Clock cycles = 29707338
+Inference latency = 297073.38 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 10
+Input B = 26
+Mode = FPGA HYBRID
+Prediction = 36
+Expected = 36
+Clock cycles = 13632720
+Inference latency = 136327.20 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 60
+Input B = 20
+Mode = CPU ONLY
+Prediction = 80
+Expected = 80
+Clock cycles = 29389267
+Inference latency = 293892.67 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 60
+Input B = 20
+Mode = FPGA HYBRID
+Prediction = 80
+Expected = 80
+Clock cycles = 13319024
+Inference latency = 133190.24 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 63
+Input B = 15
+Mode = CPU ONLY
+Prediction = 78
+Expected = 78
+Clock cycles = 29196992
+Inference latency = 291969.92 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 63
+Input B = 15
+Mode = FPGA HYBRID
+Prediction = 78
+Expected = 78
+Clock cycles = 13176544
+Inference latency = 131765.44 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 79
+Input B = 96
+Mode = CPU ONLY
+Prediction = 175
+Expected = 175
+Clock cycles = 29107176
+Inference latency = 291071.76 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 79
+Input B = 96
+Mode = FPGA HYBRID
+Prediction = 175
+Expected = 175
+Clock cycles = 13052090
+Inference latency = 130520.90 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 31
+Input B = 102
+Mode = CPU ONLY
+Prediction = 133
+Expected = 133
+Clock cycles = 29133841
+Inference latency = 291338.41 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 31
+Input B = 102
+Mode = FPGA HYBRID
+Prediction = 133
+Expected = 133
+Clock cycles = 13112327
+Inference latency = 131123.27 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 19
+Input B = 21
+Mode = CPU ONLY
+Prediction = 40
+Expected = 40
+Clock cycles = 29209276
+Inference latency = 292092.76 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 19
+Input B = 21
+Mode = FPGA HYBRID
+Prediction = 40
+Expected = 40
+Clock cycles = 13162874
+Inference latency = 131628.74 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 27
+Input B = 67
+Mode = CPU ONLY
+Prediction = 94
+Expected = 94
+Clock cycles = 29597353
+Inference latency = 295973.53 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 27
+Input B = 67
+Mode = FPGA HYBRID
+Prediction = 94
+Expected = 94
+Clock cycles = 13537295
+Inference latency = 135372.95 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 61
+Input B = 94
+Mode = CPU ONLY
+Prediction = 155
+Expected = 155
+Clock cycles = 29015610
+Inference latency = 290156.10 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 61
+Input B = 94
+Mode = FPGA HYBRID
+Prediction = 155
+Expected = 155
+Clock cycles = 13001069
+Inference latency = 130010.69 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 3
+Input B = 65
+Mode = CPU ONLY
+Prediction = 68
+Expected = 68
+Clock cycles = 29661809
+Inference latency = 296618.09 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 3
+Input B = 65
+Mode = FPGA HYBRID
+Prediction = 68
+Expected = 68
+Clock cycles = 13579188
+Inference latency = 135791.88 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 98
+Input B = 18
+Mode = CPU ONLY
+Prediction = 116
+Expected = 116
+Clock cycles = 29514762
+Inference latency = 295147.62 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 98
+Input B = 18
+Mode = FPGA HYBRID
+Prediction = 116
+Expected = 116
+Clock cycles = 13431692
+Inference latency = 134316.92 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 93
+Input B = 1
+Mode = CPU ONLY
+Prediction = 94
+Expected = 94
+Clock cycles = 29457197
+Inference latency = 294571.97 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 93
+Input B = 1
+Mode = FPGA HYBRID
+Prediction = 94
+Expected = 94
+Clock cycles = 13388752
+Inference latency = 133887.52 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 101
+Input B = 6
+Mode = CPU ONLY
+Prediction = 107
+Expected = 107
+Clock cycles = 29282770
+Inference latency = 292827.70 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 101
+Input B = 6
+Mode = FPGA HYBRID
+Prediction = 107
+Expected = 107
+Clock cycles = 13218931
+Inference latency = 132189.31 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 50
+Input B = 71
+Mode = CPU ONLY
+Prediction = 121
+Expected = 121
+Clock cycles = 29191362
+Inference latency = 291913.62 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 50
+Input B = 71
+Mode = FPGA HYBRID
+Prediction = 121
+Expected = 121
+Clock cycles = 13168447
+Inference latency = 131684.47 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 32
+Input B = 84
+Mode = CPU ONLY
+Prediction = 116
+Expected = 116
+Clock cycles = 29427882
+Inference latency = 294278.82 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 32
+Input B = 84
+Mode = FPGA HYBRID
+Prediction = 116
+Expected = 116
+Clock cycles = 13353579
+Inference latency = 133535.79 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 8
+Input B = 54
+Mode = CPU ONLY
+Prediction = 62
+Expected = 62
+Clock cycles = 29379703
+Inference latency = 293797.03 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 8
+Input B = 54
+Mode = CPU ONLY
+Prediction = 62
+Expected = 62
+Clock cycles = 29379702
+Inference latency = 293797.02 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 103
+Input B = 32
+Mode = CPU ONLY
+Prediction = 135
+Expected = 135
+Clock cycles = 29277217
+Inference latency = 292772.17 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 103
+Input B = 32
+Mode = FPGA HYBRID
+Prediction = 135
+Expected = 135
+Clock cycles = 13219804
+Inference latency = 132198.04 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 102
+Input B = 18
+Mode = CPU ONLY
+Prediction = 120
+Expected = 120
+Clock cycles = 29362588
+Inference latency = 293625.88 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 102
+Input B = 18
+Mode = FPGA HYBRID
+Prediction = 120
+Expected = 120
+Clock cycles = 13302593
+Inference latency = 133025.93 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 34
+Input B = 77
+Mode = CPU ONLY
+Prediction = 111
+Expected = 111
+Clock cycles = 29321064
+Inference latency = 293210.64 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 34
+Input B = 77
+Mode = FPGA HYBRID
+Prediction = 111
+Expected = 111
+Clock cycles = 13293436
+Inference latency = 132934.36 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 105
+Input B = 63
+Mode = CPU ONLY
+Prediction = 168
+Expected = 168
+Clock cycles = 28986619
+Inference latency = 289866.19 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 105
+Input B = 63
+Mode = FPGA HYBRID
+Prediction = 168
+Expected = 168
+Clock cycles = 12990798
+Inference latency = 129907.98 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 49
+Input B = 50
+Mode = CPU ONLY
+Prediction = 99
+Expected = 99
+Clock cycles = 29410966
+Inference latency = 294109.66 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 49
+Input B = 50
+Mode = FPGA HYBRID
+Prediction = 99
+Expected = 99
+Clock cycles = 13355273
+Inference latency = 133552.73 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 44
+Input B = 78
+Mode = CPU ONLY
+Prediction = 122
+Expected = 122
+Clock cycles = 29262199
+Inference latency = 292621.99 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 44
+Input B = 78
+Mode = FPGA HYBRID
+Prediction = 122
+Expected = 122
+Clock cycles = 13212244
+Inference latency = 132122.44 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 16
+Input B = 89
+Mode = CPU ONLY
+Prediction = 105
+Expected = 105
+Clock cycles = 29229911
+Inference latency = 292299.11 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 16
+Input B = 89
+Mode = FPGA HYBRID
+Prediction = 105
+Expected = 105
+Clock cycles = 13174915
+Inference latency = 131749.15 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 29
+Input B = 68
+Mode = CPU ONLY
+Prediction = 97
+Expected = 97
+Clock cycles = 29308707
+Inference latency = 293087.07 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 29
+Input B = 68
+Mode = FPGA HYBRID
+Prediction = 97
+Expected = 97
+Clock cycles = 13236485
+Inference latency = 132364.85 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 88
+Input B = 43
+Mode = CPU ONLY
+Prediction = 131
+Expected = 131
+Clock cycles = 29384480
+Inference latency = 293844.80 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 88
+Input B = 43
+Mode = FPGA HYBRID
+Prediction = 131
+Expected = 131
+Clock cycles = 13363271
+Inference latency = 133632.71 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 104
+Input B = 8
+Mode = CPU ONLY
+Prediction = 112
+Expected = 112
+Clock cycles = 29628769
+Inference latency = 296287.69 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 104
+Input B = 8
+Mode = FPGA HYBRID
+Prediction = 112
+Expected = 112
+Clock cycles = 13531322
+Inference latency = 135313.22 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 71
+Input B = 109
+Mode = CPU ONLY
+Prediction = 180
+Expected = 180
+Clock cycles = 28969470
+Inference latency = 289694.70 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 71
+Input B = 109
+Mode = FPGA HYBRID
+Prediction = 180
+Expected = 180
+Clock cycles = 12913967
+Inference latency = 129139.67 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 111
+Input B = 7
+Mode = CPU ONLY
+Prediction = 118
+Expected = 118
+Clock cycles = 29259956
+Inference latency = 292599.56 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 111
+Input B = 7
+Mode = FPGA HYBRID
+Prediction = 118
+Expected = 118
+Clock cycles = 13204545
+Inference latency = 132045.45 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 87
+Input B = 85
+Mode = CPU ONLY
+Prediction = 172
+Expected = 172
+Clock cycles = 29158323
+Inference latency = 291583.23 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 87
+Input B = 85
+Mode = FPGA HYBRID
+Prediction = 172
+Expected = 172
+Clock cycles = 13120238
+Inference latency = 131202.38 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 45
+Input B = 17
+Mode = CPU ONLY
+Prediction = 62
+Expected = 62
+Clock cycles = 29415789
+Inference latency = 294157.89 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 45
+Input B = 17
+Mode = FPGA HYBRID
+Prediction = 62
+Expected = 62
+Clock cycles = 13360670
+Inference latency = 133606.70 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 111
+Input B = 112
+Mode = CPU ONLY
+Prediction = 223
+Expected = 223
+Clock cycles = 29109940
+Inference latency = 291099.40 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 111
+Input B = 112
+Mode = FPGA HYBRID
+Prediction = 223
+Expected = 223
+Clock cycles = 13083180
+Inference latency = 130831.80 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 72
+Input B = 2
+Mode = CPU ONLY
+Prediction = 74
+Expected = 74
+Clock cycles = 29729380
+Inference latency = 297293.80 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 72
+Input B = 2
+Mode = FPGA HYBRID
+Prediction = 74
+Expected = 74
+Clock cycles = 13638361
+Inference latency = 136383.61 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 68
+Input B = 42
+Mode = CPU ONLY
+Prediction = 110
+Expected = 110
+Clock cycles = 29454130
+Inference latency = 294541.30 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 68
+Input B = 42
+Mode = FPGA HYBRID
+Prediction = 110
+Expected = 110
+Clock cycles = 13405680
+Inference latency = 134056.80 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 122
+Input B = 44
+Mode = CPU ONLY
+Prediction = 166
+Expected = 166
+Clock cycles = 29230881
+Inference latency = 292308.81 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 122
+Input B = 44
+Mode = FPGA HYBRID
+Prediction = 166
+Expected = 166
+Clock cycles = 13194568
+Inference latency = 131945.68 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 74
+Input B = 107
+Mode = CPU ONLY
+Prediction = 181
+Expected = 181
+Clock cycles = 29305924
+Inference latency = 293059.24 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 74
+Input B = 107
+Mode = FPGA HYBRID
+Prediction = 181
+Expected = 181
+Clock cycles = 13239568
+Inference latency = 132395.68 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 117
+Input B = 50
+Mode = CPU ONLY
+Prediction = 167
+Expected = 167
+Clock cycles = 29080325
+Inference latency = 290803.25 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 117
+Input B = 50
+Mode = FPGA HYBRID
+Prediction = 167
+Expected = 167
+Clock cycles = 13044344
+Inference latency = 130443.44 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 68
+Input B = 92
+Mode = CPU ONLY
+Prediction = 160
+Expected = 160
+Clock cycles = 29319858
+Inference latency = 293198.58 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 68
+Input B = 92
+Mode = FPGA HYBRID
+Prediction = 160
+Expected = 160
+Clock cycles = 13245504
+Inference latency = 132455.04 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 84
+Input B = 125
+Mode = CPU ONLY
+Prediction = 209
+Expected = 209
+Clock cycles = 29184659
+Inference latency = 291846.59 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 84
+Input B = 125
+Mode = FPGA HYBRID
+Prediction = 209
+Expected = 209
+Clock cycles = 13128954
+Inference latency = 131289.54 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 20
+Input B = 5
+Mode = CPU ONLY
+Prediction = 25
+Expected = 25
+Clock cycles = 29519703
+Inference latency = 295197.03 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 20
+Input B = 5
+Mode = FPGA HYBRID
+Prediction = 25
+Expected = 25
+Clock cycles = 13432867
+Inference latency = 134328.67 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 13
+Input B = 100
+Mode = CPU ONLY
+Prediction = 113
+Expected = 113
+Clock cycles = 29484501
+Inference latency = 294845.01 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 13
+Input B = 100
+Mode = FPGA HYBRID
+Prediction = 113
+Expected = 113
+Clock cycles = 13419217
+Inference latency = 134192.17 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 12
+Input B = 101
+Mode = CPU ONLY
+Prediction = 113
+Expected = 113
+Clock cycles = 29474404
+Inference latency = 294744.04 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 12
+Input B = 101
+Mode = FPGA HYBRID
+Prediction = 113
+Expected = 113
+Clock cycles = 13418346
+Inference latency = 134183.46 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 67
+Input B = 101
+Mode = CPU ONLY
+Prediction = 168
+Expected = 168
+Clock cycles = 29183869
+Inference latency = 291838.69 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 67
+Input B = 101
+Mode = FPGA HYBRID
+Prediction = 168
+Expected = 168
+Clock cycles = 13113558
+Inference latency = 131135.58 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 54
+Input B = 121
+Mode = CPU ONLY
+Prediction = 175
+Expected = 175
+Clock cycles = 29059482
+Inference latency = 290594.82 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 54
+Input B = 121
+Mode = FPGA HYBRID
+Prediction = 175
+Expected = 175
+Clock cycles = 13040732
+Inference latency = 130407.32 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 104
+Input B = 48
+Mode = CPU ONLY
+Prediction = 152
+Expected = 152
+Clock cycles = 29527326
+Inference latency = 295273.26 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 104
+Input B = 48
+Mode = FPGA HYBRID
+Prediction = 152
+Expected = 152
+Clock cycles = 13452613
+Inference latency = 134526.13 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 9
+Input B = 2
+Mode = CPU ONLY
+Prediction = 11
+Expected = 11
+Clock cycles = 29551869
+Inference latency = 295518.69 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 9
+Input B = 2
+Mode = FPGA HYBRID
+Prediction = 11
+Expected = 11
+Clock cycles = 13486475
+Inference latency = 134864.75 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 93
+Input B = 49
+Mode = CPU ONLY
+Prediction = 142
+Expected = 142
+Clock cycles = 29059797
+Inference latency = 290597.97 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 93
+Input B = 49
+Mode = FPGA HYBRID
+Prediction = 142
+Expected = 142
+Clock cycles = 13010136
+Inference latency = 130101.36 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 104
+Input B = 43
+Mode = CPU ONLY
+Prediction = 147
+Expected = 147
+Clock cycles = 29347939
+Inference latency = 293479.39 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 104
+Input B = 43
+Mode = FPGA HYBRID
+Prediction = 147
+Expected = 147
+Clock cycles = 13307287
+Inference latency = 133072.87 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 59
+Input B = 99
+Mode = CPU ONLY
+Prediction = 158
+Expected = 158
+Clock cycles = 29300964
+Inference latency = 293009.64 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 59
+Input B = 99
+Mode = FPGA HYBRID
+Prediction = 158
+Expected = 158
+Clock cycles = 13260513
+Inference latency = 132605.13 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 17
+Input B = 0
+Mode = CPU ONLY
+Prediction = 17
+Expected = 17
+Clock cycles = 29579811
+Inference latency = 295798.11 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 17
+Input B = 0
+Mode = FPGA HYBRID
+Prediction = 17
+Expected = 17
+Clock cycles = 13481709
+Inference latency = 134817.09 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 39
+Input B = 121
+Mode = CPU ONLY
+Prediction = 160
+Expected = 160
+Clock cycles = 29041017
+Inference latency = 290410.17 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 39
+Input B = 121
+Mode = FPGA HYBRID
+Prediction = 160
+Expected = 160
+Clock cycles = 13030365
+Inference latency = 130303.65 us
+Arithmetic accuracy = CORRECT
+------------------------
+
+SINGLE INFERENCE
+Input A = 8
+Input B = 54
+Mode = FPGA HYBRID
+Prediction = 62
+Expected = 62
+Clock cycles = 13355503
+Inference latency = 133555.03 us
+Arithmetic accuracy = CORRECT
+------------------------

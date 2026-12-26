@@ -1,0 +1,9 @@
+Manual Nexys A7 test | Team A3 | 25 December 2026
+201 UART blocks paired with 201 session events in recording order.
+132/132 saved readings match progress.json. 69 skipped events include 68 unique readings and one repeat.
+200/200 unique pair and mode measurements match the prior reconstruction, including cycle counts.
+All recorded latencies agree with the cycle counts at an assumed 100 MHz.
+CPU ONLY    100/100 correct    mean 292.7722170 ms
+FPGA HYBRID    100/100 correct    mean 132.3192263 ms
+Predictions agreed on 100/100 pairs. Hybrid was faster on 100/100 pairs.
+Speedup 2.2126204x    latency reduction 54.804719%

@@ -1,0 +1,1 @@
+2026-12-25T00:24:33.956685+01:00 | Windows-11-10.0.26300-SP0 | AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD | python -m ziglang c++ -std=c++17 -O2 -Wno-unknown-pragmas -IFirmware/model -IFirmware/src benchmark.cpp Firmware/model/transformer_top.cpp Firmware/model/transformer_layers.cpp Firmware/model/attention_resource_limited_v2.cpp | steady_clock in microseconds

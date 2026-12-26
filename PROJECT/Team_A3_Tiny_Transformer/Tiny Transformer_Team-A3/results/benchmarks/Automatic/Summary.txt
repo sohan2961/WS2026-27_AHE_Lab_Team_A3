@@ -1,0 +1,21 @@
+TEAM A3   /   EXPERIMENT 04   /   EPOCH 152
+100 different additions, one call per path per input.
+Turja's 100 ordered test pairs. Split status confirmed by Deepak.
+
+Laptop CPU    100/100 correct    mean 0.0045630000 ms
+MicroBlaze CPU    100/100 correct    mean 292.7721692000 ms
+MicroBlaze + FPGA attention    100/100 correct    mean 132.3191718000 ms
+
+All three predictions agreed on 100 of 100 inputs.
+The board CPU and hybrid agreed on 100 of 100 inputs.
+Board speedup from the ratio of means    2.2126x
+Board latency reduction    54.805%
+
+Agreement includes shared mistakes. Accuracy compares each answer with a + b.
+Review.csv includes every incorrect sum and disagreement. SD uses n minus one.
+FPGA means MicroBlaze with hardware attention. Board times assume a 100 MHz
+AXI timer and cover arithmetic_inference, including the accelerator transfers.
+Accuracy checking and UART printing occur outside the timer. The laptop uses
+steady_clock. Differences between inputs also contribute to timing variation.
+Source    Serial capture on COM3 at 115200 baud. UART does not authenticate the firmware.
+Keep the original ELF, bitstream and build settings with the hardware records.
