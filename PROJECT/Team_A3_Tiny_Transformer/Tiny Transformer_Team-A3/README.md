@@ -8,7 +8,7 @@ A lightweight, hardware/software co-designed Transformer for embedded inference 
 
 ![Tiny Transformer Overview](docs/tiny-transformer-overview.png)
 
-**Start here:** [Final integrated project](Final_Project/) · [Architecture](#system-architecture) · [Team contributions](#team-and-contributions) · [Results](#results-and-verification) · [Run the project](#run-the-project) · [Project tracker](docs/team/Team_A3_Task_Tracker_Updated.xlsx)
+**Start here:** [Final integrated project](Final_Project/) · [Architecture](#system-architecture) · [Team contributions](#team-and-contributions) · [Results](#results-and-verification) · [Run the project](#run-the-project) · [Project tracker](docs/team/Team_A3_Task_Tracker_Updated.pdf)
 
 **Measured result** — On 100 different additions, hybrid inference averaged 132.319 ms versus 292.772 ms on MicroBlaze alone. Both modes predicted all 100 correctly. The exported C++ model made 18 errors across all 16,384 ordered pairs.
 
@@ -51,8 +51,8 @@ The [25 December checklist](docs/team/Team_A3_Task_Tracker_Updated.xlsx) records
 
 | Member | Recorded marks | Work area |
 |---|---:|---|
-| [Md Mostafizur Rahman](Rahman/) | 30 | FPGA integration, board I/O, deployment and performance testing |
-| [Deepak Kapil](Deepak/) | 19 | Numerical verification, precision experiments and platform comparisons |
+| [Md Mostafizur Rahman](Rahman/) | 26 | FPGA integration, board I/O, deployment and performance testing |
+| [Deepak Kapil](Deepak/) | 13 | Numerical verification, precision experiments and platform comparisons |
 | [Turja](Turja/) | 13 | Model design, training, encoder layers and weight export |
 
 ## Repository structure
@@ -117,13 +117,13 @@ Figures are for the placed/routed full system, not an all-hardware encoder. Sour
 | Independent regression cases | 8/8 PASS | Deepak: 4,096 comparisons, zero failures |
 | Mixed-precision attention max absolute error | 0.00158866 | Deepak: C++ software experiment, tolerance 0.01 |
 | Exhaustive trained-model exact accuracy | 99.8901% (16,366/16,384) | Turja: reported software evaluation, not FPGA accuracy |
-| Earlier MicroBlaze attention latency | 162.52473 ms | Single prior measurement |
-| Earlier FPGA attention latency | 0.05638 ms | Single prior measurement |
-| Earlier attention latency ratio | ~2,883× | Different timing boundaries; not end-to-end speedup |
+| Earlier MicroBlaze attention latency | 162.52473 ms | Rahman: Single prior measurement |
+| Earlier FPGA attention latency | 0.05638 ms | Rahman: Single prior measurement |
+| Earlier attention latency ratio | ~2,883× | Rahman: Different timing boundaries; not end-to-end speedup |
 
 The earlier attention timing comparison excludes setup, UART and verification and is not a like-for-like full-inference benchmark. The INT8 experiment quantizes Q/K/V projections while retaining other operations in FP32; it is not the deployed accelerator. The reported exhaustive arithmetic accuracy is a software result, not a physical board measurement.
 
-Sources: [archived host-test log](Final_Project/reports/host_tests_2026-12-15.txt) · [Deepak's verification report](Deepak/PROGRESS.md) · [INT8 verification report](Deepak/INT8_FixedPoint_Experiment/Deepak_Final_Verification_Report.md) · [Turja's model results](Turja/embedded/arithmetic/README.md) · [tracker Measurements sheet](docs/team/Team_A3_Task_Tracker_Updated.xlsx).
+Sources: [archived host-test log](Final_Project/reports/host_tests_2026-12-15.txt) · [Deepak's verification report](Deepak/PROGRESS.md) · [INT8 verification report](Deepak/INT8_FixedPoint_Experiment/Deepak_Final_Verification_Report.md) · [Turja's model results](Turja/embedded/arithmetic/README.md) · [tracker Measurements sheet](docs/team/Team_A3_Task_Tracker_Updated.pdf).
 
 ## Run the project
 
