@@ -8,7 +8,7 @@ A lightweight, hardware/software co-designed Transformer for embedded inference 
 
 ![Tiny Transformer Overview](docs/tiny-transformer-overview.png)
 
-**Start here:** [Final integrated project](Final_Project/) · [Architecture](#system-architecture) · [Team contributions](#team-and-contributions) · [Results](#results-and-verification) · [Run the project](#run-the-project) · [Project tracker](docs/team/Team_A3_Task_Tracker_Updated.pdf)
+**Start here:** [Final integrated project](Final_Project/) · [Architecture](#system-architecture) · [Team contributions](#team-and-contributions) · [Results](#results-and-verification) · [Run the project](#run-the-project) · [Contribution checklist](Team_A3_Team_Contributions_Final.xlsx)
 
 **Measured result** — On 100 different additions, hybrid inference averaged 132.319 ms versus 292.772 ms on MicroBlaze alone. Both modes predicted all 100 correctly. The exported C++ model made 18 errors across all 16,384 ordered pairs.
 
@@ -47,13 +47,68 @@ The trained prediction head flattens `Y` to 128 features, calculates eight logit
 
 ## Team and contributions
 
-The [25 December checklist](docs/team/Team_A3_Task_Tracker_Updated.xlsx) records participation across 36 tasks. Multiple members can contribute to one task. Counts do not measure time or workload. Earlier contribution files in the root preserve the previous snapshot.
+The team recorded **52 checkmarks across 36 tasks**. Each contributor earns one checkmark per task, including shared tasks. The percentages show each member’s share of recorded participation. They do not measure hours or task difficulty.
 
-| Member | Recorded marks | Work area |
-|---|---:|---|
-| [Md Mostafizur Rahman](Rahman/) | 26 | FPGA integration, board I/O, deployment and performance testing |
-| [Deepak Kapil](Deepak/) | 13 | Numerical verification, precision experiments and platform comparisons |
-| [Turja](Turja/) | 13 | Model design, training, encoder layers and weight export |
+```mermaid
+pie showData
+    title Team A3 contributions by checkmark
+    "Mostafizur (50%)" : 26
+    "Deepak (25%)" : 13
+    "Turja (25%)" : 13
+```
+
+| Team member | Checkmarks | Share | Main contributions |
+|---|---:|---:|---|
+| [Md Mostafizur Rahman](Rahman/) | 26 | **50%** | Simulated and packaged the attention IP, integrated MicroBlaze and shared memory, implemented board I/O and deployed both inference modes. |
+| [Deepak Kapil](Deepak/) | 13 | **25%** | Compared CPU and hybrid inference on matched inputs, timed 100 runs per mode, measured laptop performance and helped analyze UART results. |
+| [Turja](Turja/) | 13 | **25%** | Tested encoder layers, prepared the addition dataset, trained the model, exported weights to C++ and checked predictions. |
+| **Total** | **52** | **100%** | **36 distinct tasks** |
+
+<details>
+<summary>View all 36 tasks and contributors</summary>
+
+| Task | Mostafizur | Deepak | Turja |
+|---|:---:|:---:|:---:|
+| Set up GitHub and the Nexys A7 board tools | ✓ | — | — |
+| Agree on the model size and the test data | ✓ | ✓ | ✓ |
+| Run the starter models and check the Python results | ✓ | ✓ | ✓ |
+| Check how the model scores links between inputs | ✓ | ✓ | ✓ |
+| Check how the model weights and combines inputs | ✓ | ✓ | ✓ |
+| Test the layers that adjust and combine values | — | — | ✓ |
+| Combine the model’s parts in C++ and test them | ✓ | — | ✓ |
+| Check accuracy with 8-bit numbers in software | — | ✓ | ✓ |
+| Share the tested code, sample data and results | — | ✓ | ✓ |
+| Prepare addition examples and define the answer format | — | — | ✓ |
+| Train the model to add two numbers | — | — | ✓ |
+| Transfer the trained settings to C++ and check predictions | — | — | ✓ |
+| Test the attention code in a simulation | ✓ | — | — |
+| Turn the attention code into a hardware module | ✓ | — | — |
+| Set up the processor, memory and serial connection | ✓ | — | — |
+| Connect the attention module to the processor | ✓ | — | — |
+| Create the files needed to program the board | ✓ | — | — |
+| Back up the working attention and timer designs | ✓ | — | — |
+| Write code to share data with the hardware and read results | ✓ | — | — |
+| Check that the board sends messages to the computer | ✓ | — | — |
+| Test the switches, start button and CPU or FPGA selection | ✓ | — | — |
+| Show numbers on the board’s display | ✓ | — | — |
+| Compare the board’s attention results with Python | ✓ | — | ✓ |
+| Check how much of the FPGA the design uses | ✓ | — | — |
+| Check whether the feed-forward layer fits on the FPGA | ✓ | — | — |
+| Check whether 8-bit attention can run on the FPGA | ✓ | — | — |
+| Run the full model using the processor alone | ✓ | — | — |
+| Run the full model using the processor and FPGA together | ✓ | — | — |
+| Put the trained addition model on the board | ✓ | — | — |
+| Save board messages to a file and compare the results | ✓ | ✓ | — |
+| Compare CPU and FPGA speeds over repeated tests | — | ✓ | — |
+| Time the full model in both modes over 100 runs each | — | ✓ | — |
+| Compare speed and accuracy on the same addition problems | — | ✓ | — |
+| Plot the timing results from the board | ✓ | ✓ | — |
+| Measure how fast the model runs on a laptop | — | ✓ | — |
+| Finish the GitHub guide, report, slides and demo | ✓ | ✓ | ✓ |
+
+</details>
+
+[Download the contribution checklist](Team_A3_Team_Contributions_Final.xlsx)
 
 ## Repository structure
 
@@ -72,7 +127,7 @@ Tiny Transformer_Team-A3/
 ├── Turja/                     # Transformer layers, training exports and tests
 ├── docs/architecture/         # Architecture documents and README visuals
 ├── docs/report/               # PDF and editable report
-├── docs/team/                 # Latest participation tracker
+├── docs/team/                 # Earlier participation tracker
 ├── benchmarks/A14/            # Automated comparison source
 ├── results/                   # UART, timing and software accuracy
 ├── TEAM_TASKS.md
@@ -123,7 +178,7 @@ Figures are for the placed/routed full system, not an all-hardware encoder. Sour
 
 The earlier attention timing comparison excludes setup, UART and verification and is not a like-for-like full-inference benchmark. The INT8 experiment quantizes Q/K/V projections while retaining other operations in FP32; it is not the deployed accelerator. The reported exhaustive arithmetic accuracy is a software result, not a physical board measurement.
 
-Sources: [archived host-test log](Final_Project/reports/host_tests_2026-12-15.txt) · [Deepak's verification report](Deepak/PROGRESS.md) · [INT8 verification report](Deepak/INT8_FixedPoint_Experiment/Deepak_Final_Verification_Report.md) · [Turja's model results](Turja/embedded/arithmetic/README.md) · [tracker Measurements sheet](docs/team/Team_A3_Task_Tracker_Updated.pdf).
+Sources: [archived host-test log](Final_Project/reports/host_tests_2026-12-15.txt) · [Deepak's verification report](Deepak/PROGRESS.md) · [INT8 verification report](Deepak/INT8_FixedPoint_Experiment/Deepak_Final_Verification_Report.md) · [Turja's model results](Turja/embedded/arithmetic/README.md) · [benchmark statistics](results/benchmarks/Automatic/Statistics.csv).
 
 ## Run the project
 
